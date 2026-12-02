@@ -1,7 +1,7 @@
 ---
 title: Incoming Bid Response from Bidder
 description: This article explains the process of implementing and receiving the bid response from bidder.
-ms.date: 09/22/2026
+ms.date: 12/02/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
 ms.author: shsrinivasan
@@ -18,7 +18,7 @@ A bidder will send a bid response after it receives a [Bid Request](./outgoing-b
 
 Refer to the following links to locate the objects that you need more information on.
 
-[Bid response object](incoming-bid-response-from-bidders.md#bid-response-object) | [Seat Bid Object](incoming-bid-response-from-bidders.md#seat-bid-object)| [Bid Object](incoming-bid-response-from-bidders.md#bid-object) | [Bid Extension Object](incoming-bid-response-from-bidders.md#bid-extension-object) | [AppNexus Object](incoming-bid-response-from-bidders.md#appnexus-object)| [Custom Macro Object](incoming-bid-response-from-bidders.md#custom-macro-object)| [Bid Payment Type Object](incoming-bid-response-from-bidders.md#bid-payment-type-object)|
+[Bid response object](incoming-bid-response-from-bidders.md#bid-response-object) | [Seat Bid Object](incoming-bid-response-from-bidders.md#seat-bid-object)| [Bid Object](incoming-bid-response-from-bidders.md#bid-object) | [Bid Extension Object](incoming-bid-response-from-bidders.md#bid-extension-object) | [AppNexus Object](incoming-bid-response-from-bidders.md#appnexus-object)| [Custom Macro Object](incoming-bid-response-from-bidders.md#custom-macro-object)| [Bid Payment Type Object](incoming-bid-response-from-bidders.md#bid-payment-type-object)| [App object](#object-app) |
 
 Xandr expects all calls to return HTTP code 200 except for an empty bid response (no bid), which will return HTTP code 204. We currently support the following fields in the bid response object.
 
@@ -153,6 +153,14 @@ Xandr supports the following fields in the `bid_payment_type` object of the `app
 | `price` | double | Specifies the bid price for the payment type. For the `'Viewable Impression'` payment type, the bid price will be vCPM. |
 
 For more information, check the [Overview](./guaranteed-outcomes.md) page.
+
+### Object: App
+
+The `app` object provides information about the application associated with the impression.
+
+| Field | Type | Description |
+|:---|:---|:---|
+| `domain` | string | Domain of the app (for example, `"mygame.foo.com"`). |
 
 ## Example for bid response
 

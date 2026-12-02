@@ -20,6 +20,8 @@
     href: 04---api-authentication.md
   - name: Token-Based Authentication
     href: token-based-api-authentication.md
+  - name: Migrate to Microsoft Entra Authentication
+    href: migrate-to-microsoft-entra-authentication.md
   - name: Throttling, Pagination and Filtering
     href: 05---throttling-pagination-and-filtering.md
   - name: Usage Constraints

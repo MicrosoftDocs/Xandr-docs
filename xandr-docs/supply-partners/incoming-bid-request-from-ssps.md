@@ -1,7 +1,7 @@
 ---
 title: Incoming Bid Request from SSPs
 description: This article provides information on the incoming bid request from SSPs.
-ms.date: 07/29/2026
+ms.date: 12/02/2026
 ms.service: publisher-monetization
 ms.subservice: supply-partners
 ms.author: shsrinivasan
@@ -52,6 +52,14 @@ Xandr supports the following fields in the top-level bid request object:
 | `badv` | array of strings | Specifies a list of blocked top-level advertiser domains that correspond to brand URLs in the Xandr system. For example, `["company1.com", "company2.com"]`. For more information, see the [Brand Service](../bidders/brand-service.md). |
 | `regs` | object | Specifies information about an industry, legal, or governmental regulation in force for this request. See [Regs Object below](#regs-object). |
 | `ext` | object | Used for identifying Xandr-specific extensions to the OpenRTB bid request. See [Bid Request Extension Object](#bid-request-extension-object) below. |
+
+### App object
+
+Microsoft Monetize supports the following field in the `app` object.
+
+| Field | Type | Description |
+|:---|:---|:---|
+| `domain` | string | Domain of the app (for example, `"mygame.foo.com"`). |
 
 ### Bid request extension object
 

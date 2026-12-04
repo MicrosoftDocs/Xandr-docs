@@ -1,7 +1,7 @@
 ---
 title: Incoming Bid Request from SSPs
 description: This article provides information on the incoming bid request from SSPs.
-ms.date: 12/02/2026
+ms.date: 12/04/2026
 ms.service: publisher-monetization
 ms.subservice: supply-partners
 ms.author: shsrinivasan
@@ -535,14 +535,42 @@ The `uids` array contains UID objects with the following supported fields:
 
 ### Geo object
 
-Xandr supports the following fields in the `geo` object:
+The `geo` object describes a location. You can send it in two places in the bid request:
+
+- `device.geo`: The current location of the device, as derived from the device's location services (such as GPS or cell tower triangulation) or IP address.
+- `user.geo`: The location of the user's home base. This isn't necessarily their current location.
+
+Xandr supports the following fields in the `geo` object:
 
 | Field | Type | Description |
 |:---|:---:|:---|
-| `lat` | float | Specifies the latitude of the device, as derived from the device's location services (such as cell tower triangulation or GPS) or IP address. This can range from `-90` to `90`. South is negative. |
-| `lon` | float | Specifies the longitude of the device, as derived from the device's location services (such as cell tower triangulation or GPS) or IP address. This can range from `-180` to `180`. West is negative. |
-| `country` | string | Country code using ISO-3166-1-alpha-3.<br><br>**Note**: By default, this field is not supported. Your account can be enabled to add support for this field, in which case country + zip will be used to determine location information. Contact support or your account representative for more information. |
-| `zip` | string | Zip or postal code.<br><br>**Note**: By default, this field is not supported. Your account can be enabled to add support for this field, in which case country + zip will be used to determine location information. Contact support or your account representative for more information.|
+| `lat` | float | Specifies the latitude of the location. Values range from `-90` to `90`. South is negative. |
+| `lon` | float | Specifies the longitude of the location. Values range from `-180` to `180`. West is negative. |
+| `country` | string | Country code using ISO-3166-1-alpha-3.<br><br>**Note**: By default, this field isn't used for geo resolution. When geo override is enabled for your account, `country` and `zip` are evaluated together as one location. See [How Xandr resolves location](#how-xandr-resolves-location). |
+| `zip` | string | ZIP or postal code.<br><br>**Note**: By default, this field isn't used for geo resolution. When geo override is enabled for your account, `country` and `zip` are evaluated together as one location. See [How Xandr resolves location](#how-xandr-resolves-location). |
+
+#### How Xandr resolves location
+
+Xandr resolves a single location for each bid request and uses it for geographic targeting in the auction.
+
+- **Default behavior**: Location is derived from the device IP address (`device.ip` or `device.ipv6`). Location data in `device.geo` and `user.geo` isn't used.
+- **Geo override (requires enablement)**: When geo override is enabled for your account, Xandr can use the publisher-provided `country` and `zip` in `user.geo` in place of the IP-derived location.
+- **Prefer device geo (requires enablement)**: Accounts with geo override enabled can also be enabled to prioritize `device.geo`. When enabled, Xandr applies this priority order:
+
+  1. `device.geo`
+  1. `user.geo`
+  1. Device IP address
+
+The **Prefer device geo** setting applies to both connected TV (CTV) and non-CTV inventory. It's off by default. If it isn't enabled, the default or geo override behavior described above is unchanged.
+
+##### Resolution rules
+
+- A source is used only if it contains a valid location (for example, a postal code that's valid for the specified country). Invalid or incomplete sources are skipped.
+- Exactly one source supplies the final location. Fields aren't combined across sources. For example, Xandr won't pair the country from the IP lookup with the `zip` from `device.geo`.
+- No changes to your OpenRTB integration are required. Populate `device.geo`, `user.geo`, or both as you do today.
+
+> [!NOTE]
+> Accurate postal codes are important for geographically targeted campaigns, especially on CTV. If you send `device.geo` or `user.geo`, make sure `country` and `zip` are current and consistent. To enable geo override or device geo prioritization, contact your Xandr account representative.
 
 ### User extension object
 

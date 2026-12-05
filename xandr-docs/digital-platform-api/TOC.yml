@@ -537,6 +537,8 @@
         href: video-mediation-demand-report.md
     - name: Saved Report Service
       href: saved-report-service.md
+    - name: Delivery Destination Service
+      href: delivery-destination-service.md
   - name: User Service
     href: user-service.md
   - name: Sell-Side Services

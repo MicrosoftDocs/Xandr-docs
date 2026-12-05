@@ -1,7 +1,7 @@
 ---
 title: Digital Platform API - Saved Report Service
 description: Explore the Saved Report service to generate and store reports that can be accessed whenever needed.
-ms.date: 10/22/2025
+ms.date: 12/05/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
 ms.author: shsrinivasan
@@ -22,6 +22,8 @@ A few facts to keep in mind about saved reports:
 - Daily reports are run and sent each day at varying times throughout the day.
 - Weekly reports are run and sent on the Monday of each week for the previous 7 days.
 - Monthly reports are run and sent on the first day of each month.
+
+For guidance on recurring Amazon S3 delivery for enabled accounts, see [Delivery Destination service](delivery-destination-service.md).
 
 ## REST API
 

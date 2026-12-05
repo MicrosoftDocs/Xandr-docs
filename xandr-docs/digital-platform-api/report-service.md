@@ -1,7 +1,7 @@
 ---
 title: Digital Platform API - Report Service
 description: Use the Report service to access different types of reports.
-ms.date: 7/6/2026
+ms.date: 12/05/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
 ms.author: shsrinivasan
@@ -16,6 +16,7 @@ The available metrics vary depending on the report type, but can include how muc
 > [!NOTE]
 >
 > - For more information about how to sync Xandr data to your reporting database, see [Bulk Reporting Feeds](bulk-reporting-feeds.md).
+> - For guidance on recurring scheduled Amazon S3 report delivery for enabled accounts, see [Delivery Destination service](delivery-destination-service.md).
 > - This is a read-only service; you will `POST` a JSON-formatted report request, but this will not alter any of the data stored on our servers.
 
 ## Report types

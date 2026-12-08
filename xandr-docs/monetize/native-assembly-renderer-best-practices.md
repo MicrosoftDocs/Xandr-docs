@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Native Assembly Renderer Best Practices
 description: Explore how Edit code toggle stores HTML, CSS, and JavaScript for native assembly. Changes auto-reflect in the Preview window.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Native assembly renderer best practices

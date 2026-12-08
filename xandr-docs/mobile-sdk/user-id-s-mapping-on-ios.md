@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: User ID(s) Mapping on iOS
 description: Send Publisher First party ID and User ID(s) in iOS ad requests. Set User ID(s) once per app session for global use, not stored across sessions.
 ms.custom: ios-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # User ID(s) mapping on iOS

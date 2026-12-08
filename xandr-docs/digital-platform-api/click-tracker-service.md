@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Click Tracker Service
 description: In this article, learn about the Click Tracker service, their JSON fields, and REST API with thorough examples.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Click Tracker service

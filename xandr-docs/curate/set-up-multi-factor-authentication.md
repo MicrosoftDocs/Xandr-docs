@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Set Up Multi-Factor Authentication
 description: In this article, learn step-by-step instructions on how to set up multi-factor authentication.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Set up multi-factor authentication

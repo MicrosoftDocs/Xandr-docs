@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Ad Ops - Set Up HTML Responsive Interstitials (non-MRAID)
 description: In this article, find Ad Ops setup instructions for serving responsive HTML interstitials (non-MRAID) on Xandr mobile SDKs.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Ad Ops - Set up HTML responsive interstitials (non-MRAID)

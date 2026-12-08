@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Supported Creative Macros
 description: Explore creative macros that can be used for all, mobile, and video impressions. Additionally, privacy and function macros are supported as well.
 ms.date: 5/21/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Supported creative macros

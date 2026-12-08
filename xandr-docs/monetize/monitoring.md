@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Seller Monitoring Workflow (SMW) grid for Line items
 description: Explore streamlined line-item management, monitor, edit, troubleshoot—all in one view for efficient oversight and resolution.
 ms.date: 1/16/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Seller Monitoring Workflow (SMW) grid for Line items

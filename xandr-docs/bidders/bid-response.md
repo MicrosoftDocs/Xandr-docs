@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - Bid Response
 description: Explore this article to understand bid responses, their implementation, fields, types, and detailed set of examples.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidders - Bid response

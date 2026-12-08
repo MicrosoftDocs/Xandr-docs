@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Create a Custom Role
 description: Explore creating a custom role in Microsoft Monetize to manage user access, defining views and permissions, including restricted access for external sales.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Create a custom role

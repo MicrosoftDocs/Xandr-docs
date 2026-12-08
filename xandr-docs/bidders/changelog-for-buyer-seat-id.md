@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Changelog for Buyer Seat ID
 description: This page explains Legacy Member ID Integration Behavior and Buyer Seat ID Integration Behavior in tabular form.  
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Changelog for buyer seat ID

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Inventory Resold Service
 description: Explore the Inventory Resold service, providing visibility into inventory exposed for resale by networks on the platform.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Inventory Resold service

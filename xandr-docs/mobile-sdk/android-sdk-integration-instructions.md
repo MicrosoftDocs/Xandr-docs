@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Android SDK integration instructions
 description: Learn how to integrate the current Android SDK into your app and configure its required dependencies and permissions.
 ms.custom: android-sdk
 ms.date: 09/18/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Android SDK integration instructions

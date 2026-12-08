@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Creative Search
 description: Use the Network Creative Search report to view the list of creatives that have served on inventory within a network. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network creative search

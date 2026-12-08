@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Edit Seller Defaults
 description: Explore setting seller eligibility and trust in Partner Center or My Settings to manage inventory efficiently for Seller Name.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Edit seller defaults

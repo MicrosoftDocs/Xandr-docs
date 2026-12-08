@@ -1,8 +1,9 @@
 ---
+author: rgaritta
 title: Yield Analytics API - Breaking Changes
 description: In this article, find information on what breaking changes are along with examples for breaking and non-breaking changes for YA API.
 ms.date: 08/14/2025
-ms.author: shsrinivasan
+ms.author: v-garittar
 ms.topic: release-notes
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-api

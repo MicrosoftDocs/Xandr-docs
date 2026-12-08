@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Saved Report Service
 description: Explore the Saved Report service to generate and store reports that can be accessed whenever needed.
 ms.date: 12/05/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Saved Report service

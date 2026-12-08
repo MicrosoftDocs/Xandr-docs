@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Integrations
 description: In this article, explore the related topics about Integrations.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Integrations

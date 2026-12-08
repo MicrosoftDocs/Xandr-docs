@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Viewability FAQ
 description: This article lists the frequently asked questions that address where to find Microsoft Advertising viewability data and the key metrics associated with it.
 ms.date: 10/28/2023

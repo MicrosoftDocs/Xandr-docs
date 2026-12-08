@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Publisher Video Analytics
 description: Use the Network Publisher Video Analytics report to view granular video event metrics for specific publishers within a network, available to network users only.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network publisher video analytics

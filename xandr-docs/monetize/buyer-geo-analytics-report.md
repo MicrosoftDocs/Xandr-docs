@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Buyer Geo Analytics Report
 description: Learn how the Buyer Geo Analytics report allows you to break down delivery and performance by geographic area. This page also explains how to run this report.
 ms.date: 09/01/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Report for Curators
 description: In this article, explore the available Curator reports thoroughly.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Report for Curators

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: StackAdpt DSP Buying Guide
 description: In partnership with StackAdpt DSP, Microsoft has created this guide to help Microsoft Monetize publishers and curators communicate with their buyers about accessing and targeting Monetize’s publisher inventory using StackAdpt as their DSP.
 ms.date: 05/12/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # StackAdpt DSP buying guide

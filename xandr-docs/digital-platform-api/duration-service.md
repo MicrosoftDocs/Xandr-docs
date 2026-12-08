@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Duration Service
 description: Use the Duration service to see what video content durations are registered in the system.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Duration service

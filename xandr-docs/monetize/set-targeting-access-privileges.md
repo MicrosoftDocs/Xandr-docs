@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Set Targeting Access Privileges
 description: Explore setting buyer-specific access, highlighting the correlation between information exposure and efficient inventory targeting.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Set targeting access privileges

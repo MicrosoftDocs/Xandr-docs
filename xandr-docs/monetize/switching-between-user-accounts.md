@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Switching Between User Accounts
 description: Explore switching user accounts using the account switcher. After signing in, select desired accounts to switch between them effortlessly.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Switching between user accounts

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Understanding Splits
 description: In this article, find information about what splits are and how they work.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Understanding splits

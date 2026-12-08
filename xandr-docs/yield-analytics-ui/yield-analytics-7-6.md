@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Yield Analytics 7.6
 description: Learn how to use features like Duration Based Metrics, Earned Revenue for Viewable and Additional Product Search functionality in this page. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Yield Analytics 7.6

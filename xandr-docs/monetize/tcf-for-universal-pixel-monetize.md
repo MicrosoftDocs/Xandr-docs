@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Transparency and Consent Framework (TCF) for Universal Pixel
 description: Learn Transparency and Consent Framework (TCF) for Universal Pixel and the corresponding set up process in Monetize.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Transparency and Consent Framework (TCF) for Universal Pixel

@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: forceCreativeId for Android
 description: In this article, discover how to use forceCreativeId on Android devices. Learn about its scope, method, and an example for better understanding.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # forceCreativeId for Android

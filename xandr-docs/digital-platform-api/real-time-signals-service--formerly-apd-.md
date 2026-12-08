@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Real-Time Signals Service (Formerly APD)
 description: Explore the Real-Time Signals Service (RTSS) that enables segment creation and targeting based on real-time signals.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # RTSS Overview

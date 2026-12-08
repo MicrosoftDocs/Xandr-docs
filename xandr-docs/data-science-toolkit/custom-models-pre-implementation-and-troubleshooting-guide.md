@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Data Science Toolkit - Custom Models Pre-Implementation and Troubleshooting Guide
 description: This page provides an overview of Custom Models Pre-Implementation best practices and Troubleshooting guide.  
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: data-science-toolkit
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 
@@ -50,7 +51,7 @@ If a line item is not delivering as expected it is possible the attached custom 
 
 - Is the line item active and within its flight dates? What about the parent Insertion Order?
 - Is your targeting very restrictive limiting the amount of inventory for you to bid on? For example, are you targeting just a handful of postal codes or a small segment? Use the Planner tool to understand the reach of your campaign and how each targeting setting is affecting it.
-- Use the line item's troubleshooting tab to identify at which point of the bid funnel the line item is losing impressions. Does the troubleshooting tab indicate why inventory is being filtered out and do the next steps suggested on that tab help open up spend? More on the troubleshooting tab can be found [here](https://staging.invest.xandr.com/login).
+- Use the line item's troubleshooting tab to identify at which point of the bid funnel the line item is losing impressions. Does the troubleshooting tab indicate why inventory is being filtered out and do the next steps suggested on that tab help open up spend? More on the troubleshooting tab can be found [here](../invest/troubleshoot-your-augmented-line-item-delivery-and-bid-performance.md).
 
 For additional information on troubleshooting your augmented line item please see our [Troubleshoot Your Augmented line item Delivery and Bid Performance](../invest/troubleshoot-your-augmented-line-item-delivery-and-bid-performance.md) documentation.
 

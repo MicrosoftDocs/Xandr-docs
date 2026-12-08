@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Metrics for Nielsen Digital Ad Ratings
 description: Learn how by using Nielsen Digital Ad Ratings (DAR) you can track a series of metrics across reports and in your line item's Analytics tab.  
 ms.date: 10/28/2023

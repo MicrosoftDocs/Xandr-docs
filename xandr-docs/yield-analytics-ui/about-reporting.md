@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: About Reports
 description: In this article, learn what reports are, how to create reports, and the different criteria to create reports.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # About reports

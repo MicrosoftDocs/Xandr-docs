@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Receive Ad View Status Events on Android
 description: Learn how to receive ad view status events from the SDK to determine ad clicks and expanded state. Implement AdListener interface and attach it to the ad view.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Receive ad view status events on Android

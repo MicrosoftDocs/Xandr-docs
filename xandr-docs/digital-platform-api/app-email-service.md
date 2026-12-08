@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: App Email Service
 description: The App Email service manages automatic email notifications sent to admin users when apps are installed, modified, or deleted.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # App email service

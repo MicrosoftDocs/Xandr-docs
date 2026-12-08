@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Read-Only Services
 description: In this article, explore the read-only services.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Read-only services

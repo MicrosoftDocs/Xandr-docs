@@ -6,7 +6,8 @@ metadata:
   title: Microsoft Curate Product Documentation
   description: Discover various modules of Microsoft Curate
   ms.topic: landing-page
-  ms.author: shsrinivasan
+  author: rgaritta
+  ms.author: v-garittar
   ms.service: publisher-monetization
   ms.subservice: microsoft-curate
   ms.date: 10/21/2025

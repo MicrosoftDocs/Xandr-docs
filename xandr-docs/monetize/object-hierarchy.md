@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Object Hierarchy
 description: Explore vital media transaction elements, streamlining buying/selling with key objects for efficient transactions.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Object hierarchy

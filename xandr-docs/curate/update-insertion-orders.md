@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Update Insertion Orders
 description: In this page, learn about the different actions that you can take on insertion orders like how to edit, activate/deactivate and delete an insertion order.  
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Microsoft Monetize (January 14, 2026) Deal Sync Status available in the new Deal screen 
 description: Learn about the new deal Sync Status available in the new Deal screen 
 ms.topic: release-notes
 ms.date: 01/14/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: rbaruah
+ms.author: v-garittar
 ---
 
 # Deal Sync Status available in the new Deal screen  

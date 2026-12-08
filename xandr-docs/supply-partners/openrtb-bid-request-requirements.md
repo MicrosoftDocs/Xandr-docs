@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: OpenRTB Bid Request Requirements
 description: This page documents the OpenRTB fields required and the corresponding volume thresholds that need to be met to ensure that buyers have the information they need to bid intelligently. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

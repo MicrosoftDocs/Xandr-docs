@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Apply Media Types and Templates to Banner Creatives
 description: Apply media types, standard Microsoft Advertising, and custom templates to your banner creatives.
 ms.date: 09/25/2025

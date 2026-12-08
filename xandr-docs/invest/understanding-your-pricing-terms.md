@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Understand Your Pricing Terms
 description: This page provides an overview of common charges found in the Billing section of your UI, and the different types of pricing that are applicable to buyers, sellers and clients.  
 ms.date: 10/28/2023

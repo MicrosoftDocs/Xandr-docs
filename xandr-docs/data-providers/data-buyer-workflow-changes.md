@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Data Buyer Workflow
 description: To access a particular data provider's segment offering, a workflow is available to make that process easier, like selecting the data providers you want to access and running campaigns targeting these third-party segments.  
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Data buyer workflow

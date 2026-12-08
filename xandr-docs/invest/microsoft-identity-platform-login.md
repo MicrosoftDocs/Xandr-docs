@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Identity Platform Login
 description: In this article, explore an overview of authenticating users for Microsoft Advertising products using Microsoft Identity Platform.
 ms.date: 10/28/2023

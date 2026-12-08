@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Show Interstitials on Android
 description: This page gives an overview on instructions and code samples for showing interstitial ads on Android.
 ms.custom: android-sdk
 ms.date: 07/17/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: subramaniank
+ms.author: v-garittar
 ---
 
 # Show interstitials on Android

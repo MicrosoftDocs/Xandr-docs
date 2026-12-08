@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Hourly Pacing Overrides Service
 description: Use the Hourly Pacing Overrides service to customize your line item's budget distribution within a day.
 ms.date: 4/16/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Hourly Pacing Overrides service

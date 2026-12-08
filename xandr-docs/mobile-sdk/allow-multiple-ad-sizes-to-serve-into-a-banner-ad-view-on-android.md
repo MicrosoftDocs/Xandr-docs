@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Allow Multiple Ad Sizes to Serve into a Banner Ad View on Android
 description: In this article, learn how to allow multiple ad sizes to serve into a banner ad view on Android.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Allow multiple ad sizes to serve into a banner ad view on Android

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Xandr Bidder Release Notes
 description: Explore the product releases, updates, and deprecations, with a listed table that accommodates potential date shifts.
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Xandr Bidder Release Notes
@@ -22,7 +23,7 @@ The following table lists Xandr product releases, updates, and deprecations. Dat
 | 2021-02-18 | Released | Synthetic CTV Device IDs | OpenRTB | - [Outgoing Bid Request to Bidders](outgoing-bid-request-to-bidders.md) |
 | 2019-09-24 | Released | **Rebranded and Updated Bidder User Interface** | User Interface | - [Xandr Bidder UI](https://bidder.xandr.com/login)<br> - [Bidder Platform User Interface](bidder-platform-user-interface.md) |
 | 2019-09-03 | Released | **Support Supplychain Fields in OpenRTB Bid Requests** | OpenRTB | - [IAB Supplychain Object Specs](https://github.com/InteractiveAdvertisingBureau/openrtb/blob/master/supplychainobject.md)<br> - [Outgoing Bid Request to Bidders](outgoing-bid-request-to-bidders.md) |
-| 2019-03-21 | Released | **Support IFA Fields for CTV Impressions in OpenRTB Bid Requests** | OpenRTB, CTV | -  [IAB IFA OTT Guidelines](https://iabtechlab.com/wp-content/uploads/2018/12/OTT-IFA-guidelines.final_Dec2018.pdf)<br> - [Outgoing Bid Request to Bidders](outgoing-bid-request-to-bidders.md) |
+| 2019-03-21 | Released | **Support IFA Fields for CTV Impressions in OpenRTB Bid Requests** | OpenRTB, CTV | -  [IAB IFA OTT Guidelines](https://iabtechlab.com/wp-content/uploads/2018/12/OTT-IFA-guidelines.final-DEPCRECATED.pdf)<br> - [Outgoing Bid Request to Bidders](outgoing-bid-request-to-bidders.md) |
 | 2018-12-01 | Released | **Deprecate Xandr Bidding Protocol and Legacy OpenRTB** | OpenRTB | - [Bidding Protocol](bidding-protocol.md) |
 | 2018-11-01 | Released | **Deprecate Bid Shading and Spend Protection Fields in OpenRTB Bid Requests** | OpenRTB | - [PublisherIntegrationObject](outgoing-bid-request-to-bidders.md)<br> - [BidRequestAppNexusObject](outgoing-bid-request-to-bidders.md) |
 | 2018-10-29 | Released | **Native Ad Markup Bidding (Beta)** | Native, Creative, OpenRTB | - [Native Ad Markup Bidding](native-ad-markup-bidding.md) |

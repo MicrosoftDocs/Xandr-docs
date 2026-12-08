@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Visibility Profile Service
 description: Explore the Visibility Profile service, enabling you to control the level of detail you pass to buyers in your bid requests.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Visibility Profile service

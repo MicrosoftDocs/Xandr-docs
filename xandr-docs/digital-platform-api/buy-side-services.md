@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Buy-Side Services
 description: In this article, find links to resources for the various Buy-side services available.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Buy-side services

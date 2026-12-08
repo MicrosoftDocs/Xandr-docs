@@ -1,9 +1,10 @@
 ---
+author: rgaritta
 title: Microsoft Invest - September 23, 2025 - Unified Sign-In with Microsoft account 
 description: Starting October 20, 2025, username/password logins in Microsoft Invest will be retired.
 ms.date: 09/23/2025
 ms.topic: release-notes
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

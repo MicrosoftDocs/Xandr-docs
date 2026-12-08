@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Set GPID for Android
 description: Learn how to set a Global Placement ID (GPID) in the Android SDK.
 ms.custom: android-sdk
 ms.date: 4/20/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Set GPID for Android

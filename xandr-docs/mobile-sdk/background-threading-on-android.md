@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Background Threading on Android
 description: In this article, learn about the Background Threading feature on Android and the methods supported.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Background threading on Android

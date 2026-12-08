@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Browser Service
 description: In this article, find information about the Browser Service and the fields associated with it.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Browser service

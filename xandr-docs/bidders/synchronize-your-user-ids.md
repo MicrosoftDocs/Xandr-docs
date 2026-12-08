@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Synchronize Your User IDs
 description: This page covers steps for Storing the mapping with Xandr.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Synchronize your user IDs

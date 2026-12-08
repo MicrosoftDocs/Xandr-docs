@@ -1,10 +1,11 @@
 ---
-title: Deals screen in Microsoft Monetize
-description: In this article, find informations on Deals acreen in Microsoft Monetize and its features along with technical details.
-ms.date: 3/15/2026
+author: rgaritta
+title: Microsoft Monetize Deals Screen Overview and Features
+description: Explore the Microsoft Monetize Deals screen, including deal management workflows, delivery monitoring, filters, and troubleshooting.
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: rupambaruah
+ms.author: v-garittar
 ---
 # Deals Screen in Microsoft Monetize
 

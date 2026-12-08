@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Creative Upload Service - File Format
 description: In this article, learn about the Creative Upload service, their authorization, and file format with thorough examples.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Creative Upload service - File format

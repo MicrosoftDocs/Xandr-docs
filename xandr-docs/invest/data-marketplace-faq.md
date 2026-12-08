@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Data Marketplace FAQ(s)
 description: In this article, find answers to frequently asked questions regarding Data Marketplace.
 ms.date: 10/28/2023

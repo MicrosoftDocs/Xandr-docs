@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Measurement of Video Viewability using VPAID Wrapper
 description: Learn the technology behind video viewability measurement.
 ms.date: 10/28/2023

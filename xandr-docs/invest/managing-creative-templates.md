@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Manage Creative Templates
 description: In this article, find out how to manage creative templates and how to view standard creative templates.
 ms.date: 10/28/2023

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Finance - Charges for Buyers
 description: This article explains about the buyer auction service charge.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: finance
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Finance - Charges for Buyers

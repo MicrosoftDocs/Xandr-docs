@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Adding and Updating Creatives
 description: In this article, find links to resources for adding or editing a creative on the Microsoft Advertising platform.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Adding and updating creatives

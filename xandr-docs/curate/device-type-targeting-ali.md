@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Device Type Targeting
 description: This article provides instructions to access device type targeting options.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Device type targeting

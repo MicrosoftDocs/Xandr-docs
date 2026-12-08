@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - Viewability FAQ
 description: Explore FAQs on viewability metrics, methods, troubleshooting. Check Console reporting for reliable data. Ensure optimal creative functionality.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidders - Viewability FAQ

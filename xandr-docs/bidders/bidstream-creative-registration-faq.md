@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidstream Creative Registration FAQ
 description: Learn about Bidstream Creative Registration (BCR) FAQ(s)
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidstream Creative Registration FAQ

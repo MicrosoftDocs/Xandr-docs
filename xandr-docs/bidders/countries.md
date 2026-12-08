@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Countries
 description: Learn how using the Countries tab you can select countries or regions you want to receive. This page covers different icons that you need to select to include or exclude countries or regions, and icon with which you can search for countries.   
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

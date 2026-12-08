@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Object Hierarchy
 description: This page speaks about objects like Member, Advertiser, Insertion order, Line item and few others that you work with to buy media.     
 ms.date: 10/28/2023

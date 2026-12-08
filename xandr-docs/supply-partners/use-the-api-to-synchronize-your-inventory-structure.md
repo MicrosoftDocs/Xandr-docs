@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Use the API to Synchronize Your Inventory Structure
 description: In this article, learn how to use the API to map your supply to the corresponding Xandr objects.
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Use the API to synchronize your inventory structure
@@ -149,7 +150,7 @@ $cat debug.json
                                  "bidfloorcur": "EUR"
                                 } ], 
                         "site": {
-                                "domain": "test.com" },
+                                "domain": "example.com" },
                                 "device": {
                                                 "dnt": 0,
                                                 "ua": "Mozilla/5.0 (Windows NT 6.3; WOW64; rv:39.0) Gecko/20100101 Firefox/39.0",

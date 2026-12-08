@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Supply Types
 description: Learn browsing through the **Supply Types** tab in this page.  
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

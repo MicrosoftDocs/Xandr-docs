@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Member Reporting
 description: Use Member Reporting to obtain a global view of your business, allowing you to report across multiple advertisers and/or publishers.
 ms.date: 10/28/2023

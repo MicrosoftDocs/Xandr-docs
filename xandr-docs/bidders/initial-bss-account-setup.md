@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidder - Initial BSS Account Setup
 description: Learn about the Batch Segment Service account setup.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidder - Initial BSS account setup

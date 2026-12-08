@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Set Up Audiences with Universal Pixel
 description: This article provides instructions to set up audiences with universal pixel by using rules and conditions. You can then target the audience segments of your line item.
 ms.date: 10/28/2023

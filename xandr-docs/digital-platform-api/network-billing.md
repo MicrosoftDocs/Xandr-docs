@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Billing
 description: Use the Network Billing Analytics report to view billing data for direct advertiser impressions and publishers across different platforms.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network billing

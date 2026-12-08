@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Update a Placement Group
 description: This page provides an overview to update a Placement Group. Learn to update, move and delete an existing Placement Group in this page.
 ms.date: 4/5/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Update a placement group

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Ways to Improve Click-Through Rate (CTR) Performance
 description: Learn ways to improve Click-Through Rate (CTR) performance.
 ms.date: 10/28/2023

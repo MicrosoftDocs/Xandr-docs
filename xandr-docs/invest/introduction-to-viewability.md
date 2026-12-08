@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Introduction to Viewability
 description: In this article, learn why viewability is important, how it works, and current Microsoft Advertising support for viewability.
 ms.date: 10/28/2023

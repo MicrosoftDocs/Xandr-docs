@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Troubleshoot Reports 
 description: In this article, learn step-by-step instructions to set up and run Troubleshooting reports that can help you troubleshoot deal line items.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Troubleshoot reports

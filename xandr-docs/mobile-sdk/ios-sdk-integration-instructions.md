@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: iOS SDK integration instructions
 description: Learn how to integrate the current iOS SDK into your Xcode project using Swift Package Manager or alternative installation methods.
 ms.custom: ios-sdk
 ms.date: 11/05/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: subramaniank
+ms.author: v-garittar
 ---
 
 # iOS SDK integration instructions

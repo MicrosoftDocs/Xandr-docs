@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - VAST Check
 description: This article describes the different outputs you may see, and corrective action that can be taken when adding a third-party VAST and VPAID video creatives.
 ms.date: 10/28/2023

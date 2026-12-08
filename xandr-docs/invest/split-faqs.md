@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Split FAQ
 description: In this article, find answers for some frequently asked questions regarding splits.
 ms.date: 09/01/2026

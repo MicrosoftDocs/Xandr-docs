@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Use Events and Parameters
 description: Add value to the universal pixel by configuring it to identify events, such as adding an item to a shopping cart. Enhance events by adding parameters.
 ms.date: 10/28/2023

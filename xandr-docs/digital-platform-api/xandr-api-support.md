@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API Support
 description: Explore the API services and full product support available for current customers.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API support

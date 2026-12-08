@@ -16,11 +16,10 @@
     }
   ],
   "notification_subscribers": [
-    "rupambaruah@microsoft.com"
+    "v-garittar@microsoft.com"
   ],
   "sync_notification_subscribers": [
-    "shsrinivasan@microsoft.com",
-    " rupambaruah@microsoft.com",
+    "v-garittar@microsoft.com",
     "jonmeyers@microsoft.com"
   ],
   "branches_to_filter": [],

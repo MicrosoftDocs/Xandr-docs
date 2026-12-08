@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Universal Pixel Object Limits
 description: In this article, find a list of limits for the different objects and requests for universal pixel.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Universal Pixel object limits

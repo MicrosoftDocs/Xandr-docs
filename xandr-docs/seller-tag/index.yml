@@ -6,7 +6,8 @@ metadata:
   title: Seller Tag Developer Documentation
   description: Discover various modules of Seller Tag
   ms.topic: landing-page
-  ms.author: shsrinivasan
+  author: rgaritta
+  ms.author: v-garittar
   ms.service: publisher-monetization
   ms.subservice: seller-tag
   ms.date: 10/22/2025

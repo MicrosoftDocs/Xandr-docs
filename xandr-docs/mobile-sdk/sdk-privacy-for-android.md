@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: SDK Privacy for Android
 description: Android SDK includes client support for Global Privacy Platform, General Data Protection Regulations, the California Consumer Privacy Act, and the Children's Online Privacy Protection Act.
 ms.custom: android-sdk
 ms.date: 07/21/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: subramaniank
+ms.author: v-garittar
 ---
 
 # SDK privacy for Android

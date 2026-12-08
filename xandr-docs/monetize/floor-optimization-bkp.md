@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Floor Optimization
 description: Optimize revenue by establishing calculated hard floors for floor rules, maximizing seller earnings based on individual impression value.
 ms.date: 10/28/2023

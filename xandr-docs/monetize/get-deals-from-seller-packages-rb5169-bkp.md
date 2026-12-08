@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Monetize - Get Deals from Seller Packages
 description: Explore seller packages for ideal deals with pre-made inventory and data combos, aiding swift conversions or starting custom negotiations. 
 ms.date: 10/28/2023

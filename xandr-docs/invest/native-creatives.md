@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Native Creatives
 description: Publishers can integrate native creatives seamlessly into websites and mobile apps using any of formats such as video, audio, banner, carousel, and app install.
 ms.date: 10/28/2023

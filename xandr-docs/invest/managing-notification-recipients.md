@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Manage Notification Recipients
 description: In this article, learn how to manage notification alerts for creative audit, object limit, inventory deactivation, and toolbar flags.
 ms.date: 10/28/2023

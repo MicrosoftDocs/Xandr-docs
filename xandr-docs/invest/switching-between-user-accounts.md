@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Switch Between User Accounts
 description: In this article, explore detailed step-by-step instructions on how to use an account switcher to switch between user accounts.
 ms.date: 10/28/2023

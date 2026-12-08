@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Prebid Server Premium Data Passthrough
 description: In this article, find information about the data passthrough feature of Prebid Server Premium (PSP).
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Prebid Server Premium data passthrough

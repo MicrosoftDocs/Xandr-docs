@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: API Viewer
 description: The API Viewer tool has been deprecated. It was used to view and explore the API calls made by the Console UI.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # API viewer

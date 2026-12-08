@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Schedule a Report to be Sent
 description: Send a report immediately or on a recurring schedule after emailing it to yourself or designated recipients.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Schedule a report to be sent

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Troubleshoot VAST Creative Display Issues
 description: In this article, learn essential best practices and effective techniques to troubleshoot and resolve VAST creative display issues.
 ms.date: 10/28/2023

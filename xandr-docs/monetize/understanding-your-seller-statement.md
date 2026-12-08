@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Understanding Your Seller Statement
 description: In this article, find descriptions for all components of typical seller statements.
 ms.date: 4/13/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Understanding your seller statement

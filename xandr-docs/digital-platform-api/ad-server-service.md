@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Ad Server Service
 description: Ad Server service allows access to information about ad servers for third-party creatives delivery or data collection during content delivery.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Ad Server service

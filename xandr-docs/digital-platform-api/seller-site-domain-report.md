@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Seller Site Domain Report
 description: The Seller Site Domain report helps sellers understand inventory coming through publishers, optimize domains for campaigns, and understand audit impact.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Seller Site Domain report

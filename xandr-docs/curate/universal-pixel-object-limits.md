@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Universal Pixel Object Limits
 description: This article provides details on the universal pixel object limits.
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Universal pixel object limits
@@ -13,8 +14,8 @@ There are limits for how many audiences, conversions, custom events, and paramet
 
 ## Object limits
 
-|  |  |
-|:---|:---|
+| Object | Limit |
+|---|---|
 | **Audiences** | 1000 |
 | **Conversions** | 1000 |
 | **Custom Events** | 100 |
@@ -22,8 +23,8 @@ There are limits for how many audiences, conversions, custom events, and paramet
 
 ## Request limits
 
-|  |  |
-|:---|:---|
+| Request property | Limit |
+|---|---|
 | **URL length** | 2000 characters |
 | **Items passed in an array per single parameter** | 200 items |
 | **Single parameter value** | 100 characters |

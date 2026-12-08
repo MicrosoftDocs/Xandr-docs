@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Update Splits
 description: This page provides an overview to update splits. Learn to edit, activate/deactivate, delete and remove all splits in this page.  
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

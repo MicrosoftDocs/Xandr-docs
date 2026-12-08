@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Working with Third-Party Buying Filters
 description: Explore third-party filters, manage budgets, strategically select sites—essential for buyers with limited resources.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Working with third-party buying filters

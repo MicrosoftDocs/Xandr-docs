@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Get Deals from Seller Packages
 description: This article guides buyers through the process of browsing packages which are pre-made combinations of inventory and/or data.
 ms.date: 10/28/2023

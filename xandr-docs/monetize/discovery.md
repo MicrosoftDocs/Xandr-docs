@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Discovery
 description: Discovery is an optimization component that helps line items meet their goals as quickly as possible. This page will walk you through how discovery works.
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 
@@ -66,8 +67,8 @@ If the current line item hasn't purchased any impressions in a node, the node is
 
 In order to cut inventory that's not working, we first need to determine the line item's fail criterion, or the threshold at which we consider the inventory to be bad. We use a very straightforward benchmark: the line item's CPC goal for click-based goals or its CPA goal for CPA prospecting. In other words, if the line item has a goal of $1.00, it should be getting one click per every dollar spent on a slice of inventory in order to achieve the goal. If we see that a Discovery node has not achieved any clicks, but the line item has reached its fail criterion ($1.00), the node will be immediately failed. For managed nodes, the fail criterion is higher because the inventory is known and therefore presents less risk.
 
-|  | Click-based Goals (CPC, CTR, Post-Click CPA) | CPA Prospecting |
-|--|--|--|
+| Node type | Click-based Goals (CPC, CTR, Post-Click CPA) | CPA Prospecting |
+|---|---|---|
 | RTB Nodes | 1x line item's CPC goal | 1x line item's CPA goal |
 | Managed Nodes | 1.8x line item's CPC goal | 1x line item's CPA goal |
 

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Yield Analytics Seasonality FAQs
 description: Learn FAQs on Seasonality in this page.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Yield Analytics seasonality FAQs

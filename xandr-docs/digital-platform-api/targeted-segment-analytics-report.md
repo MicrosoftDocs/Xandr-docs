@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Targeted Segment Analytics Report
 description: Use the Targeted Segment Analytics report to identify the segments that are driving impressions, clicks, and conversions in in-flight campaigns.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Targeted Segment Analytics report

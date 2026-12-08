@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Set Up Multi-Buyer Deals
 description: Explore setting up deals with multiple buyers across platforms/DSPs, involving all buyers on a specific platform.
 ms.date: 1/14/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Set up multi-buyer deals

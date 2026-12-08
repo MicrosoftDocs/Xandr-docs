@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Native Assembly Object Placeholders
 description: Learn adding diverse data, images, and placeholders to HTML text box in Renderer tab for native assemblies in this article.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Native assembly object placeholders

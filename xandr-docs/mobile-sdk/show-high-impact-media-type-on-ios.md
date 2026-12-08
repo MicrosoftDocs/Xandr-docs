@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Show High Impact Media type on iOS
 description: This page has instructions and code samples for showing a high impact media as banner ad view in Xandr Mobile SDK for iOS.
 ms.custom: ios-sdk 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Show high impact media type on iOS

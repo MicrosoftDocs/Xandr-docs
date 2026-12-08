@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - View Insertion Order Details
 description: This page explains steps to locate the Insertion Order Details screen which contains three main sections, and editing the Insertion Order settings.   
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

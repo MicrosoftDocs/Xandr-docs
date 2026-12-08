@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Ad Buying with Microsoft Advertising
 description: Understand how Microsoft Advertising lets you manage ad buying, optimize your ad buying revenue, and increase buying efficiency.
 ms.date: 10/28/2023

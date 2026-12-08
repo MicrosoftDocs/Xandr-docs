@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Working with Trader Home
 description: Explore Trader Home, a central hub for daily insights empowering users with insertion order details, aiding quick decision-making.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Working with Trader Home

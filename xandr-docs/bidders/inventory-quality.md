@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 
 title: Overview - Inventory quality and auditing
 description: Xandr controls inventory quality with baseline standards and offers buyers tools to choose inventory. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Overview - Inventory quality and auditing

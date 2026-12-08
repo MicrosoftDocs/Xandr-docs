@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: TCP-IP
 description: Illustrate HTTP exchange, likening it to ordering cheese online - browsers, clients, and responses explained.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: industry-reference
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # TCP-IP

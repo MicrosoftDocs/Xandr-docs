@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Set Up Cross-Device Attribution
 description: This article provides steps for setting up cross-device attribution, to track conversions across multiple devices, and to view associated metrics.
 ms.date: 10/28/2023

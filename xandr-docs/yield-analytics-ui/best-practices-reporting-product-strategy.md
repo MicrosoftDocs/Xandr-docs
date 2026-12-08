@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Best Practices - Reporting Product Strategy
 description: Improve product strategy reporting with clear tools and distinct naming for enhanced clarity and differentiation.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Best practices - Reporting product strategy

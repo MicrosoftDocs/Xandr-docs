@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: View Availability in a Calendar
 description: View daily availability in a calendar for a given month to find openings for new deals.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # View availability in a calendar

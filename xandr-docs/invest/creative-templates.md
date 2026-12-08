@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Creative Templates
 description: In this page, learn how you can create your own creative templates from scratch or use pre-existing Microsoft Advertising standard templates and modify them. 
 ms.date: 10/28/2023

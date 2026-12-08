@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Xandr Data Providers Support
 description: In this article, explore information about the Data Providers product support.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Xandr Data Providers support

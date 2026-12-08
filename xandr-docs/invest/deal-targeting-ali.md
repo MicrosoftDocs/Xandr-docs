@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Deal Targeting (ALI)
 description: In this article, learn how to target specific and all available deals, including the option to target deals and deal lists at a Programmable Split level.
 ms.date: 10/28/2023

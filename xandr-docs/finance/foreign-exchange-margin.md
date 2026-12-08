@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Finance - Foreign Exchange Margin
 description: Foreign exchange margin charges clear media costs in non-USD currencies. This offsets the risk of currency fluctuations during buying or selling activity.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: finance
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Finance - Foreign exchange margin

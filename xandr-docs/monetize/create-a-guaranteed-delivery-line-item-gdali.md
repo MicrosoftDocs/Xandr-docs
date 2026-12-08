@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Create a Guaranteed Delivery Line Item (GDALI)
 description: Find information on how to create and set up a guaranteed delivery line item to meet delivery goals and serve budgets evenly and in full.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Create a Guaranteed Delivery Line Item (GDALI)

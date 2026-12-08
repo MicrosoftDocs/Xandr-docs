@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Supply Partners - Bid Response
 description: Learn about bid responses, their JSON fields, supply templates, types of errors, and examples to help you understand better.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Supply Partners - Bid response

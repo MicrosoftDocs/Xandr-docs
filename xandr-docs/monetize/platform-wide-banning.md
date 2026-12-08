@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Platform-Wide Banning
 description: In this article, find information on how to have a creative banned from the platform.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Platform-wide banning

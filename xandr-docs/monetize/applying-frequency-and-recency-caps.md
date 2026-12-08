@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Applying Frequency and Recency Caps
 description: In this article, find information about how to apply frequency and recency caps.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Applying frequency and recency caps

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Create an Advertiser
 description: Learn steps to create an advertiser object in this page.
 ms.date: 10/28/2023

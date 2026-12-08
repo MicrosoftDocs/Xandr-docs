@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Data Science Toolkit - Bonsai Language Features
 description: Explore Bonsai Language features used for assessing impressions in your custom models with syntax explanations and usage examples.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-science-toolkit
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Data Science Toolkit - Bonsai language features

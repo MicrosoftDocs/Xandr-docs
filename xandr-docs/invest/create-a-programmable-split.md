@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Create a Programmable Split
 description: learn steps to create a programmable split by identifying the context under which you're creating it.  
 ms.date: 10/28/2023

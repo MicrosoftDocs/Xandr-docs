@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidder Platform User Interface
 description: In this article, learn how to login to Bidder Platform User Interface that allows you to manage your bidder integration.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidder Platform User Interface

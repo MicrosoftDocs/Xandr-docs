@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title:  Microsoft Monetize - Base and Conditional Rules
 description: Learn what are Conditional rules and how you can establish priority settings for each of your onditional rules. This page also talks about Base rule to which Monetize defaults to in case none of the conditions of the impression meet the criteria of any conditional rules for a publisher. 
-ms.date: 12/15/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 
@@ -51,7 +52,7 @@ See [Create Payment Rules](create-payment-rules.md) for more information.
 > [!NOTE]  
 > Demand filtering applies only to managed demand and is evaluated at the start of the auction. Placement-level demand filtering overrides payment rule–level settings.  
 >  
-> For details, see [Demand filtering in payment rules](https://learn.microsoft.com/xandr/monetize/create-payment-rules?branch=main#demand-filtering).
+> For details, see [Demand filtering in payment rules](create-payment-rules.md#demand-filtering).
 
 ## Related topics
 

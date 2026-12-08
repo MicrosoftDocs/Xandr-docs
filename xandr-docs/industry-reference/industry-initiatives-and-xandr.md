@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Industry Initiatives and Xandr
 description: In this article, find links to resources about Xandr implementation of industry initiatives.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: industry-reference
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Industry initiatives and Xandr

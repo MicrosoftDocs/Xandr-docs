@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Set up Single Credential Login
 description: Create a single credential login with this step-by-step guide. Receive a welcome email with a password setup link. Complete the process seamlessly.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Set up single credential login

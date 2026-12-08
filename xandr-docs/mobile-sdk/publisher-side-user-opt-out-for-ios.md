@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Publisher-side User Opt-Out for iOS
 description: The publisher-side user opt-out feature allows publishers to set users' choice of opt-in/out for iOS from tracking in ad requests.
 ms.custom: ios-sdk
 ms.date: 07/17/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: subramaniank
+ms.author: v-garittar
 ---
 
 # Publisher side user opt-out for iOS

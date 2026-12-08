@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Troubleshoot Line Items
 description: In this article, find instructions for how to access troubleshooting information and tools for a line item. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Troubleshoot line items

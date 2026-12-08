@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Placement Service
 description: Use the Placement service to create and modify ad tags for managed publishers or direct media buys with customizable IDs stored server-side.
 ms.date: 11/12/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Placement service

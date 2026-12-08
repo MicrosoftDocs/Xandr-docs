@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Vungle Demand for Android
 description: Learn how to integrate and display interstitial video ads using Vungle on Android.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Vungle demand for Android

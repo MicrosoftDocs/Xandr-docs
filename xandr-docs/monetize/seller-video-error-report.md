@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Seller Video Error Report
 description: The Seller Video Error Report gives insights into video errors, their causes, and how they can be used to troubleshoot video settings.
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 
@@ -12,7 +13,7 @@ ms.author: shsrinivasan
 
 The Seller Video Error Report gives insight into video errors and their cause.
 
-You can use this report to troubleshoot video settings and eliminate errors relating to sell-side video advertising on the Microsoft Advertising platform. [VAST 3 error codes](https://wiki.iabtechlab.com/index.php?title=VAST_Error_Code_Troubleshooting_Matrix) provide further insight into the source of errors.
+You can use this report to troubleshoot video settings and eliminate errors relating to sell-side video advertising on the Microsoft Advertising platform. [VAST 3 error codes](https://iabtechlab.com/software/video-tech-faqs/) provide further insight into the source of errors.
 
 ## Navigation
 

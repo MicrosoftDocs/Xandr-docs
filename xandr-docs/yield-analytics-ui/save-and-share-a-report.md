@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Save and Share a Report
 description: Learn how to save reports to share them with other people.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Save and share a report

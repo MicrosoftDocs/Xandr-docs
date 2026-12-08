@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - Deal Sync with DV360 - FAQ
 description: Explore Deal Sync with DV360 FAQs. Beta product for selected sellers testing. Contact account representative to participate.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidders - Deal sync with DV360 - FAQ

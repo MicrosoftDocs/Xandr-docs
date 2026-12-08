@@ -1,8 +1,9 @@
 ---
+author: rgaritta
 title: Microsoft Invest - Breaking Changes
 description: In this article, find information on what breaking changes are along with examples for breaking and non-breaking changes for Microsoft Invest.
 ms.date: 03/11/2025
-ms.author: shsrinivasan
+ms.author: v-garittar
 ms.topic: release-notes
 ---
 

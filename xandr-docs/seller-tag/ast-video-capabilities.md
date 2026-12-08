@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: AST Video Capabilities
 description: In this article, find references to the different video capabilities that AST offers. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # AST video capabilities

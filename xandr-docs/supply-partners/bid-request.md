@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Supply Partners - Bid Request
 description: Learn about a bid request, their JSON fields, the placement mapping sequence, and examples to help you understand better.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Supply Partners - Bid request

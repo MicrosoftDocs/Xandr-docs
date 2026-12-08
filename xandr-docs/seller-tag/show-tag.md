@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Show Tag
 description: Use the showTag function to indicate that an ad placement has been fully defined and is ready for an ad to be shown in its space.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Show tag

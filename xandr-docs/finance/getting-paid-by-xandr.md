@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Finance - Getting Paid
 description: This article in the Finance module explains about the process for receiving prompt payment from Microsoft Advertising. The payment is done within a fixed period of time.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: finance
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Finance - Getting paid

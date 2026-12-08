@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Run Rich Media Creatives on Mobile Inventory
 description: In this article, learn how to configure your rich media creatives for mobile device delivery, including a list of supported media types for major sellers.
 ms.date: 09/25/2025

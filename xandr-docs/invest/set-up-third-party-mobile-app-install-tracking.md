@@ -1,7 +1,9 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Set Up Third-Party Mobile App Install Tracking
 description: In this article, follow our step-by-step instructions to set up third-party mobile app install tracking with an external vendor and understand how the install tracking works.
-ms.date: 10/28/2023
+ms.date: 12/07/2026
 ---
 
 # Microsoft Invest - Set up third-party mobile app install tracking
@@ -24,7 +26,7 @@ These are examples of partners that have integrated with Microsoft Advertising f
 - TapSense
 - [Tune (formerly HasOffers)](https://www.tune.com/)
 - [Adjust](https://www.adjust.com/)
-  - [Adjust Network Integrations Page](https://docs.adjust.com/en/article/skadnetwork-partner-integrations/)
+  - [Adjust Network Integrations Page](https://help.adjust.com/en/article/skadnetwork-partner-integrations)
   - [Adjust Partner Page (Click URL Builder)](https://help.adjust.com/en/partner/encoding-tool/)
 
 ## Set up third-party mobile app install tracking

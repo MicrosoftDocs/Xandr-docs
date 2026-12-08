@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Curator Bid Error Report
 description: Use the Curator Bid Error report to gain insight into rejected demand through a randomly selected set of 5% of the errors logged on the platform.
 ms.date: 6/17/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Curator Bid Error report

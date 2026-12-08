@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Create Event Code Manually
 description: The article describes how you can manually create event code based on a template and deploy it on your website.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 # Microsoft Curate - Create event code manually
 

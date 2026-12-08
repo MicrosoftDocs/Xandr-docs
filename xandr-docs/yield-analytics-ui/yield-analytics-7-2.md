@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Yield Analytics 7.2
 description: Learn about enhancements made to the Reporting Screen and what are the highlights of this release. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Yield Analytics 7.2

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Optimization FAQ
 description: In this article, find answers to frequently asked question (FAQ) regarding Optimization.
 ms.date: 10/28/2023

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Real Time Data Provider Throttling Traffic FAQ
 description: In this article, explore answers to frequently asked questions (FAQS) about real time data provider throttling traffic.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Real time data provider throttling traffic FAQ

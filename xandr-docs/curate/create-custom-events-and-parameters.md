@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Create Custom Events and Parameters
 description: Generate custom pixel parameters on Universal Pixels page. Select pencil icon, create events/parameters via UI, integrate into pixel code.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Create custom events and parameters

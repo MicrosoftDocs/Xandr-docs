@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Process the Bid Request
 description: In this article, learn how the bid requests are processed along with some sample bid requests.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Process the bid request

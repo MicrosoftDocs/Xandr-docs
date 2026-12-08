@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Listen to native ad events on iOS
 description: Learn how to use ANNativeAdDelegate to receive impression, click, navigation, presentation, and expiration events on iOS.
 ms.custom: ios-sdk
 ms.date: 09/17/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Listen to native ad events on iOS

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Add a Creative
 description: In this module, follow the step-by-step instructions to add one creative at a time to the Microsoft Advertising platform.
 ms.date: 08/21/2025

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Add Creatives in Bulk to Creative Manager
 description: In this article, learn how to add multiple third-party hosted and native creatives in bulk to the Creative Manager.
 ms.date: 10/28/2023

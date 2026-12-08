@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Introducing a New ALI
 description: Find the release note for the updated 'Create New Line Item' and 'Edit Line Item' screens.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Introducing a new ALI

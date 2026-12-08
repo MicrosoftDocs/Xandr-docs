@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Toggle PSAs on Android
 description: Learn about PSAs (Public Service Announcements) which are ads that can be served if there are no other ads to show on Android.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

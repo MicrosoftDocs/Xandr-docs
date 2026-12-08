@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Native Layout Service
 description: The Native Layout service allows sellers to specify and retrieve layouts for native creatives from a database using renderer and layout IDs.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Native Layout service

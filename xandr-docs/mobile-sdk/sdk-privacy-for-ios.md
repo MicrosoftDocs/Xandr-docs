@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: SDK Privacy for iOS
 description: iOS SDK includes client support for Global Privacy Platform, General Data Protection Regulations, the California Consumer Privacy Act, and the Children's Online Privacy Protection Act.
 ms.date: 07/21/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: subramaniank
+ms.author: v-garittar
 
 ---
 

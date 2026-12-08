@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Sherlock - Creative Quality Control
 description: Explore how Sherlock, an automated scanning system, combats advertising malware, ensuring ad quality by detecting and addressing malicious content.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Sherlock: Creative quality control

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Additional Geo Restrictions
 description: Learn about the geographic targeting restrictions for impressions that the users are viewing; these restrictions help in customizing content delivery.
 ms.date: 10/28/2023

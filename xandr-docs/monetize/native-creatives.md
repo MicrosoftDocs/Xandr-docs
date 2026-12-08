@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Native Creatives
-description: The article guides users on hosting various types of native creatives, including video, audio, banner, carousel, and app install.
-ms.date: 10/21/2025
+description: Explore native creative formats in Microsoft Monetize, including video, audio, banner, carousel, and app install ads that fit website and mobile app content.
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Native creatives

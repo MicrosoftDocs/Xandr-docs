@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Run a Potential Order through Scenario Manager
 description: Scenario Manager allows testing sales proposals by creating new order lines for a product and analyzing potential revenue consequences.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Run a potential order through Scenario Manager

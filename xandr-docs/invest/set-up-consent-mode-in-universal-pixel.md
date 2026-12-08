@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Set up Consent Mode in Universal Pixel
 description: Learn how to set up consent mode in Universal Pixel, which provides control over the reading and writing of both first-party and third-party cookies based on customer consent.
 ms.date: 08/16/2024

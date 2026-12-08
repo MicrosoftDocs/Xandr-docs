@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - External DSPs Using Buyer Seat IDs
 description: This page covers the Buyer Seat Migration Status reference table where you can confirm correct IDs with the buyers.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - External DSPs using buyer seat IDs

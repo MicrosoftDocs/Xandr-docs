@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Set Up Viewability and Environment Targeting for a Line Item
 description: In this article, follow the instructions to set up viewability threshold, device type, system, and page property targeting settings for your line item.
 ms.date: 10/28/2023

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Buyer Deal Metrics Report
 description: Discover the definition of a Buyer Deal Metrics Report and how to generate it to access details such as deal metrics, performance, and reasons for rejection.
 ms.date: 10/28/2023

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Getting Started
 description: This article lists the resources to help you get started as a supply partner.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Getting started

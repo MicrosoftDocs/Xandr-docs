@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Video Inventory Availability Report
 description: Buyers can use the Video Inventory Availability report to determine whether inventory that meets their specific buying requirements is likely to be available for purchase.
 ms.date: 10/28/2023

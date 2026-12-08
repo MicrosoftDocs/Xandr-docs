@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Use Segment Targeting with a Split
 description: This page is a step-by-step guide to target splits based on segment presence/absence, age, or value.
 ms.date: 09/01/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

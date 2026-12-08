@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Monetize - Audio Creatives (JP)
 description: Learn about Audio Creatives in this page. 
 ms.date: 10/28/2023

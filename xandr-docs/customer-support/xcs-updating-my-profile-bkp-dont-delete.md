@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Update profile, settings and password
 description: In this article, learn step-by-step instructions on how to update My Profile, Settings and Password in Customer Support Portal.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: customer-support
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Update profile, settings and password

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Quick Start Creative Buying Guide
 description: In this article, find information on getting a Xandr bidder customer started with creatives.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Quick start creative buying guide

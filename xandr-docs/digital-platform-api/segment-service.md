@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Segment Service
 description: Use the Segment service to create segment IDs for inventory page placement and store them in the server-side cookie store.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Segment service

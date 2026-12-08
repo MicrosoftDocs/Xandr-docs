@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Control Landing Page Load Visibility on iOS
 description: In this article, learn instructions for configuring the landing page load behavior when ads are clicked on iOS devices.
 ms.custom: ios-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Control landing page load visibility on iOS

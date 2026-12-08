@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Get Tag
 description: In this article, learn about the Get Tag function and its parameter with a detailed example.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Get Tag

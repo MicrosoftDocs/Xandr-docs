@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Universal Pixel Audiences and Conversions
 description: Learn how universal pixel lets you set up highly specific audiences and conversions based on complex rules.
 ms.date: 10/28/2023

@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Vendor Usage Report UI
 description: Find the release note for the new Vendor Usage Report introduced in the UI.
 ms.topic: release-notes
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Vendor usage report UI

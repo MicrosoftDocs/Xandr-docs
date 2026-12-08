@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize -  Publisher Guide for Deal Sync with DV360 
 description: Learn all about Microsoft Advertising's integration with the Display Video 360 (DV360) Seller API in this page. This page also covers steps in deal creation and best practices to be followed during deal set up.
 ms.date: 1/14/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: rupambaruah
+ms.author: v-garittar
 ---
 
 

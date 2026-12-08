@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Show Interstitial Ads on iOS
 description: This page gives an overview on the instructions and code samples that are required for showing interstitial ads on iOS.
 ms.custom: ios-sdk
 ms.date: 07/17/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: subramaniank
+ms.author: v-garittar
 ---
 
 # Show interstitial ads on iOS

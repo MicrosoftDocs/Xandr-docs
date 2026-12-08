@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Add a Microsoft Outlook Creative via the API
 description: This article provides specifications for Outlook creatives and shows you how to add them to the system via the creative service.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Add a Microsoft Outlook creative via the API

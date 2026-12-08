@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Planner Troubleshooting
 description: Learn about different possibilities and estimates in a planner and what you can infer from that. 
 ms.date: 10/28/2023

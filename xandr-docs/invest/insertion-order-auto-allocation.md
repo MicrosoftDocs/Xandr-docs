@@ -1,8 +1,9 @@
 ---
+author: rgaritta
 title: Insertion Order Auto Allocation 
 description: The Insertion Order Auto Allocation feature enables customers to set a budget at the Insertion order (IO) level and distribute it across Augmented line items evenly.
 ms.date: 04/12/2025
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Insertion Order Auto Allocation 

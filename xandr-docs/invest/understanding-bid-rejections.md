@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Understand Bid Rejections
 description: In this article, explore bid rejection causes, understand errors, and learn how buyers and sellers can resolve issues effectively.
 ms.date: 10/28/2023

@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Click-Through URL on iOS
 description: In this article, learn what click-through refers to and the methods used to implement it on iOS with examples.
 ms.custom: ios-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Click-through URL on iOS

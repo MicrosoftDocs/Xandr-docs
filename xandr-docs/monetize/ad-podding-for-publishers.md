@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Ad Podding for Publishers
 description: In this article, find information on what ad pods are, what video bumpers are, and how to enable ad podding for a placement.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Ad podding for publishers

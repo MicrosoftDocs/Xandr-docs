@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Deal Sync with The Trade Desk (FAQ)
 description: This page deals with FAQs on Deal Synchronization with The Trade Desk.
-ms.date: 11/13/2026
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 
@@ -28,8 +29,8 @@ Once the buyer accepts the deal, the **Active** label appears on the Microsoft M
 
 The following details are shared with The Trade Desk APIs:
 
-|  |  |  |
-|--|--|--|
+| Deal identifiers | Deal configuration | Pricing and creative requirements |
+|---|---|---|
 | - Deal Name<br> - Buyer Seat ID<br> - Seller Name<br> - Deal ID | - Deal Type<br> - Deal Auction Type<br> - Start Date<br> - End Date | - Currency<br> - Floor Price/Ask Price<br> - Allowed Media Types<br> - Allowed Creative Sizes |
 
 ## Will updates to existing The Trade Desk deals that were created before deal sync was enabled automatically update?

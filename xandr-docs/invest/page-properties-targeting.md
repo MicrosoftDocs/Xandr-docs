@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Page Properties Targeting
 description: Learn how to target impressions on the basis of the position of the creative tag on the page or based on values passed in the query string of the ad call.   
 ms.date: 09/27/2024

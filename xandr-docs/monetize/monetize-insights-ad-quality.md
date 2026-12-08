@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Ad Quality
 description: In this page, learn what is an Ad Quality and how it gets configured when the client joins our platform.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Ad quality

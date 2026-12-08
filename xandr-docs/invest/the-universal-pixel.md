@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Universal Pixel
 description: Learn about the universal pixel, which offers centralized data collection across multiple web pages for thorough ad campaign analysis and optimization.
 ms.date: 10/28/2023

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: July 8, 2024 - Modeled Audiences
 description: Find the release note for the new feature introduced in the Microsoft Invest UI - Modeled Audiences.
 ms.date: 07/08/2024

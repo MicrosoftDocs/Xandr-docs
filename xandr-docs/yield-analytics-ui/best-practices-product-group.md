@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Best Practices - Product group
 description: The article highlights using product groups to organize accounts, emphasizing efficiency and expediting work processes.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Best practices - Product group

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Amazon DSP Buying Guide
 description: In partnership with Amazon, Microsoft has created this guide to help Microsoft Monetize publishers and curators communicate with their buyers about accessing and targeting Monetize’s publisher inventory using Amazon as their DSP.
 ms.date: 1/27/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Amazon DSP buying guide

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: YM Floor Filter Service
 description: Explore the YM Floor Filter service to view a list of yield management (YM) floor rules that apply to a specific member.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # YM Floor Filter service

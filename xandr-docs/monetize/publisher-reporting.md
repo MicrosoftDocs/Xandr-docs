@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Publisher Reporting
 description: In this article, find links to resources about all publisher-level reports.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Publisher reporting

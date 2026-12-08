@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Choose the Programmatic Guaranteed Deal Type
 description: The article discusses when to create a Programmatic Guaranteed Deal by selecting this deal type on the screen for optimal results.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Choose the programmatic guaranteed deal type

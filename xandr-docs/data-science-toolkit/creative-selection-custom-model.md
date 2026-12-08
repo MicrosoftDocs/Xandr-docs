@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Data Science Toolkit - Creative Selection Custom Model
 description: Explore the process of assigning creatives using a custom model, with syntax explanations, detailed API workflow instructions, and illustrative examples.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-science-toolkit
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Data Science Toolkit - Creative selection custom model

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bid Request - FAQ
 description: In this article, find answers to some frequently asked questions regarding bid requests.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bid request - FAQ

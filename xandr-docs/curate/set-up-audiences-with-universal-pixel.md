@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Set Up Audiences with Universal Pixel
 description: In this article, learn step-by-step instructions on how to set up audiences with universal pixel.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Set up audiences with universal pixel

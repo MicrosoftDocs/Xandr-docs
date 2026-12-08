@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: View your Products Forecast
 description: Use the Forecast Management page to view a snapshot of your products' impressions forecast for the month specified by the time period filter.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # View your products forecast

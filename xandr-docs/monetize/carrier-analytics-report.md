@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Carrier Analytics Report
 description: Explore Carrier Analytics, analyze device performance, assess carrier impact on campaigns, and identify carriers for line items.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Carrier analytics report

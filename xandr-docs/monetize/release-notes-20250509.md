@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: May 09, 2025 - Reporting in Microsoft Monetize
 description: Explore the May 09, 2025 release, delving into Reporting in Microsoft Monetize
 ms.topic: release-notes
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # May 09, 2025 - Reporting in Microsoft Monetize

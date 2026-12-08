@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Welcome to Mobile
 description: Learn how advertising works on mobile apps. 
 ms.date: 10/28/2023

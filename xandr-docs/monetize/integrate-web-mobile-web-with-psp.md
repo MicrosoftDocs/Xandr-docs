@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Integrate Web/Mobile Web with PSP
 description: In this article, find information about how to integrate web and mobile web inventory with PSP.
 ms.date: 12/12/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: rupambaruah
+ms.author: v-garittar
 ---
 
 # Integrate web/mobile web with PSP

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Programmatic Guaranteed Deal with Third-Party Ad Server
 description: Explore the API setup guide to understand the process of creating and configuring a programmatic guaranteed (PG) deal using our API for Microsoft Monetize.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Programmatic Guaranteed deal with third-party ad server

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Viewability Rates for Guaranteed Views
 description: In this article, find information about viewability rates and how it affects how much a buyer is charged for guaranteed views.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Viewability rates for Guaranteed Views

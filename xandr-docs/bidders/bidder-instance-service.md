@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidder Instance Service
 description: Explore this article to understand the Bidder Instance service, including its JSON fields, REST API, and a detailed set of examples.
-ms.date: 7/6/2026
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidder Instance service
@@ -36,7 +37,7 @@ You will need to register the hostname/IP/port combination for each of your bidd
 | `ip_address` | yes | string | IP address for the bidder instance. |
 | `port` | yes | int | Port for the bidder instance. |
 | `last_activity` | no | timestamp | The timestamp of last modification to this bidder instance. |
-| `hostname` | no | varchar(128) | The hostname for the bidder instance (Be sure not to include 'https://' - eg. "hostname":"rtb.yourdomain.com") |
+| `hostname` | no | varchar(128) | The hostname for the bidder instance (Be sure not to include 'https://' - eg. "hostname":"rtb.example.com") |
 | `qps_limit` | no | int | The max queries per second sent to this bidder instance. |
 
 > [!NOTE]
@@ -86,7 +87,7 @@ $ cat bidder_instance
       "datacenter_id":4,
       "ip_address":"8.12.231.108",
       "port":8081,
-      "hostname":"rtb.yourdomain.com"
+      "hostname":"rtb.example.com"
    }
 }
 ```
@@ -174,7 +175,7 @@ $ curl -b cookies -c cookies 'https://api.adnxs.com/bidder-instance/2'
             "port":8081,
                         "qps_limit":75000
             "last_activity":"2016-12-31 19:51:13"
-            "hostname":"rtb.yourdomain.com"         }
+            "hostname":"rtb.example.com"         }
       ]
    }
 }
@@ -227,7 +228,7 @@ $ curl -b cookies -c cookies 'https://api.adnxs.com/bidder-instance/2'
             "ip_address":"64.210.63.124",
             "port":8081,
             "last_activity":"2016-12-31 19:51:13"
-            "hostname":"rtb.yourdomain.com"         }
+            "hostname":"rtb.example.com"         }
       ]
    }
    }

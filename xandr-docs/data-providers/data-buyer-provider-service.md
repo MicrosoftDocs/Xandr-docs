@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Data Buyer Provider Service
 description: In this page, learn how Data Buyer Provider Service allows you to view all activated buyers on the Data Marketplace that have access to your data and have activated data clearing with you.  
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Data buyer provider service

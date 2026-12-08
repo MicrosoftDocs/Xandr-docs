@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Submit a Support Request
 description: Submit and route support requests to the appropriate team directly from the customer support portal.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Submit a support request

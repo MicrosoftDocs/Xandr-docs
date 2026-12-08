@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Country Service
 description: In this article, learn about the Digital Platform API's Country service, their JSON fields, and REST API with thorough examples.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Country service

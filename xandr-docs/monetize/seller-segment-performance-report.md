@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Seller Segment Performance Report
 description: Learn how Seller Segment Performance Report helps sellers by providing data on the usage per segment, performance per segment and facilitating data clearing.  
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

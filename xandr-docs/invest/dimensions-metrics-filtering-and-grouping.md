@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Dimensions, Metrics, Filtering, and Grouping
 description: In this article, learn about the best ways to design your reports based on Dimensions, Metrics, Filtering, and Grouping.
 ms.date: 10/28/2023

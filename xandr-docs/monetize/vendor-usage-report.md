@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Vendor Usage Report
 description: Vendor Usage Report is a Network-level report providing details about data or platform usage, cost, and the line items/campaigns where vendor costs apply. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

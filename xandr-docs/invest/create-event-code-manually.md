@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Create Event Code Manually
 description: Learn how to create a code for your standard event using a template, and check the different names which can be given to them. 
 ms.date: 10/28/2023

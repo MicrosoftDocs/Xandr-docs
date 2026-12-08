@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Analyze CTR and Conversion Rate for Guaranteed Outcomes
 description: Calculate CTR and Conversion Rate using Clearing Event Units instead of default metrics for Guaranteed Outcomes.
 ms.date: 10/28/2023

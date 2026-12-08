@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Save an Availability Lookup
 description: Learn how to save a lookup for available inventory to run again later.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Save an availability lookup

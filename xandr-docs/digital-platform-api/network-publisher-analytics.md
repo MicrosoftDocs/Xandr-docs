@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Publisher Analytics
 description: Use the Network Publisher Analytics report to view granular performance data for specific publishers within a network, only available to network users.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network publisher analytics

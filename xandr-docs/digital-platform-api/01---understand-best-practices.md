@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Understand Best Practices
 description: In this article, understand and implement the best practices for Digital Platform APIs that ensure a smoothly operating integration.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Understand best practices

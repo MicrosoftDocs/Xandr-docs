@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Buy Triton Audio Inventory
 description: In this article, you’ll find information on the Triton Audio Ad Exchange, including testing ads and setting up a line item to target audio inventory. 
 ms.date: 10/28/2023

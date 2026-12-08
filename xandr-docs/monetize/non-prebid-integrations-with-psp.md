@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Non-Prebid Integrations With PSP
 description: In this article, learn about the non-prebid integrations with PSP.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Non-prebid integrations with PSP

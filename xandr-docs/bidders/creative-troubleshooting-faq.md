@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Creative Troubleshooting FAQ
 description: This topic covers Creative Troubleshooting FAQs. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Creative troubleshooting FAQ

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: App Installation Service
 description: The App Installation service allows app developers to install apps on client systems.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # App Installation service

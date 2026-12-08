@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Troubleshooting VAST Creatives
 description: In this article, find information about troubleshooting display issues with VAST creatives.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Troubleshooting VAST creatives

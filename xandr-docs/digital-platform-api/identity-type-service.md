@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Identity Type Service
 description: Explore the Identity Type service, including its JSON fields, methods for retrieval, creation, update, and deletion of an identifier illustrated with detailed examples.
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Identity Type service
@@ -110,7 +111,7 @@ The master setting to regulate if the identifier can be utilized in log-level da
 $ cat new_identifier.json
 {
   "identity_type": {
-      "source": "test.com",
+      "source": "example.com",
       "member_owner_id": 958,
       "requires_platform_resolution": true,
       "identity_resolver_check": true,
@@ -173,7 +174,7 @@ $ curl -b cookies -c cookies 'https://api.appnexus.com/identity-type?id=IDENTITY
     "status": "OK",
     "identity_type": {
         "id": IDENTITY_ID_001,
-        "source": "test.com",
+        "source": "example.com",
         "member_owner_id": 958,
         "requires_platform_resolution": true,
         "identity_resolver_check": true,

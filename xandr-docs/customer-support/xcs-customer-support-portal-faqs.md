@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Advertising Customer Support Portal FAQs 
 description: Explore FAQs on the Microsoft Advertising Customer Support Portal, providing insights into common queries for better understanding.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: customer-support
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Advertising Customer Support portal FAQs 

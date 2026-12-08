@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Deal Buyer Access Service
 description: The Deal Buyer Access service allows buyers to view negotiated deals with UI sellers and external supply partners for preferential pricing, exclusive inventory, and reduced competition. 
 ms.date: 2/18/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Deal Buyer Access service

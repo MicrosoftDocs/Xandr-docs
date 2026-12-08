@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Overview of Reporting Concepts
 description: This page explains concepts around reporting system like how the system handles data, creates report requests, types of data, and delivery mechanisms.
 ms.date: 10/28/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: View and Search for Saved Availability Lookups
 description: Learn how to view saved availability lookups if you have administrative permissions.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # View and search for saved availability lookups

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Add Premium Video Catalog Deals to Deal Lists
 description: In this article, learn how to use the Inventory Library to add Premium Video Catalog (PVC) deals to deal lists within Microsoft Invest.
 ms.date: 10/28/2023

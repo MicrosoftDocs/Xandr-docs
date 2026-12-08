@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Onboarding video supply
 description: Explore onboarding video strategies, adjust placements, update media types, test tags for seamless integration in learning.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Onboarding video supply

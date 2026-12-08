@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - Monthly Prediction Variability Data
 description: In this article, explore the resulting monthly prediction variability rates for applicable transactions on the platform.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidders - Monthly prediction variability data

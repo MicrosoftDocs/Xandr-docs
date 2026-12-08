@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Admin Log-Level Report
 description: Learn the process to use the Admin Log-Level report in order to run select queries for log-level data.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Admin Log-Level report

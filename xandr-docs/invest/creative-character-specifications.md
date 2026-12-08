@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Creative Character Specifications
 description: This page talks about valid and invalid VAST characters present in the VAST url as well as in the 3rd party segments attached to the creative.   
 ms.date: 09/11/2025

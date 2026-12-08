@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Enhanced Bidder Profiles Ad Type Targeting
 description: This article explains the hierarchy and ad type targeting for enhanced bidder profiles.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Enhanced Bidder profiles ad type targeting

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Buy-Side Setup with the Augmented Line Item
 description: In this article, find information about setting up the buy-side with the augmented line item.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Buy-side setup with the augmented line item

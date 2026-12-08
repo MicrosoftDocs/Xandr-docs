@@ -6,7 +6,8 @@ metadata:
   title: Yield Analytics API Reference Documentation
   description: Discover various reference docs about Yield Analytics API
   ms.topic: landing-page
-  ms.author: shsrinivasan
+  author: rgaritta
+  ms.author: v-garittar
   ms.service: publisher-monetization
   ms.subservice: yield-analytics-api
   ms.date: 10/21/2025

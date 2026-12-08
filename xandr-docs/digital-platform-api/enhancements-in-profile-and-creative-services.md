@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Enhancements in Profile and Creative Services
 description: A profile consists of targeting parameters, while creatives are the ads that are attached to the Smart line item.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Enhancements in profile and creative services 

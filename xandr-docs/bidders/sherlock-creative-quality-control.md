@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Sherlock - Creative Quality Control
 description: Learn how we use Sherlock to detect malicious content and assist our human auditors with ad quality. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Sherlock - Creative quality control

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Yield Analytics 8.76
 description: This page covers fixes/improvements/additions and integrations affected in Yield Analytics 8.76.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Yield Analytics 8.76

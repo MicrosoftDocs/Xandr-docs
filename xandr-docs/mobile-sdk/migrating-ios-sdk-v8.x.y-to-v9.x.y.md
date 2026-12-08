@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Migrating iOS SDK v8.x to v9.0.0
 description: Learn how to integrate the latest Mobile SDKs for iOS using CocoaPods, Carthage, XCFramework, and Swift Package Manager.
 ms.custom: ios-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Migrating iOS SDK v8.x to v9.0.0

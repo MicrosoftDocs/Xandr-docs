@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Object Limit Service
 description: Learn about the Object Limit service. Limits are set for various categories of content on the platform, including line items, campaigns, creatives, and domains.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Object Limit service

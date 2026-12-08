@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: December 13, 2016 - Breaking Change to Replace sizes with format on Bid Requests
 description: Explore transforming bid requests, replacing sizes with formats for a significant change in bid requests, aligning with OpenRTB standards.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # December 13, 2016 - Breaking change to replace sizes with format on bid requests

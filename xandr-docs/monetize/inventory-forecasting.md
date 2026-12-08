@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Inventory Forecasting
 description: In this article, learn what inventory forecasting is, its features, and how it works.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Inventory forecasting

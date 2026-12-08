@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Open Ad Clicks in the Native Browser on Android
 description: This article provides information on how to open ad clicks in the native browser on Android. By default, the SDK will open clicks in an in-app browser.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Open ad clicks in the native browser on android

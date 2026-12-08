@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Edit Seller Defaults
 description: This article provides instructions to edit seller defaults such as setting the eligibility and inventory trust for sellers.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Edit seller defaults

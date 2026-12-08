@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - View Your Object Limits
 description: Microsoft Advertising limits the number of object (line items, creatives, etc.) that you can have on the platform. Learn about the Object Limits Report that allows you to view these limits and proactively monitor your current usage.
 ms.date: 10/28/2023

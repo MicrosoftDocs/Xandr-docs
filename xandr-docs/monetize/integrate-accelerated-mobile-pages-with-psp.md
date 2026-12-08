@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Integrate Accelerated Mobile Pages with PSP
 description: In this article, find information about how to set up accelerated mobile pages (AMP) inventory with PSP.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Integrate accelerated mobile pages with PSP

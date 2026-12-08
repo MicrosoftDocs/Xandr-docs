@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Login to Micosoft Advertising Customer Support Portal
 description: This document outlines an overview of how to log in to the Microsoft Advertising Customer Support Portal.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: customer-support
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Login to Micosoft Advertising Customer Support portal

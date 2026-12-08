@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: October 2, 2015 - Bid Request Breaking Change
 description: In this article, learn about the bid request breaking change and more information about it.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # October 2, 2015 - Bid request breaking change

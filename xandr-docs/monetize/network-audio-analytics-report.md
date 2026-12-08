@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Audio Analytics Report
 description: Explore Network Audio Analytics, a tool that monitors and evaluates audio metrics between network buyers and sellers, enhancing evaluation.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network audio analytics report

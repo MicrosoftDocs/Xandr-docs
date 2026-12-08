@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Common Journey Maps
 description: Optimize user journeys with Yield Analytics, addressing issues like campaign delivery, capacity impact, and pricing trends.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Common journey maps

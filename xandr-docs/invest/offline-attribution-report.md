@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Offline Attribution Report
 description: In this page, learn what is Offline Attribution report and how it helps you track your line item's offline sales performance.
 ms.date: 10/28/2023

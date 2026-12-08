@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Viewability Targeting
 description: This article describes viewability targeting.
 ms.date: 10/28/2023

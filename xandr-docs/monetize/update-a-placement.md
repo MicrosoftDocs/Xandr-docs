@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Update a Placement
 description: This page provides an overview to update a placement. Learn to edit, delete, duplicate, and move placements in this page. 
-ms.date: 3/18/2026
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Update a placement
@@ -15,7 +16,7 @@ Placements are managed from **Inventory Manager**, where you can view placement 
 
 ---
 
-# Edit a placement
+## Edit a placement
 
 You can edit a placement using the **Placement Details** pane.
 
@@ -38,7 +39,7 @@ After making changes, select **Save**.
 
 ---
 
-# Move placements
+## Move placements
 
 You can move placements from one placement group to another placement group.
 
@@ -57,7 +58,7 @@ The placements are moved to the selected placement group.
 
 ---
 
-# Duplicate placements
+## Duplicate placements
 
 You can duplicate a placement to create a new placement with the same configuration.
 
@@ -76,7 +77,7 @@ A new placement is created using the same configuration as the original placemen
 
 After duplicating the placement, you can update the placement name, reserve price, or other settings as needed.
 
-## Set reserve price for duplicated placements
+### Set reserve price for duplicated placements
 
 You can set a reserve price for the duplicated placement to define the minimum CPM buyers must meet to serve an ad on the placement.
 
@@ -93,13 +94,13 @@ The updated reserve price applies to all demand sources bidding on the placement
 
 ---
 
-# Delete placements
+## Delete placements
 
 You can delete placements that are no longer needed.
 
 Deleting a placement permanently removes it from Inventory Manager.
 
-## Step 1. Select placements
+### Step 1. Select placements
 
 1. Navigate to **Publishers > Inventory Manager**.
 2. Use the **Select Publisher** dropdown to search for the publisher you want to work with.
@@ -107,7 +108,7 @@ Deleting a placement permanently removes it from Inventory Manager.
 4. Expand the placement group containing the placements you want to delete.
 5. Check the boxes for the placement or placements you want to delete.
 
-## Step 2. Confirm deletion
+### Step 2. Confirm deletion
 
 1. Select **Delete** in the table header.
 2. Confirm the deletion when prompted.

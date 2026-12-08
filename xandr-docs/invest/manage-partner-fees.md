@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Manage Partner Fees
 description: In this article, find instructions to view, modify, or delete a partner fee.
 ms.date: 10/28/2023

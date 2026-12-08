@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidder Service
 description: In this article, learn about bidder service, their JSON fields, REST API, along with a detailed set of examples.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidder service

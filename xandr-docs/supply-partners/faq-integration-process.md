@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: FAQ - Supply Partner Integration Process
 description: This article addresses the frequently asked questions on the process of integrating supply partners.
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # FAQ - Supply partner integration process
@@ -27,7 +28,7 @@ Xandr currently runs five datacenters: LAX1 in Los Angeles, NYM2 in North Bergen
 
 ### How can I test latency to the different datacenters?
 
-To test latency to the east coast data center (New York Metro), you can ping [jump.nym1.adnxs.net](https://jump.nym1.adnxs.net/). The West coast data center can be pinged with [jump.lax1.adnxs.net](https://jump.lax1.adnxs.net/) and the European data center is available at [jump.ams1.adnxs.net](https://jump.ams1.adnxs.net/).
+To test latency to the east coast data center (New York Metro), you can ping `jump.nym1.adnxs.net`. The West coast data center can be pinged with `jump.lax1.adnxs.net` and the European data center is available at `jump.ams1.adnxs.net`.
 
 ### Your prerequisite checklist mentions global auction timeout limits and latency measurement to our (the SSPs) IPs. Can you please specify what type of testing will be performed for this activity?
 

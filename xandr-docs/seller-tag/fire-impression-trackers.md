@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Fire Impression Trackers
 description: In this article, learn about the Fire Impression Trackers function and its parameter with a detailed example.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Fire Impression Trackers

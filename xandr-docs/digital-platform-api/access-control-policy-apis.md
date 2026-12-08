@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Access Control Policy APIs
 description: In this article, explore information about Access Control Policy APIs and its related topics.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Access control policy APIs

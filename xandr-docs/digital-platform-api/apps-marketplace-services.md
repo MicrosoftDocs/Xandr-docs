@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Apps Marketplace Services
 description: Apps Marketplace services allow app developers to view and control certain aspects of the apps they have added to the marketplace.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Apps Marketplace services

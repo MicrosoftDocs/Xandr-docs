@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Postal Code Lists
 description: Utilize postal codes for precise hyperlocal targeting, enhancing advertiser strategies with detailed postal code lists.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Postal code lists

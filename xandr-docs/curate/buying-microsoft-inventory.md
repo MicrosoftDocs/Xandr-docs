@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Buy Microsoft Inventory
 description: Learn how to buy, create, and target Microsoft inventory. This article explains ways to buy inventory from a specific Microsoft publisher.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Buy Microsoft inventory

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Create a Custom Deal
 description: Create tailored deals, specify sellers, buyer, inventory, geography, segments, sizes, and attributes. Buyers access deals via line items or campaigns.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Create a custom deal

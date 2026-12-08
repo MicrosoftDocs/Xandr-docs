@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Yield Analytics 8.9
 description: Learn about Internationalization and how this feature affects items within Yield Analytics like Currency symbols and local settings. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Yield Analytics 8.9

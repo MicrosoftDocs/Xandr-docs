@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Microsoft Monetize (March 6, 2026) Deal sync status visibility and filtering
 description: Learn about Deal sync status visibility and filtering
 ms.topic: release-notes
-ms.date: 03/06/2026
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: rbaruah
+ms.author: v-garittar
 ---
 
 # Deal sync status visibility and filtering
@@ -61,5 +62,5 @@ This allows you to quickly identify deals that are:
 
 ## Related topics
 
-- [Explore and manage deals](explore-and-manage-deals.md)
-- [View deal details](view-deal-details.md)
+- [Explore and manage deals](deals-screen-in-microsoft-monetize.md)
+- [View deal details](deals-screen-in-microsoft-monetize.md#side-pane-row-click)

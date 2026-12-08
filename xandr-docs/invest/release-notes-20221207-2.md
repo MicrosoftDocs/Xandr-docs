@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: December 7, 2022 - New Feature - Insertion Order (IO) Duplication
 description: Explore information on the new feature "Insertion Order (IO) Duplication" available for all Microsoft Invest clients.
 ms.date: 10/28/2023

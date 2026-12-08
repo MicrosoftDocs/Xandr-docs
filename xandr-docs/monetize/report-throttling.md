@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Report Throttling
 description: Learn how report requests are throttled at both the member and user levels. This page explains about the different limits set on users and how they are applied.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

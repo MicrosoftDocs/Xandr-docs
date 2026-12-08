@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Targeting Key Service
 description: Use the Targeting Key and Targeting Value services to define your own key/value combinations for use in targeting on line items and campaigns.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Targeting Key service

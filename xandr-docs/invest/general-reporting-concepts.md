@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - General Reporting Concepts
 description: This article explains the reporting system's handling of data, efficient report requests, data types, filtering, grouping, and delivery mechanisms.
 ms.date: 10/28/2023

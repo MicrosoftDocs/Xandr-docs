@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: VAST Extension Template Service
 description: Explore the VAST Extension Template service, offering a template for entering and saving custom extensions from a VAST file.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # VAST Extension Template service

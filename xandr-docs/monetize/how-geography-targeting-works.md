@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - How Geography Targeting Works
 description: In this article, learn how geography targeting works.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - How geography targeting works

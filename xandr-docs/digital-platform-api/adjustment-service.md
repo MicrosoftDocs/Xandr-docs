@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Adjustment Service
 description: This article explains about the Adjustment service and the types.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Adjustment service

@@ -1,9 +1,10 @@
 ---
+author: rgaritta
 title: Microsoft Invest - October 18, 2024 - Household Attribution
 description: Find the release note for household attribution on Microsoft Invest.
 ms.date: 10/18/2024
 ms.topic: release-notes
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Invest - October 18, 2024: Household Attribution

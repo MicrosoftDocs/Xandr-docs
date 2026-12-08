@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Publisher Analysis - Cross Network CPA and CPC
 description: In this article, learn what cross network CPA/CPC is and how it affects the dynamic learn algorithm.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Publisher analysis - Cross network CPA and CPC

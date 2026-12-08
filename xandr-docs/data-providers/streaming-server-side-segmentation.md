@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Streaming Server-Side Segmentation
 description: In this article, learn about the use cases and workflow for streaming server-side segmentation.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Streaming server-side segmentation

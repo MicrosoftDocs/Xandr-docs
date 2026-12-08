@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Identifiers - Distinct ID Report
 description: In this article, learn about the Distinct IDs report along with the dimensions and metrics associated with it.
 ms.date: 7/6/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Identifiers: Distinct ID report

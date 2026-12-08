@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Deal Line Item API Setup Guide
 description: Learn the process of setting up an API implementation of a Deal Line Item to target a deal.
 ms.date: 5/22/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Deal Line Item API setup guide

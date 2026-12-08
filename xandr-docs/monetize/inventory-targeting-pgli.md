@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Inventory Targeting
 description: In this article, find information about inventory targeting and instructions for how to target universal and custom categories for Programmatic Guaranteed line items.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Inventory targeting

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Create a Placement Tag Macro
 description: In this article, find information on how to create and set up a placement tag macro.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Create a placement tag macro

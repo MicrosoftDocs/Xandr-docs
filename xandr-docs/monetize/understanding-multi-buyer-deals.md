@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Understanding Multi-Buyer Deals
 description: In this article, find information about multi-buyer deals and the advantages that they offer to sellers.
 ms.date: 1/14/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Understanding multi-buyer deals

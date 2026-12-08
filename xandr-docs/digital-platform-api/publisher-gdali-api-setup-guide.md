@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Publisher GDALI API Setup Guide
 description: Use our API setup guide to learn the process of creating and configuring a Guaranteed Delivery Augmented Line Item (GDALI).
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Publisher GDALI API setup guide

@@ -1,4 +1,5 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Data Marketplace Partners
 description: Find a list of third-party data providers available through the Microsoft Curate Data Marketplace, including their locations and data types.
 ms.date: 10/06/2026

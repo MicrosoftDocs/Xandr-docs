@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: iOS 14.0 FAQ(s)
 description: In this article, explore the frequently asked questions (FAQs) about Apple's iOS 14.0 release in relation to the iOS SDK.
 ms.custom: ios-sdk
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # iOS 14.0 FAQ(s)
@@ -60,7 +61,7 @@ If the user is in iOS14 and the app has not updated to v7.6.2+ of the SDK, AdReq
 - [Conversant](https://www.conversantmedia.com/)
 - [Tune (formerly HasOffers)](https://www.tune.com/)
 - [Adjust](https://www.adjust.com/)
-  - [Adjust Network Integrations Page](https://help.adjust.com/en/article/integrated-partners)
+  - [Adjust Network Integrations Page](https://help.adjust.com/en/article/skadnetwork-partner-integrations)
   - [Adjust Partner Page (Click URL Builder)](https://partners.adjust.com/index.md)
 
 Go here (log in required) for instructions to integrate these vendors with your app and have them report back to your Xandr account.

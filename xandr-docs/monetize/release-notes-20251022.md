@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - October 22, 2025 - Automated Deal Archival 
 description: Automated Deal Archival in Microsoft Monetize ensures auctions are running efficiently on the Microsoft Advertising platform.
 ms.topic: release-notes
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Publisher Analytics
 description: Explore the Publisher Analytics report to view revenue and profit data across a specific publisher's sites and placements.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Publisher Analytics

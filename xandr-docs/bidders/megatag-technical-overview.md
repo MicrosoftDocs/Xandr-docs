@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: MegaTag Technical Overview
 description: In this article, learn about MegaTag program and its operation during a single page load through a detailed walkthrough.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # MegaTag technical overview

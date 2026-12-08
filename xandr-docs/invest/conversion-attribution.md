@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Conversion Attribution
 description: This page covers the conversion attribution process and the three types of conversion pixels View, Click and Hybrid.    
 ms.date: 10/28/2023

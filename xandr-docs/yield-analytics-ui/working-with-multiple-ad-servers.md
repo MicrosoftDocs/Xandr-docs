@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Working With Multiple Ad Servers
 description: This article provides details about how you can work with multiple ad servers.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Work with multiple ad servers

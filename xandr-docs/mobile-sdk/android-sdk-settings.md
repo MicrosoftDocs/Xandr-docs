@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Android SDK Settings
 description: In this article, find information about the various Android SDK settings to help you in the development of your app. 
 ms.custom: android-sdk
 ms.date: 09/18/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Android SDK settings

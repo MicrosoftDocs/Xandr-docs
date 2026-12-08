@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Request Ads over HTTPS on Android
 description: This article provides information on requesting ads over HTTPS on Android.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Request ads over HTTPS on Android

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Work with Segments
 description: In this article, learn about segment pixels. 
 ms.date: 10/28/2023

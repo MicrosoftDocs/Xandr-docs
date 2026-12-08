@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Curator Bid Error Report
 description: Explore this article to understand the Curator Bid Error report, including its metrics, dimensions, and a detailed guide on running a report.
 ms.date: 6/17/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Curator Bid Error report

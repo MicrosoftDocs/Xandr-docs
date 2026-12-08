@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - VAST Check
 description: Explore VAST and VPAID video creative checks for bidders, understanding potential outputs, and implementing corrective actions with third-party XML.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidders - VAST check

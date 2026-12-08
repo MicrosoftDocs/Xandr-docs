@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Digital Services Act
 description: The article introduces Digital Service Act (DSA) by the EU, focusing on transparency in digital advertising for user protection and accountability.
 ms.date: 02/06/2023

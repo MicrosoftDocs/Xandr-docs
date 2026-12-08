@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Yield Analytics 7.15
 description: In this page, learn about Support Period to Log Date, changes made in the filters of Analyzer and Reports, and recent fixes. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Yield Analytics 7.15

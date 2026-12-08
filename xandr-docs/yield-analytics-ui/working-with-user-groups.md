@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Work With User Groups
 description: Learn how by having administrative permissions you can add, edit, duplicate, search, and delete a User Group.  
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Work with user groups

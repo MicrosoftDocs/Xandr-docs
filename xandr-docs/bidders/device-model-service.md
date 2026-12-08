@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - Device Model Service
 description: Explore a device model service categorizing mobiles by make and model, citing Apple as an example for make and iPhone for model.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidders - Device model service

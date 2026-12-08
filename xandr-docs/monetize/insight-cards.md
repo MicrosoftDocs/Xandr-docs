@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Insight Cards 
 description: Learn about Monetize Insights, which identifies issues and opportunities to help sellers monitor and optimize revenue on the platform.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Insight cards

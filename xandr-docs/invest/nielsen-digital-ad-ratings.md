@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Measure Demographic Targeting Success with Nielsen Digital Ad Ratings
 description: In this page, learn how you can activate Nielsen DAR for your line item and gain insight on the demographics of your targeted audiences.   
 ms.date: 09/30/2024

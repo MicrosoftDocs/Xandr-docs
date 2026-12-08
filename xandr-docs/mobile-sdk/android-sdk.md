@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Android SDK Overview
 description: In this article, find resources about Xandr's Mobile SDK for Android.
 ms.custom: android-sdk
 ms.date: 09/03/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Android SDK Overview

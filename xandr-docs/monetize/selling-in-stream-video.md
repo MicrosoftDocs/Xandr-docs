@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Selling In-Stream Video
 description: This page covers advantages of trafficking in-stream video placements via the Microsoft Advertising platform.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

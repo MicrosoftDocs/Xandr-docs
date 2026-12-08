@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Native Custom Key Service
 description: Use the Native Custom Key service to view and store custom key values for members' ads with a creative format ID of 12.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Native Custom Key service

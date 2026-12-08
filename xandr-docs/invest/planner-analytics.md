@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Planner Analytics
 description: Learn how planner visualizations can guide your media plan and help you understand the capability of specific campaigns. 
 ms.date: 10/28/2023

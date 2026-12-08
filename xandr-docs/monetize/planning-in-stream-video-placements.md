@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Planning In-Stream Video Placements
 description: In this article, find information about the factors to be considered while creating placements and placement groups for in-stream video inventory.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Planning in-stream video placements

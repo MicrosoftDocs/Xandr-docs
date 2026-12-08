@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Curator Bid Error Report
 description: Learn how Curator Bid Error Report helps you gain insight into rejected demand through a randomly selected set of 5% of the errors logged on the Microsoft Advertising platform.  
 ms.date: 6/17/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

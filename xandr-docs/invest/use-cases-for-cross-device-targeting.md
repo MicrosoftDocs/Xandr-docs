@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Use Cases for Cross-Device Targeting and Measurement
 description: Learn how cross-device targeting and measurement can provide better customer experience by resolving the number of times a customer sees an ad or by extending audience reach to different new devices.
 ms.date: 10/28/2023

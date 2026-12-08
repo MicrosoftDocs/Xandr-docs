@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Create a Placement
 description: In this article, find information on how to create and set up a placement.
 ms.date: 3/18/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Create a placement

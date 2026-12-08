@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Preemptive Tags
 description: In this article, learn about Preemptive tags and how they work.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Preemptive tags

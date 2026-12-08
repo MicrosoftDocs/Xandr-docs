@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Control Your Deals with Sellers
 description: On the Deals screen, learn how to set deal review preferences, accept or decline deals, manage status and assign deal alias.   
 ms.date: 10/28/2023

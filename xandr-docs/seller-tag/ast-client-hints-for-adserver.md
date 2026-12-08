@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: User Agent Client Hints
 description: In this article, find information about what User-Agent Client Hints API is and how it works.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # User Agent Client Hints

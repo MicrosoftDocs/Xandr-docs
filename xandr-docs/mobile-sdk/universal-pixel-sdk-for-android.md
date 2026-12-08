@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Universal Pixel SDK for Android
 description: This document is an overview on how publishers can integrate and install the Universal Pixel SDK (Pixie SDK) for Android.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

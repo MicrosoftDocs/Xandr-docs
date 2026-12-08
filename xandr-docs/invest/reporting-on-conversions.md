@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Conversion Reports
 description: In this article, learn about conversion pixels and how you can use reports to troubleshoot your advertiser's conversion pixels.
 ms.date: 10/28/2023

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Assign a Default Creative to a Placement
 description: In this article, find step-by-step instructions on how to assign a default creative to a placement.
 ms.date: 3/18/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Assign a default creative to a placement

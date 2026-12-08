@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: API Services
 description: In this article, find links to resources about the various API services available. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # API services

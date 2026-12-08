@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Conversion Pixels Advanced
 description: Learn about options that are available while creating and exporting conversion pixels. This page also covers different conversion pixel parameters.  
 ms.date: 10/09/2024

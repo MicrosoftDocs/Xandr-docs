@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - User ID Mapping with getUID and mapUID
 description: In this page, to insert internal offline data about users into Microsoft Advertising, we talk about two pixel calls, mapUID and getUID.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

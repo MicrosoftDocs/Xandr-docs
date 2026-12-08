@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Create an Impression Tracker
 description: In this page, learn to create an impression tracker, associate it with a line item, publisher, placement, payment rule and export it for use with creatives served by an external ad server.
 ms.date: 10/28/2023

@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Dismiss Interstitials on User Click
 description: In this article, learn how to dismiss interstitial ads when users click, including instructions, methods, and examples.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Dismiss interstitials on user click

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Monitor Line items 
 description: This page is an overview on Line items. Learn how to access the Seller Monitoring Workflow (SMW) feature for Line items from any Microsoft Monetize screen.
 ms.date: 10/28/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

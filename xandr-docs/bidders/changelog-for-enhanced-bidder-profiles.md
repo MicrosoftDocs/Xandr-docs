@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Changelog for Enhanced Bidder Profiles
 description: This page covers changes in Legacy Bidder Profile Behavior and Enhanced Bidder Profile Behavior in tabular form.   
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 
@@ -15,7 +16,7 @@ Document to cover all changes between legacy bidder profiles and Enhanced Bidder
 ## Changes in targeting
 
 | Category | Legacy Bidder Profile Behavior | Enhanced Bidder Profile Behavior | More information |
-|--|--|--|--|
+|---|---|---|---|
 | # of Fields | 30+ targetable fields | 11 targetable fields | [Enhanced Bidder Profiles](enhanced-bidder-profiles.md) |
 | Ad Type Targeting | - No explicit way to target or block ad types <br> - User could target the 1x1 size for native/video creatives | - Explicit ad type targeting field <br> - User must explicitly exclude an ad type in the bidder profile to not receive that type of traffic | [Hierarchy and Ad Type Targeting](hierarchy-and-ad-type-targeting-for-enhanced-bidder-profiles.md) |
 | Country Targeting | Can include/exclude a list of countries or regions | Behavior remains the same as legacy profile behavior |  |
@@ -24,9 +25,9 @@ Document to cover all changes between legacy bidder profiles and Enhanced Bidder
 | Nonaudited Url Action | If this is set to "exclude", all inventory that has not been audited by Xandr will be excluded. Otherwise, all inventory will be included. | Behavior remains the same as legacy profile |  |
 | Passthrough Percent | The percent (50 = 50%) of bid requests which satisfy your profile targeting that you receive, set in increments of 0.1. Requests sent are randomly chosen, although you can choose to always receive requests for users in segments of members associated with your bidder. If set to 0, you will only receive requests for users in your members' segments. | Not available. Bidder should use QPS caps instead. | [Bidder Instance Service](bidder-instance-service.md) |
 | Segment Targeting | - Could either AND or OR across targeted segments <br> - Could either include/exclude on individual segments | Not available. |  |
-| Seller Targeting | Can include/exclude individual seller members | - Can target "Exchanges" <br> - Can still include/exclude certain members <br> - Can not individually include members who belong to the Direct Exchange (ID 1) | [Exchange Service](exchange-service.md) |  |
-| Size Targeting | Size targets apply to all ad types | - Size targets are specific to banner and video <br> - Size targets for banner/video are set separately <br> - User can not target size 1x1 or 0x0. | [Hierarchy and Ad Type Targeting](hierarchy-and-ad-type-targeting-for-enhanced-bidder-profiles.md) |  |
-| Supply Types Targeting | Can include/exclude supply Types | Behavior remains the same as legacy profile |
+| Seller Targeting | Can include/exclude individual seller members | - Can target "Exchanges" <br> - Can still include/exclude certain members <br> - Can not individually include members who belong to the Direct Exchange (ID 1) | [Exchange Service](exchange-service.md) |
+| Size Targeting | Size targets apply to all ad types | - Size targets are specific to banner and video <br> - Size targets for banner/video are set separately <br> - User can not target size 1x1 or 0x0. | [Hierarchy and Ad Type Targeting](hierarchy-and-ad-type-targeting-for-enhanced-bidder-profiles.md) |
+| Supply Types Targeting | Can include/exclude supply Types | Behavior remains the same as legacy profile |  |
 
 ## Change in logic
 

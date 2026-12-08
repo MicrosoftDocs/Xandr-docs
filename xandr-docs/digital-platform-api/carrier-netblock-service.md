@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Carrier Netblock Service
 description: In this article, learn about the Carrier Netblock service, their JSON fields, and REST API with thorough examples.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Carrier Netblock service

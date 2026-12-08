@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Best Practices
 description: In this article, explore the essential best practices that Supply Partners must adhere to in order to maintain good standing and gain access to the open exchange.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Best practices

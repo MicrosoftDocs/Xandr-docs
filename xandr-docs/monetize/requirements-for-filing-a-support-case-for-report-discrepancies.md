@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Requirements for Filing a Support Case for Report Discrepancies
 description: Learn about requirements for filing a support case for Report Discrepancies in this page. 
 ms.date: 4/5/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

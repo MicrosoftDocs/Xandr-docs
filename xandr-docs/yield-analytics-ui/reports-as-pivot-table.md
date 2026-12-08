@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Reports as Pivot Table
 description: Yield Analytics reporting is easy to use if you are familiar with using pivot tables. Both systems essentially work the same way.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Reports as pivot table

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Work with Advertisers
 description: Learn more about working with advertisers.
 ms.date: 10/28/2023

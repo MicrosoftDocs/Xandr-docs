@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Nielsen Digital Ad Ratings - Audience Profile Report
 description: The Nielsen Digital Ad Ratings (DAR) Audience Profile report tracks impressions and demographics of digital ads. Demographic measuring must be enabled for use.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Nielsen Digital Ad Ratings - Audience Profile report

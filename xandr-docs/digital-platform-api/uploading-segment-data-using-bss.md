@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Uploading Segment Data Using BSS
 description: Explore the multi-step process on how to add your segment file to the system.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Uploading segment data using BSS

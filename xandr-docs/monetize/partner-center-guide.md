@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Partner Center Guide
 description: Explore the Partner Center to unlock potential with buyers and sellers. Discover partners, cultivate relationships, motivate, and track success.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Partner Center guide

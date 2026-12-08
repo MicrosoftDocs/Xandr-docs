@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Troubleshooting Invalid Users
 description: In this article, explore ways to troubleshoot invalid users.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Troubleshooting invalid users

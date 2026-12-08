@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Anatomy of the Availability Lookup Page
 description: In this article, learn the layout of the Availability Lookup page.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Anatomy of Availability Lookup page

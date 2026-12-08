@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Curated Deal Ad Quality API Setup Guide
 description: Learn the process of creating and configuring a curated deal ad quality through the API
 ms.date: 10/27/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Curated deal ad quality API setup guide

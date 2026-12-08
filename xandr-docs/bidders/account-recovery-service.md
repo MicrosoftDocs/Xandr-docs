@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - Account Recovery Service
 description: In this article, learn how to reset your Xandr password or retrieve your Xandr username using the Account Recovery Service.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidders - Account recovery service

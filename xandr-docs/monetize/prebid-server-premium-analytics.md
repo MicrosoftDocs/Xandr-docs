@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Prebid Server Premium Analytics
 description: In this article, find information about the reports that can retrieve Prebid Server Premium (PSP) activity.
 ms.date: 7/6/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Prebid Server Premium analytics

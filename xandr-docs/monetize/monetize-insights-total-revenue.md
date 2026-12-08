@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title:  Monetize Insights Total Revenue Dashboard
 description: This page gives an overview of Total Revenue tab of Monetize Insights and how you can use it to monitor business performance and key performance indicators (KPIs).  
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Monetize insights total revenue dashboard

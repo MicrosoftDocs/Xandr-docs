@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Show Banner Video (Outstream) ads on iOS
 description: The Mobile SDK supports serving multiple creative formats through a single banner entry point. This page talks about constraints in doing so. Also, learn steps to enable a mix of VAST Video and HTML Banner Ads.
 ms.custom: ios-sdk
 ms.date: 2/18/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Show Banner Video (Outstream) ads on iOS

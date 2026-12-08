@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - Object Limit Service
 description: In this article, learn about bidders Object Limit service, their JSON fields, and REST API with a detailed set of examples.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidders - Object Limit service

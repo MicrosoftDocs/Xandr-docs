@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Selling Billing Report
 description: Use the Selling Billing report to view billing data across direct publishers, advertisers, and platform buyers.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Selling Billing report

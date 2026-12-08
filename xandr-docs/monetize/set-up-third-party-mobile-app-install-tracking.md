@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Set Up Third-Party Mobile App Install Tracking
 description: Explore third-party mobile app install tracking, set it up with an external vendor, and grasp server-side conversion tracking. Access extra documentation.
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Set up third-party mobile app install tracking
@@ -26,7 +27,7 @@ These are examples of partners that have integrated with Microsoft Advertising f
 - TapSense
 - [Tune (formerly HasOffers)](https://www.tune.com/)
 - [Adjust](https://www.adjust.com/)
-  - [Adjust Network Integrations Page](https://help.adjust.com/en/article/integrated-partners)
+  - [Adjust Network Integrations Page](https://help.adjust.com/en/article/skadnetwork-partner-integrations)
   - [Adjust Partner Page (Click URL Builder)](https://partners.adjust.com/index.md)
 
 ## Set up third-party mobile app install tracking

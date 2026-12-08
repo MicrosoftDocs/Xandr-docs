@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - User Service
 description: Explore managing API access for individuals or groups with the User Service. Categorize users as bidders or members.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidders - User service

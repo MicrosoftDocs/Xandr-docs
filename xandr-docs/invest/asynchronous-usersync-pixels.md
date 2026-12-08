@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Asynchronous Usersync Pixels
 description: Learn how a technical upgrade has enabled User syncing to happen after a publisher's page has finished loading and how this will benefit publishers.
 ms.date: 10/28/2023

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Supply Type Targeting
 description: Explore supply type targeting specific supply types through the Inventory Type field in line item setup to streamline supply type focus.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Supply type targeting

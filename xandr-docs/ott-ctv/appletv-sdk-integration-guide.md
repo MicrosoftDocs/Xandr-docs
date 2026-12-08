@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: AppleTV SDK Integration Guide
 description: In this article, learn how to integrate Xandr's AppleTV SDK into your AppleTV application, the available customization options, best practices, and recommendations.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: ott-ctv
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # AppleTV SDK integration guide

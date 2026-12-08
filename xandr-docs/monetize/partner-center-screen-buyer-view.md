@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Partner Center Screen - Buyer View
 description: Explore Partner Center where you can view preferred partners, search sellers, and review impression and click statistics for each.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Partner Center screen - Buyer view

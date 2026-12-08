@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Digital Buying
 description: This page gives a list of documents that you will get as a Digital Buyer. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

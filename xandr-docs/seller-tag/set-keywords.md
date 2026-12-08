@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Set Keywords
 description: This function sets the keywords for the specified `targetId`. This page also lists parameters that can be sent as arguments in the function along with an example. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

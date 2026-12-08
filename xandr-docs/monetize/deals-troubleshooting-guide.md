@@ -1,4 +1,5 @@
 ---
+author: rgaritta
 title: Deals Troubleshooting Guide
 description: Use deal configuration and delivery metrics to troubleshoot Microsoft Monetize deals that aren't delivering as expected.
 ms.date: 09/01/2026

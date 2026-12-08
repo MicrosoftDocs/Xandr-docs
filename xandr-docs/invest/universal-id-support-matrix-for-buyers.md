@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Universal ID Support Matrix for Buyers
 description: This article provides a summary of the Universal IDs that are supported by Microsoft Invest.
 ms.date: 10/28/2023

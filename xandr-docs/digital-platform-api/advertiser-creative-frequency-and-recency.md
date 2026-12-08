@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Advertiser Creative Frequency and Recency
 description: Use the Advertiser Creative Frequency and Recency report to view creative data for a specific advertiser based on the frequency and recency of user views.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Advertiser creative frequency and recency

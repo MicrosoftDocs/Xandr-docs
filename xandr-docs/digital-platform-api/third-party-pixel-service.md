@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Third-Party Pixel Service
 description: Use the Third-party Pixel service to upload and modify third-party creative pixels, and attach them to advertisers, or creatives.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Third-party Pixel service

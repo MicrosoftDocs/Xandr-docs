@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Device Make Service
 description: Use the Device Make service to allow users to see registered makes of mobile devices in the system for targeting in mobile campaigns.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Device Make service

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Finance - Understanding Invalid Traffic
 description: In this article, learn the process of submitting claims and simplifying refunds for buyers (excluding bidders) who have purchased invalid traffic.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: finance
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Finance - Understanding invalid traffic

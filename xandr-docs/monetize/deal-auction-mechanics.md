@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Deal Auction Mechanics
 description: A deal auction can be open or private, depending on how the seller defined the deal. Learn about open and private auctions with examples in this page.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Deal auction mechanics

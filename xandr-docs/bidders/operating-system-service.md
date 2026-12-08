@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - Operating System Service
 description: In this article, learn about bidders operating system service, their JSON parameters, and REST API with an example.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidders - Operating system service

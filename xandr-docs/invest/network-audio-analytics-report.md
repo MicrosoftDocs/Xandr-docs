@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Member Audio Analytics Report
 description: Use the Member Audio Analytics report to view audio event metrics across multiple buyers and sellers.
 ms.date: 10/28/2023

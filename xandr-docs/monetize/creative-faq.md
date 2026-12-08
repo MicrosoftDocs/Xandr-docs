@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Creative FAQ
 description: In this article, find answers to frequently asked questions regarding creatives.
 ms.date: 09/29/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Creative FAQ

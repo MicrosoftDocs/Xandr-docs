@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Guaranteed Delivery Auction Mechanics
 description: Explore the Guaranteed Delivery Auction Mechanics option which available only to Microsoft Advertising Ad Server customers.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Guaranteed delivery auction mechanics

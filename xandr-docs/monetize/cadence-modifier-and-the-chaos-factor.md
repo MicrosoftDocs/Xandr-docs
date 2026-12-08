@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Cadence Modifier and the Chaos Factor
 description: Explore how Cadence Modifier shapes bids, factoring in frequency and recency for precise bid amount determination.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Cadence modifier and the chaos factor

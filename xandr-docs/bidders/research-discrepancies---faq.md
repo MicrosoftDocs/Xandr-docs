@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Research Discrepancies
 description: In this article, find instructions for researching and resolving discrepancy issues.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Research discrepancies

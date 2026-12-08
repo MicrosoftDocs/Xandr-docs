@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Cross-Partner Settings Service
 description: In this article, learn about the Cross-Partner Settings service, their parameters, session data, and responses with thorough examples.
 ms.date: 4/7/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Cross-Partner Settings service

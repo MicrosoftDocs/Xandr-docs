@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Foreign Exchange Margin
 description: Explore Microsoft Advertising's FX Margin strategy, managing non-USD media costs to mitigate currency risks in monthly transactions.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Foreign exchange margin

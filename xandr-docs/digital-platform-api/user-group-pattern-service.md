@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: User Group Pattern Service
 description: Explore the User Group Pattern service, allowing you to segment a hypothetical audience into five distinct buckets.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # User Group Pattern service

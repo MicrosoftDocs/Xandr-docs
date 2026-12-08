@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Buy Microsoft Video Inventory 
 description: Explore how Microsoft video inventory blends programmatic buying's targeting with interactive ad formats. Learn types and creative specifications.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Buy Microsoft video inventory

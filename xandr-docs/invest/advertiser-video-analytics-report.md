@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Advertiser Video Analytics Report
 description: Use the Advertiser Video Analytics report to view video event metrics for a specific advertiser.
 ms.date: 10/28/2023

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Data Science Toolkit - ALI Workflow with Custom Models
 description: Explore a detailed guide on how to create and seamlessly associate custom models with an Augmented Line Item (ALI).
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-science-toolkit
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Data Science Toolkit - ALI workflow with custom models

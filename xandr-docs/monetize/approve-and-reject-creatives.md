@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Approve and Reject Creatives
 description: In this article, find information about how to access creative details and how to accept or reject a creative as a seller.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Approve and reject creatives

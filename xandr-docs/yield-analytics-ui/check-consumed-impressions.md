@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Check Consumed Impressions
 description: Explore Orders Dashboard, use Impressions widget for pie charts (order/advertiser/order line) in specified date range. Adjust/view details as needed.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Check consumed impressions

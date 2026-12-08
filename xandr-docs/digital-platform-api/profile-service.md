@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Profile Service Overview
 description: Explore the Profile service, its JSON fields, REST API, parameters with thorough examples.
-ms.date: 10/30/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Profile service overview
@@ -1801,7 +1802,7 @@ $ curl -b cookies -c cookies 'https://api.appnexus.com/profile?id=439&advertiser
          "domain_targets":[
             {
                "profile_id":37291837,
-               "domain":"test.com"
+               "domain":"example.com"
             }
          ],
          "domain_list_targets":[

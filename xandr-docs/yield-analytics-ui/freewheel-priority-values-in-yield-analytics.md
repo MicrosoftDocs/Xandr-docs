@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Freewheel Priority Values in Yield Analytics
 description: In this article, learn about freewheel priority values in Yield Analytics.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Freewheel priority values in Yield Analytics

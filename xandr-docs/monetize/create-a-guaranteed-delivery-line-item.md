@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Create a Guaranteed Delivery Line Item
 description: In this article, find information on how to create and set up a guaranteed delivery line item.
 ms.date: 09/01/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Create a guaranteed delivery line item

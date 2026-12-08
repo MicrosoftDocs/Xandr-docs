@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: API references overview
 description: In this article, explore API services and information about each service.
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # API references overview
@@ -32,8 +33,8 @@ Below are examples of a few authentication services. For more details, see [Auth
 
 | Service Name | Endpoint | Context | Read-only? |
 |:---|:---|:---|:---|
-| [Authentication Service](authentication-service.md) | [https://api.appnexus.com/auth](https://api.appnexus.com/auth) | Foundation | No |
-| [Account Recovery Service](account-recovery-service.md) | [https://api.appnexus.com/account-recovery](https://api.appnexus.com/account-recovery) | Foundation | No |
+| [Authentication Service](authentication-service.md) | `https://api.appnexus.com/auth` | Foundation | No |
+| [Account Recovery Service](account-recovery-service.md) | `https://api.appnexus.com/account-recovery` | Foundation | No |
 
 ## Buy-side services
 
@@ -106,7 +107,7 @@ Below is an example of a shared platform service. For more details, see [Shared 
 
 | Service Name | Endpoint | Context | Read-only? |
 |:---|:---|:---|:---|
-| [Privacy Service](privacy-service.md) | [https://api.appnexus.com/privacy](https://api.appnexus.com/privacy) | Foundation | No |
+| [Privacy Service](privacy-service.md) | `https://api.appnexus.com/privacy` | Foundation | No |
 
 ## User service
 

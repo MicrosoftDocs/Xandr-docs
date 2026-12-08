@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Network Service
 description: Use the Network service to view registered video content networks and add video content fields to line item or deal line item targeting.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Network service

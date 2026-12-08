@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Add a Manual Adjustment to a Product
 description: In this article, follow our step-by-step instructions to add a manual adjustment to a specific product.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Add a manual adjustment to a product

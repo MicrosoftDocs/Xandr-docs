@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Finance - Credit Limit Overview
 description: Learn how to offer credit management to support enhanced level of service.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: finance
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

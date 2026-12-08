@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Optimization Guide (ALI)
 description: Learn what is Augmented Line Item (ALI) optimization and how by using algorithms you can achieve your advertising goals, minimize your time investment and maximize return on ad spend. 
 ms.date: 10/28/2023

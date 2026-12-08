@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - External DSPs Using Buyer Seat IDs
 description: Explore the DSP eligibility, verify Buyer Seat IDs, confirm migration status, and ensure correct Microsoft Ads member IDs for ineligible seats.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - External DSPs using buyer seat IDs

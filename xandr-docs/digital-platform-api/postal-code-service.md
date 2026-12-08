@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Postal Code Service
 description: Explore the read-only Postal Code service to retrieve postal code IDs registered for geography targeting and configuring dimension-supported reports.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Postal Code service

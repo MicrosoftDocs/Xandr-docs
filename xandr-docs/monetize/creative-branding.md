@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Creative Branding
 description: In this article, understand what a brand is and find a list of existing brand content categories.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Creative branding

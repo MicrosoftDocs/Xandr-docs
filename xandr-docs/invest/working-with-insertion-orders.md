@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Work with Insertion Orders
 description: In this article, learn about working with Insertion orders that allow you to easily manage collections of line items that may share a common budget, time span, and business terms. 
 ms.date: 10/28/2023

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Create a Domain List or App List
 description: In this article, find instructions on how to create a new domain list or app list.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Overview

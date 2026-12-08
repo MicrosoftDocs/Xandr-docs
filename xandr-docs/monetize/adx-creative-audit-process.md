@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Google Ad Manager Creative Audit Process
 description: In this article, find information about the creative audit process on Google Ad Manager.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Google Ad Manager creative audit process

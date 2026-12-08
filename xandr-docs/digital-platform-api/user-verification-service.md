@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: User Verification Service
 description: Use the User Verification service to ensure that the accurate (paying) customer is logging into the App.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # User Verification service

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Buy Seedtag Inventory
 description: In this article, you'll learn how to display your creative via Seedtag inventory. Seedtag inventory is available programmatically.
 ms.date: 10/28/2023

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Create a Advertiser Pixel for Your Creatives (Third-Party)
 description: This page is a step by step guide to create third-party creative pixels at the advertiser level. 
 ms.date: 10/28/2023

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Creative Rotation (ALI)
 description: In this article, find information on what creative rotation is and how it works for ALIs.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Creative rotation (ALI)

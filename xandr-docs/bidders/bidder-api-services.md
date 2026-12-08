@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidder API Services
 description: In this article, explore the parameters related to bidder and its API services.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidder API services

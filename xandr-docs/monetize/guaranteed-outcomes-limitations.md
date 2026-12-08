@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Guaranteed Outcomes Limitations
 description: In this article, find the limitations of using guaranteed outcomes.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Guaranteed outcomes limitations

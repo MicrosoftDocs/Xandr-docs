@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Set up Prebid Server Premium
 description: Explore Prebid Server Premium setup, prioritize resources for optimal setup, emphasizing specific order importance.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Set up Prebid Server Premium

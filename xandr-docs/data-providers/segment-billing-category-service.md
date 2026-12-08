@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Segment Billing Category Service
 description: In this article, learn about Segment Billing Category Service, their JSON fields, and REST API with a detailed set of examples.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Segment billing category service

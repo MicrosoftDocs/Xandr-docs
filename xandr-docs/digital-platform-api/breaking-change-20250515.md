@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Digital Platform API - May 15, 2025 – Updated Data Retention Policy for Identifiers and Buyer Reach & Frequency Reports   
 description: As part of a backend data migration initiative aimed at improving performance and system efficiency, we are updating the data retention policy for the Digital Platform API Identifiers – Distinct IDs and Digital Platform API Buyer Reach and Frequency reports.
 ms.topic: release-notes
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

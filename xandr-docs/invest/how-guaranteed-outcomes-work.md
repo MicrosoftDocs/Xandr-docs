@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Guaranteed Outcomes Mechanism and Bid Process
 description: This article explains how Guaranteed Outcomes work. The outcome-based bids from the buyer are translated into impression-based CPM revenue for the seller.
 ms.date: 10/28/2023

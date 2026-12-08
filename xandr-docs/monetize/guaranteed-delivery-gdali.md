@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Guaranteed Delivery (GDALI)
-description: In this article, learn about Guaranteed delivery augmented line items and the different delivery types that they have.
-ms.date: 10/21/2025
+description: Learn how guaranteed delivery augmented line items in Microsoft Monetize pace budgets and prioritize impression-based and exclusive delivery goals.
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Guaranteed delivery (GDALI)

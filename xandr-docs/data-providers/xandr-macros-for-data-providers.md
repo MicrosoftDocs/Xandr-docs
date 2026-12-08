@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Xandr Macros for Data Providers
 description: In this article, learn about macros for impressions, ad inventory, mobile impressions, and content object targeting.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Xandr macros for Data Providers

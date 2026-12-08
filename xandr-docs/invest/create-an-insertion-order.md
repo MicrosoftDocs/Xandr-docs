@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Create an Insertion Order
 description: This page is a step-by-step guide to create a new insertion order and it also covers advantages of using it.   
 ms.date: 10/28/2023

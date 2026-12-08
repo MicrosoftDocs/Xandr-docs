@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Common Discrepancy Causes - FAQ
 description: Learn FAQs on Common Discrepancy Causes. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

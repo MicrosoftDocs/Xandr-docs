@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Outstream Video Player Options
 description: Explore outstream video settings for Microsoft Monetize, configure in page code or on placement. Note that  AST overrides Monetize settings.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Outstream video player options

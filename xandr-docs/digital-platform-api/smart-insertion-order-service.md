@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Smart Insertion Order Service 
 description: The Smart insertion order allows you to configure basic settings of the insertion order along with campaign budgeting parameters.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Smart insertion order service

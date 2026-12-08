@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Test Conversion Pixel and Attribution
 description: In this article, find instructions on how to test conversion pixels using a test publisher and placement.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Test conversion pixel and attribution

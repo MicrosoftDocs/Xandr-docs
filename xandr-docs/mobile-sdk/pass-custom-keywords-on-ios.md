@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Pass Custom Keywords on iOS
 description: Learn how to pass custom keywords on iOS to enable custom campaign targeting and reporting.
 ms.custom: ios-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Pass custom keywords on iOS

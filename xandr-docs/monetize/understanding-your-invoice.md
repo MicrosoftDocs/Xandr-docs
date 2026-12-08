@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Understand Your Invoice
 description: This page describes the types of invoices generated, their appearance, and the fields included in them.
 ms.date: 4/13/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Understand your invoice

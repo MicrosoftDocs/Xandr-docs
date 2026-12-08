@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Buying Guide
 description: In this article, understand Microsoft Curate's buy-side capabilities and find links to resources on how to manage direct and third-party media buying for your advertisers.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Buying guide

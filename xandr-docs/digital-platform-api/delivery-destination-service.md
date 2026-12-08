@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Digital Platform API - Delivery Destination Service
 description: Configure the Delivery Destination service for recurring Amazon S3 report delivery. Set up AWS access, test connections, and manage saved-report schedules.
 ms.date: 12/05/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
 ms.topic: reference
-ms.author: jonmeyers
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Delivery Destination service

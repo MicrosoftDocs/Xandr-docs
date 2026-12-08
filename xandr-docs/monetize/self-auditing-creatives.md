@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Self-Auditing Creatives
 description: Learn to self-audit the technical attributes, sensitive categories, offer category, brand, and language associated with creatives.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Create a code mapped deal
 description: In this article, find information on creating a code mapped deal.
 ms.date: 11/11/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: rupambaruah
+ms.author: v-garittar
 ---
 
 # Create a New Code-Mapped Deal 

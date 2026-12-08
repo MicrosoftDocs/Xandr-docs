@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Buy Microsoft Outlook.com Inventory
 description: Explore information on Microsoft Outlook.com inventory's volume, availability, creative specifications, and targeting instructions.
 ms.date: 10/28/2023

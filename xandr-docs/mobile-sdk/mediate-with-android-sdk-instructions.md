@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Mediate with Android
 description: Learn how to add and set up mediation adapters for the Android SDK.
 ms.custom: android-sdk
 ms.date: 11/10/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: subramaniank
+ms.author: v-garittar
 ---
 
 # Mediate with Android

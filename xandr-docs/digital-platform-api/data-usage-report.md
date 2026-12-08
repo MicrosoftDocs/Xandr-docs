@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Data Usage Report
 description: Use the Data Usage report to view details related to third-party data usage and associated costs, as well as campaigns used to target users.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Data Usage report

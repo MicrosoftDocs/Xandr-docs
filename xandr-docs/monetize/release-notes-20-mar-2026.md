@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Microsoft Monetize (March 24, 2026) Historical Reporting adds new supply chain and GPID fields
 description: Learn about the new Historical Reporting supply chain and GPID fields
 ms.topic: release-notes
 ms.date: 03/24/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: rupambaruah
+ms.author: v-garittar
 ---
 
 # Historical Reporting adds new supply chain and GPID fields

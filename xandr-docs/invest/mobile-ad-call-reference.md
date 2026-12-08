@@ -1,13 +1,15 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Mobile Ad Call Reference
 description: In this article, learn about the Mobile ad call reference, its query string parameters, and examples based on real ad calls.
-ms.date: 10/28/2023
+ms.date: 12/07/2026
 ---
 
 # Microsoft Invest - Mobile ad call reference
 
 > [!NOTE]
-> Microsoft Advertising now supports a domain, [adnxs-simple.com](http://adnxs-simple.com/), which does not send or read browser cookies on requests. Clients can leverage this cookie-free domain when there is no consent to use personal data. Relevant calls initiated by Microsoft Advertising will automatically use this domain when there is no consent or when cookies are not required for the function. For more information, see [Part of Service Policies](../policies-regulations/index.yml)
+> Microsoft Advertising now supports a domain, `adnxs-simple.com`, which does not send or read browser cookies on requests. Clients can leverage this cookie-free domain when there is no consent to use personal data. Relevant calls initiated by Microsoft Advertising will automatically use this domain when there is no consent or when cookies are not required for the function. For more information, see [Part of Service Policies](../policies-regulations/index.yml)
 
 This document describes our mobile ad calls, the `/ssmob` and `/mob` calls, which are used to request ads for mobile apps. These calls include information about the client device as query string parameters.
 
@@ -42,7 +44,7 @@ The mobile ad call accepts the query string parameters shown below. For examples
 | `id` | int | Yes | The unique ID of the placement where the ad will serve. If you'd rather not pass the raw placement ID, you can pass in a combination of `member` and `inv_code` parameters. For more information, see the documentation for those parameters. |
 | `member` | int | No | (Optional) The member ID of the member on whose placement the ad will serve. Instead of passing the placement ID, you can pass a combination of this field and `inv_code` to uniquely identify a specific placement. |
 | `inv_code` | string | No | (Optional) A user-supplied "code" (arbitrary string) that identifies a particular placement. Instead of passing the placement ID, you can pass a combination of this field and `member` to uniquely identify a specific placement. |
-| `appid` | string | No (but strongly recommended; see description) | This string is used to identify a mobile app running on Android or iOS devices.<br> - On Android, this is the app's package name. It's formatted as follows: `com.example.helloworld`.<br> - On iOS, this is the app's iTunes ID. It's formatted as follows: `123456789`.<br>Many buyers set targeting and reporting based on `appid`. Failing to supply a correct `appid` will make your inventory unattractive to these buyers. Therefore, passing this field is **strongly recommended** when `supply_type` is set to `"mobile_app"`. Note that this is what our Mobile SDKs do when they request an ad. (See the below to see how our SDK passes the `appid`.)<br><br>To find the app ID for a particular Android or IOS app, find the app's detail page ? the easiest way is to do a web search. The URL of the app store's detail page will show the app's ID (highlighted here in red for visibility).<br><br>For example, here are the detail pages for the "Fussball" app:<br> - Google Play: [https://play.google.com/store/apps/details?id=de.telekom.FUSSBALL.DE](https://play.google.com/store/apps/details?id=de.telekom.FUSSBALL.DE)<br> - iTunes: [https://itunes.apple.com/de/app/fussball.de/id422052549](https://itunes.apple.com/de/app/fussball.de/id422052549) |
+| `appid` | string | No (but strongly recommended; see description) | This string is used to identify a mobile app running on Android or iOS devices.<br> - On Android, this is the app's package name. It's formatted as follows: `com.example.helloworld`.<br> - On iOS, this is the app's iTunes ID. It's formatted as follows: `123456789`.<br>Many buyers set targeting and reporting based on `appid`. Failing to supply a correct `appid` will make your inventory unattractive to these buyers. Therefore, passing this field is **strongly recommended** when `supply_type` is set to `"mobile_app"`. Note that this is what our Mobile SDKs do when they request an ad. (See the below to see how our SDK passes the `appid`.)<br><br>To find the app ID for a particular Android or IOS app, find the app's detail page; the easiest way is to do a web search. The URL of the app store's detail page will show the app's ID.<br><br>Illustrative app-store URL formats (not live app listings):<br> - Google Play: `https://play.google.com/store/apps/details?id=com.example.myapp`<br> - App Store: `https://apps.apple.com/app/id123456789` |
 | `carrier` | string | No | Name of the mobile carrier. This is optional because our system can usually deduce the carrier from the device's IP address. |
 | `connection_type` | string | No | The type of network used by the device. Allowed values are `"wifi"` or `"wan"`. |
 | `devmake` | string | No | Manufacturer of the device requesting an ad. |

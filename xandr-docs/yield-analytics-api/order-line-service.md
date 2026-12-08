@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Order Line Service
 description: In this article, understand what order line service is and the various features and functions associated with it.
 ms.service: publisher-monetization

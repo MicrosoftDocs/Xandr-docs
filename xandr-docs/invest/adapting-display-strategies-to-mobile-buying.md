@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Adapt Display Strategies to Mobile Buying
 description: Understand how the technical limitations of mobile buying affects your overall strategy and what you can do to adapt.
 ms.date: 10/28/2023

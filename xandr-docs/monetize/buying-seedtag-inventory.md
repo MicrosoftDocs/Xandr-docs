@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Buying Seedtag Inventory
 description: Optimize global advertising by buying seedtag inventory, simplifying campaigns, and streamlining efforts across platforms.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Buying Seedtag inventory

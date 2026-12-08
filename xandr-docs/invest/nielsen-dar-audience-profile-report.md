@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Nielsen Digital Ad Ratings - Audience Profile Report
 description: Use the Nielsen Digital Ad Ratings - Audience Profile report to get an insight into your line item's impressions and the demographies they're coming from.
 ms.date: 10/28/2023

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Using Minimum Margin to Balance Margin and Delivery
 description: Learn how using minimum margin you can attain right balance between delivery and margin. This page explores steps to set up the line item so that you make as much margin as possible.
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 
@@ -34,8 +35,8 @@ The minimum margin % on the line item ensures that all child campaigns are biddi
 
 For this example line item, consider two children campaigns, A & B, buying 3rd party inventory. The minimum margin of 5% essentially caps the bids of all the campaigns.
 
-| Campaign A | Campaign B |  |
-|--|--|--|
+| Setting | Campaign A | Campaign B |
+|---|---|---|
 | Bid | $5.00 * (1-.20) = $4.00 | $5.00 |
 | Buying Strategy | Prospecting campaign <br>Optimize to 20% of Booked Revenue | Re-targeting campaign <br>Bid a base of $5.00 |
 | **Final Bid with Min Margin of 5%** | **$4.00** | **$4.75** |
@@ -43,8 +44,8 @@ For this example line item, consider two children campaigns, A & B, buying 3rd p
 
 After some time, you notice the budget is on pace and are making a healthy margin of 18% with the two campaigns. You now want to see if you can make more, so you adjust the minimum margin to 25% to ensure an even greater margin.
 
-| Campaign A | Campaign B |  |
-|--|--|--|
+| Setting | Campaign A | Campaign B |
+|---|---|---|
 | Bid | $5.00 * (1-.20) = $4.00 | $5.00 |
 | Buying Strategy | Prospecting campaign <br>Optimize to 20% of Booked Revenue | Re-targeting campaign <br>Bid a base of $5.00 |
 | **Final Bid with Min Margin of 25%** | **$3.75** | **$3.75** |
@@ -52,8 +53,8 @@ After some time, you notice the budget is on pace and are making a healthy margi
 
 However after raising the minimum margin to 25% you start to see delivery on the line item start to suffer and readjust downwards to 20% So on and so forth until you find the right balance.
 
-|  | Campaign A | Campaign B |
-|--|--|--|
+| Setting | Campaign A | Campaign B |
+|---|---|---|
 | Bid | $4.00 | $5.00 |
 | Buying Strategy | Prospecting campaign <br>Optimize to 20% of Booked Revenue | Re-targeting campaign <br>Bid a base of $5.00 |
 | **Final Bid with Min Margin of 20%** | **$4.00** | **$4.00** |
@@ -69,8 +70,8 @@ If the network setting is enabled, the direct campaign will only serve on direct
 
 Line item: $5.00 CPM booked revenue and minimum margin of 20%
 
-|  | Campaign A | Campaign B | Campaign C |
-|--|--|--|--|
+| Setting | Campaign A | Campaign B | Campaign C |
+|---|---|---|---|
 | Bid | $4.00 | $5.00 | $5.00 |
 | Buying Strategy | Prospecting campaign <br>Optimize to 20% of Booked Revenue | Re-targeting campaign <br>Bid a base of $5.00 | Direct Inventory<br>Targeting: Publishers X, Y & Z |
 | Final Bid with Min Margin of 20% | $4.00 | $4.00 | --- |

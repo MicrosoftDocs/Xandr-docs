@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: SafeFrame API Reference
 description: SafeFrame—API-enabled iframe ensures secure communication, data safety, and efficient interaction with Microsoft's sf-ext.js on a secondary domain.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # SafeFrame API reference

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: August 26, 2021 - Cross Device for Europe - Invest Changes
 description: Find the release note for the updates made to cross-device targeting for Europe.
 ms.date: 10/28/2023

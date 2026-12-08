@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Create Event Code from the UI
 description: Learn to create and export universal pixel script code containing your desired events and parameters. 
 ms.date: 10/28/2023

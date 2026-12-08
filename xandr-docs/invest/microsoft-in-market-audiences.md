@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - In-Market Audiences
 description: Learn about Microsoft Invest's In-Market audiences, which are curated groups of users who are actively thinking about buying in a particular category.
 ms.date: 08/12/2024

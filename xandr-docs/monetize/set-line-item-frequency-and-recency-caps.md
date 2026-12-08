@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Set Line Item Frequency and Recency Caps
 description: Explore managing creative display frequency/recency by setting caps at various levels; item, advertiser, order, and creative to reduce characters.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Set line item frequency and recency caps

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Setting Up Household Attribution 
 description: Learn about setting up household attribution for Microsoft Monetize.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Setting up Household Attribution

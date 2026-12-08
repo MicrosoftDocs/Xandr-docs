@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Media Subtype Service
 description: Explore the Media Subtype service, its supported media subtypes, along with information about the media types they are associated with.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Media Subtype service

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Prebid Demand Partner Params Service
 description: Explore the Prebid Demand Partner Params service to manage specific partners on PSP configurations by adding, removing, enabling, disabling, and viewing them.
 ms.date: 4/7/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Prebid Demand Partner Params service

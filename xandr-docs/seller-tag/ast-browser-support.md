@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Browser Support
 description: In this article, find the browsers and versions currently supported by AST.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Browser support

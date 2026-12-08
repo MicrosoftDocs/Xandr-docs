@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Member DC Setting Service
 description: Use the Member Datacenter Setting service to add entries to the api.member_dc_setting table.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Member DC Setting service

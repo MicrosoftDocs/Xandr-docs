@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Multi Ad Request for Android
 description: This article has instructions and code samples for initiating and configuring multi ad request for Android.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Multi ad request for Android

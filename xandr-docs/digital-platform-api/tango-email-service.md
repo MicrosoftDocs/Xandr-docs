@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Tango Email Service
 description: Use the Tango Email and Email Template services to manage system emails for Tango without relying on API team for quick iteration and deployment of changes.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Tango Email service

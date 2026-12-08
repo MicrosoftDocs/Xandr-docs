@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Underspend Budget Rollover
 description: In this article, find information about the underspend budget rollover feature and how to implement it.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Underspend budget rollover

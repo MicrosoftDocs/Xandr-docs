@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Create and Customize a Video Placement Tag
 description: In this article, find step-by-step instructions on how to create and customize a video placement tag.
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Create and customize a video placement tag
@@ -12,7 +13,7 @@ ms.author: shsrinivasan
 Tag customization requires you to build on the root tag by identifying the correct handler for your implementation, then adding a combination of required and optional parameters.
 
 > [!NOTE]
-> Microsoft Advertising now supports a domain, [adnxs-simple.com](http://adnxs-simple.com/), which does not send or read browser cookies on requests. Clients can leverage this cookie-free domain when there is no consent to use personal data. Relevant calls initiated by Microsoft Advertising will automatically use this domain when there is no consent or when cookies are not required for the function. For more information, see [Part of Service Policies](../policies-regulations/index.yml).
+> Microsoft Advertising now supports a domain, `adnxs-simple.com`, which does not send or read browser cookies on requests. Clients can leverage this cookie-free domain when there is no consent to use personal data. Relevant calls initiated by Microsoft Advertising will automatically use this domain when there is no consent or when cookies are not required for the function. For more information, see [Part of Service Policies](../policies-regulations/index.yml).
 
 To customize a video placement tag for use in a tag implementation:
 

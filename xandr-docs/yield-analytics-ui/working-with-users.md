@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Working With Users
 description: Learn how with administrative permissions you can add, import, disable, delete and reset password of a User. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Work with users

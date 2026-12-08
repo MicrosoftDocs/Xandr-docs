@@ -6,7 +6,8 @@ metadata:
   title: Data Providers
   description: Discover various reference docs for Data Providers
   ms.topic: landing-page
-  ms.author: shsrinivasan 
+  author: rgaritta
+  ms.author: v-garittar
   ms.service: publisher-monetization
   ms.subservice: data-providers
   ms.date: 10/22/2025

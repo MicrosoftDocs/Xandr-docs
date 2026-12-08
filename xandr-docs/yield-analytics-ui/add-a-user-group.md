@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Add a User Group
 description: In this article, follow our step-by-step instructions to add a new user group.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Add a user group

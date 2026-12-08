@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Troubleshooting RTSS
 description: In this article, explore ways to troubleshoot Real-Time Signals Service (RTSS).
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Troubleshooting Real-Time Signals Service (RTSS)
@@ -34,6 +35,7 @@ curl -b cookies https://api.appnexus.com/apd-api/members/123/uploads/a04d88c3-8c
 ```
 
 The gzip errors file is a csv file with the following fields: 
+
 | Field | Description |
 |:---|:---|
 | `member_id` | The member ID of the member who submitted the job. |

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Understand Viewability Rates for Guaranteed Views
 description: This page helps you understand how much the advertiser have to spend in order to reach the audience. 
 ms.date: 10/28/2023

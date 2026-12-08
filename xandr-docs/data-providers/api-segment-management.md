@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: API Segment Management
 description: Learn creating, modifying and deleting segments. This page also covers best practices for managing data provider segments. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

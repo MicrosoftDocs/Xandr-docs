@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Availability Lookup - Quick Start Guide
 description: Optimize with tab-based access in Availability Lookup. Streamline actions in Lookup Builder, Results, Batch Builder, and Queue management.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Availability lookup - Quick start guide

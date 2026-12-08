@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Support for External Inventory Code and Traffic Source Code on Android
 description: Learn how an external inventory code provides publishers the ability to break out data on their inventory more granularly than the placement level.    
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

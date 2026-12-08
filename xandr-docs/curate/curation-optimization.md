@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Curation Optimization
 description: In this article, learn about the Curation optimization process in detail.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Curation optimization

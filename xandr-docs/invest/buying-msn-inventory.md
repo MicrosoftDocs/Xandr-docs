@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Buy MSN Inventory
 description: In this article, learn about Microsoft MSN inventory's volume, availability, creative specifications, and targeting instructions.
 ms.date: 10/28/2023

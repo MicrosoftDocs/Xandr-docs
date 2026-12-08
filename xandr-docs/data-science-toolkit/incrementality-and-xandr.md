@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Data Science Toolkit - Incrementality and Xandr
 description: In this page, learn what is incrementality and how Xandr offers clients with data science capabilities, like the ability to measure incrementality. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-science-toolkit
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

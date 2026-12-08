@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Introduction to Splits
 description: Learn how Supply Shaping refines targeting for curated deals using prioritized splits processed during ad calls.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Introduction to splits

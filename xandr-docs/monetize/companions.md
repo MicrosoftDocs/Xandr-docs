@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Companions
 description: Explore how companions, often in standard banners or rich media, enhance video ad experiences, making them more creative. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Companions

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Real Time Data Integrations Best Practices
 description: Learn what are the best practices in real time data provider integrations, data provider bidder performance and Connection management. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Real time data integrations best practices

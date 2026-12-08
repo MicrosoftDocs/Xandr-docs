@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Set Up On-Page Tags for Outstream Video
 description: Set up on-page tags for Outstream video. Outstream Video uses AST tags that can be defined, loaded, and shown in the page body.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Set up on-page tags for Outstream video

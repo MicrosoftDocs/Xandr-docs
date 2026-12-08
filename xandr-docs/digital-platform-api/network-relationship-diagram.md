@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Relationship Diagram
 description: The network relationship diagram shows the relationships between Ad Networks' API services, except for the profile object.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network relationship diagram

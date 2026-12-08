@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Sample Bid Requests
 description: This page provides step-by-step instructions to sample bid request data.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

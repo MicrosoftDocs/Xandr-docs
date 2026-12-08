@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Offline Conversion Attribution
 description: Learn what is Offline Conversion Attribution, advantages of using it, and difference between offline and previous online conversion attribution process. 
 ms.date: 10/28/2023

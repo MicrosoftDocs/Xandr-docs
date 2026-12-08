@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Administration Overview
 description: In this article, find links to resources on managing users, user groups, and reports.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Administration overview

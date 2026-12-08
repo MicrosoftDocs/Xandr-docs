@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Line Item Frequency Report
 description: Learn about the Line Item Frequency report, providing the ability to view how frequently users are viewing a specific line item's creatives.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Line Item Frequency report

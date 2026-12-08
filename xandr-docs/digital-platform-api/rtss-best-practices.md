@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: RTSS Best Practices
 description: In this article, explore the best practices for the Real-Time Signals Service (RTSS).
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Real-Time Signals Service (RTSS) best practices

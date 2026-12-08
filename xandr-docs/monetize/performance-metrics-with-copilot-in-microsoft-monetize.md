@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Performance Metrics with Copilot in Microsoft Monetize 
 description: Copilot in Microsoft Monetize helps you quickly access key performance metrics for your campaigns, line items, and deal line items—without navigating complex reports.
 ms.date: 12/03/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Performance metrics with Copilot in Microsoft Monetize 

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Troubleshoot Planner
 description: Troubleshoot targeting issues - No reach means no match. Check for conflicting parameters and refer to breakdown visualization for insights. Adjust if too restrictive.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Troubleshoot planner

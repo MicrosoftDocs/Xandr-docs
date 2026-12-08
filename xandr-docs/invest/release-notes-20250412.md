@@ -1,8 +1,9 @@
 ---
+author: rgaritta
 title: April 12, 2025 - Insertion Order Auto Allocation
 description: Find the release note for the Insertion Order Auto Allocation feature enables customers to set a budget at the Insertion Order (IO) level and distribute it across Augmented Line items evenly.
 ms.date: 04/12/2025
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # April 12, 2025 - Insertion Order Auto Allocation

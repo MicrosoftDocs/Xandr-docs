@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Integrating Your Data
 description: In this page, learn steps involved in typical data provider integration. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Integrating your data

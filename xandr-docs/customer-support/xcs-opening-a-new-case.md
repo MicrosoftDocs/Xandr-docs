@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Open a New Case
 description: In this article, learn step-by-step instructions on how to open and submit a new case in Microsoft Advertising Customer Support Portal.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: customer-support
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Open a new case

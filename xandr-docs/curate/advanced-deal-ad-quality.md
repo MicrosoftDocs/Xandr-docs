@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Advanced Deal Ad Quality
 description: Learn how to configure audit requirements, brand and ad server restrictions, and creative exceptions for a curated deal.
 ms.date: 10/27/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Advanced Deal Ad Quality

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Work with Programmable Splits
 description: Learn about Programmable splits.
 ms.date: 10/28/2023

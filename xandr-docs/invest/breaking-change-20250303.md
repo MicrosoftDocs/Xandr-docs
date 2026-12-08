@@ -1,9 +1,10 @@
 ---
+author: rgaritta
 title: Microsoft Invest - March 03, 2025 – Update to Data retention period in Audio, Video, and Analytics report   
 description: We are introducing a breaking change to our Audio, Video, and Analytics reports in Microsoft Invest.
 ms.date: 03/03/2025
 ms.topic: release-notes
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

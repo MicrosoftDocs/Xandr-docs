@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Universally Required Information for Video Requests
 description: In this article, find information about the minimum required information that all video requests must include.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Universally required information for video requests

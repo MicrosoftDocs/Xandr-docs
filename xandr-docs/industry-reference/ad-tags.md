@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Ad Tags
 description: In this article, learn about Ad tags and how does an ad tag work with detailed set of examples.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: industry-reference
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Ad tags

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Overview - ADM Bidding
 description: Learn how to target specific content categories to optimize ad campaigns and improve reach accuracy.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Overview - ADM Bidding

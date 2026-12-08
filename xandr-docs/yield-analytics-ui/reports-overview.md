@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Reports Overview
 description: The Reports tab offers flexible analytics for inventory and yield analysis, integrating data from multiple sources for a centralized view.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Reports overview

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Users Screen
 description: Explore managing network users, access, edit, activate or deactivate user details on the Network Users screen for efficient control.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network users screen

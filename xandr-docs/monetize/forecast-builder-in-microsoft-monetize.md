@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Forecast Builder in Microsoft Monetize
 description: Forecast Builder in Microsoft Monetize enables users to explore inventory and forecasting data directly within the Monetize platform.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 # Forecast Builder in Microsoft Monetize
 

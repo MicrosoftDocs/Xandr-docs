@@ -1,4 +1,5 @@
 ---
+author: rgaritta
 title: Microsoft Monetize Platform Categories
 description: Use this page to review available categories and their identifiers without calling the Category Service API.
 ms.date: 9/4/2026

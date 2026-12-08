@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - CTV Video Buying Best Practices
 description: This topic describes some key best practices for buying ad inventory on connected TV (CTV) devices. Learn about topics like Frequency capping, Device targeting and Segment targeting that are required for smooth rollout.  
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

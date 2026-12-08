@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Online Advertising and Ad Tech Glossary
 description: The page covers glossary of terms from Online Advertising and Ad tech.   
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: industry-reference
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

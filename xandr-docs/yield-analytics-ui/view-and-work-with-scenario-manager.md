@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: View and Work with Scenario Manager
 description: This article provides instructions to access Scenario Manger and to add an order line to a scenario.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # View and work with Scenario Manager

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Attributed Conversions
 description: Use the Network Attributed Conversions report to view information on conversion pixel IDs, order IDs, and times of attributed clicks or impressions for members or networks.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network attributed conversions

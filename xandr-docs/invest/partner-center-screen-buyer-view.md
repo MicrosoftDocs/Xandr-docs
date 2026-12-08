@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Partner Center Screen
 description: This page covers navigation of different fields in the Partner center screen.   
 ms.date: 10/28/2023

@@ -6,7 +6,8 @@ metadata:
   title: Yield Analytics UI
   description: Discover various modules of the Yield Analytics UI
   ms.topic: landing-page
-  ms.author: shsrinivasan
+  author: rgaritta
+  ms.author: v-garittar
   ms.service: publisher-monetization
   ms.subservice: yield-analytics-ui
   ms.date: 10/22/2025

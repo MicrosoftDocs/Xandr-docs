@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Platform Member Service
 description: Use the Platform Member service to view public information about platform members and data providers for buying and selling.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Platform Member service

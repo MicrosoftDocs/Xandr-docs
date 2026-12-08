@@ -6,7 +6,8 @@ metadata:
   title: OTT and CTV Integration Guide
   description: OTT and CTV Integration Guide
   ms.topic: landing-page
-  ms.author: shsrinivasan
+  author: rgaritta
+  ms.author: v-garittar
   ms.service: publisher-monetization
   ms.subservice: ott-ctv
   ms.date: 10/22/2025

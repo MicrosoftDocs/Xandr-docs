@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Edit the Details of a Product
 description: In this article, explore step-by-step instructions on how to edit the details of a product.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Edit the details of a product

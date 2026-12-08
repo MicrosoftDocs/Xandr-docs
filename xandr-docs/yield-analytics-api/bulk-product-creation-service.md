@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Bulk Product Creation Service
 description: In this article, understand what bulk product creation service is and the various features and functions associated with it.
 ms.service: publisher-monetization

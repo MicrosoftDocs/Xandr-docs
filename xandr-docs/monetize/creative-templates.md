@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Creative Templates
 description: In this article, understand what creative templates are and find links to resources regarding creative templates.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Creative templates

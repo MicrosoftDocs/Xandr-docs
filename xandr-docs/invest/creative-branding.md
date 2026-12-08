@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Creative Branding
 description: In this page, Learn what is Creative Branding and which are the existing brand content categories available. 
 ms.date: 10/28/2023

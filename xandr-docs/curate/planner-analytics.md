@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Planner Analytics
 description: Visualize plan performance for projected deal line-items and explore detailed and interactive projections during plan creation or editing.
 ms.date: 10/15/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Planner analytics

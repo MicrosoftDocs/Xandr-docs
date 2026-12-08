@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Show native ads on iOS
 description: Learn how to request, render, track, and release native ads in an iOS app.
 ms.custom: ios-sdk
 ms.date: 09/21/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: subramaniank
+ms.author: v-garittar
 ---
 
 # Show native ads on iOS

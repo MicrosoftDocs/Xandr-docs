@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Auction Categories Feed
 description: In this article, find information about the Auction categories feed and details about the columns associated with this data feed.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: log-level-data
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Auction categories feed

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - APAC Supply Information - Platform Inventory by Seller
 description: In this article, find a list of APAC-specific supply opportunities available.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - APAC supply information - Platform inventory by seller

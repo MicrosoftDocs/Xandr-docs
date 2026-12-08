@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Manage Your Username and Password
 description: This page walks you through steps to retrieve your username if you cannot sign in to Microsoft Curate, and steps to reset your password. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

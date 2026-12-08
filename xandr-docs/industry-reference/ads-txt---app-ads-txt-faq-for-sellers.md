@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Ads.txt/App-Ads.txt Seller FAQ
 description: In this article, explore answers to frequently asked questions (FAQs) about Ads.txt/App-Ads.txt for sellers.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: industry-reference
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Ads.txt/App-Ads.txt seller FAQ

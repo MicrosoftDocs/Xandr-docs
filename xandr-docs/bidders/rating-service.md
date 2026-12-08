@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - Rating Service
 description: In this article, find information about the Rating Service and the fields associated with it along with an example.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidders - Rating service

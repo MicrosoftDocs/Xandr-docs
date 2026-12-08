@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Use a Viewability Rate Target for Guaranteed Views
 description: Learn about using a viewability rate target for guaranteed views. Use a lower threshold to manage risk and take advantage of viewable-only payment feature.
 ms.date: 10/28/2023

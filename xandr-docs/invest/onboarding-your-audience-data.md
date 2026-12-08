@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Onboarding Your Audience Data
 description: In this page, learn the three ways, Client-Side Segmentation, Batch Server-Side Segmentation and Streaming Server-Side Segmentation, to onboard your audience data.
 ms.date: 10/28/2023

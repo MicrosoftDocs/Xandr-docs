@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Identifiers - ID Combinations Report
 description: This report provides insights on combinations of cookies, device IDs, and common IDs available in the purchased impressions.
 ms.date: 10/28/2023

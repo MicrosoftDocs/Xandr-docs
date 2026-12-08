@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Create a Package
 description: In this article, find information on what packages are and how to create packages.
 ms.date: 10/28/2023

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Industry Reference - Impression Counting
 description: In this article, find information on impression counting and how it is performed for different types of ads.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: industry-reference
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Industry Reference - Impression counting

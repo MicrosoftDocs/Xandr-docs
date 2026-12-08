@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Creative Spreadsheet Conventions
 description: In this article, find details about the supported spreadsheet templates along with the different columns to be included for the various creative types.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Creative spreadsheet conventions

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Plugin Instance Service
 description: Use the Plugin Instance service to create and manage umbrella and specific app instances for Apps marketplace.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Plugin Instance service

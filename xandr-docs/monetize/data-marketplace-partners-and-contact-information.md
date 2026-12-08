@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Data Marketplace Partners and Contact Information
 description: In this article, find a list of data provider partners along with links to their home pages.
 ms.date: 10/06/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Data Marketplace partners and contact information

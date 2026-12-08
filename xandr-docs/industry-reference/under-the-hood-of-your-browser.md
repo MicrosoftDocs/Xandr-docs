@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Under the Hood of your Browser
 description: Explore optimizing online ad transactions, emphasizing browser operations understanding. Maximize revenue with Xandr's best practices.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: industry-reference
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Under the hood of your browser

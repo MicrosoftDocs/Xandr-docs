@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Import or Export Split CSVs
 description: In this article, learn how to create or edit splits in bulk by importing a CSV specifying the details of your splits, the CSV rules, and details about the split settings.
 ms.date: 10/28/2023

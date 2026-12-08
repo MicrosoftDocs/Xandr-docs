@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Checklist for Suspected Discrepancies
 description: Learn about the common potential causes for report discrepancies. 
 ms.date: 10/28/2023

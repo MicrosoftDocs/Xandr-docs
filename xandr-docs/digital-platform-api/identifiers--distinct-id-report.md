@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Identifiers - Distinct ID Report
 description: Explore the Distinct ID Identifiers report, providing insights into the total count of unique entries grouped by UID2, RampID, No cookies, and Cookies/Device IDs.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Identifiers - Distinct ID report

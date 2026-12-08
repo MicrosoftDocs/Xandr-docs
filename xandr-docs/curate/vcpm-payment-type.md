@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - vCPM Payment Type
 description: Viewable CPM (vCPM) is a payment type that allows buyers to pay only for impressions that are measured viewable. Learn steps to buy inventory on a vCPM basis in this page.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 #  Microsoft Curate - vCPM payment type

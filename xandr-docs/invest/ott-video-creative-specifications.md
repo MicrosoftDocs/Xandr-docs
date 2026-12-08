@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - OTT Video Creative Specifications
 description: In this page, learn about recommended OTT video creative specifications, their limitations and Publisher-Specific OTT creative requirements.  
 ms.date: 10/28/2023

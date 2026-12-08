@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Update a Case
 description: In this article, learn step-by-step instructions on how to update a case in Microsoft Advertising Customer Support Portal.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: customer-support
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Update a case

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Deals for Bidders
 description: Explore bidding deals, learn the process with platform sellers, and seize opportunities to bid effectively on this page.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Deals for Bidders

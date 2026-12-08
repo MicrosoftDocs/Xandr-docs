@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Audit Best Practices
 description: When working with Xandr audits, there are a couple of best practices to ensure that your creatives display properly during the audit process.
 ms.date: 11/04/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Audit best practices

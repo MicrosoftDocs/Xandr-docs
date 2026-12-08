@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Create a Third-Party Network Pixel for Your Creatives
 description: This page is a step-by-step guide to create a third-party network pixel for your creatives.
 ms.date: 10/28/2023

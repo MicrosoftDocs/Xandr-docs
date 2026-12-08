@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Demand Partner Service
 description: Use the Demand Partner service to return all demand partners for the caller's member.
 ms.date: 4/7/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Demand Partner service

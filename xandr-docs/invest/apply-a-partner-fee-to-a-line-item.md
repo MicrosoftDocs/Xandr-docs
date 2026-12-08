@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Apply a Partner Fee to a Line Item
 description: Add a partner fee to a line item to track third-party costs. It must be optional at the Member level for it to be removed from all line items.
 ms.date: 10/28/2023

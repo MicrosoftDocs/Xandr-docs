@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Email Communications
 description: In this article, find information about email communications from Xandr.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: customer-support
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Xandr Email Communications

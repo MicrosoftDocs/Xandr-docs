@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: API Documentation
 description: In this article, explore API documentation and learn how to get started with the sell-side and read-only API services.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # API documentation

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Mobile Carrier Codes
 description: In this article, explore an extensive list of mobile carrier codes organized by country or region, providing a convenient resource for your reference and ease of use.
 ms.date: 10/28/2023

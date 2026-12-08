@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Identifiers - ID Combinations Report
 description: Explore the ID Combinations Identifiers report, providing insights on the breakout and overlap of cookies and IDs across impressions.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Identifiers - ID Combinations report

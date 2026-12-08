@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Buy Deals
 description: In this article, learn about Buying Deals and find links to get started with buying deals.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Buy deals

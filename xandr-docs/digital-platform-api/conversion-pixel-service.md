@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Conversion Pixel Service
 description: In this article, learn about the Conversion Pixel service, their JSON fields, and REST API with thorough examples.
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Conversion Pixel service
@@ -227,7 +228,7 @@ $ curl -b cookies -c cookies -X POST -d @pixel 'https://api.appnexus.com/pixel'
                 "post_view_value": 0,
                 "piggyback_pixels": [
                     {
-                        "url": "https://test.com/test",
+                        "url": "https://example.com/test",
                         "pixel_type": "img"
                     }
                 ],

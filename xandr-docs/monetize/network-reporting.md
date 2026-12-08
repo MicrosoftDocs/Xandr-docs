@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Reporting
 description: Explore network reports for a cross-advertiser, cross-publisher business overview, facilitating comprehensive reporting.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network reporting

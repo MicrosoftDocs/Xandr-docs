@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Creative Types
 description: Learn about the different creative types that are supported with Microsoft Advertising. 
 ms.date: 10/28/2023

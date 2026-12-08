@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Understand Your Seller Statement
 description: In this page, learn about the three types of seller statements and a description of the different fields present in these statements.  
 ms.date: 10/28/2023

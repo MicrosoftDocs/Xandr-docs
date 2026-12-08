@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Lazy Load for iOS
 description: In this article, learn about the Lazy Load feature in iOS, including its scope, methods, properties, and examples.
 ms.custom: ios-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Lazy Load for iOS

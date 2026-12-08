@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Mediated Bid Service
 description: Use the Mediated Bid service to create and view mediated bids.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Mediated Bid service

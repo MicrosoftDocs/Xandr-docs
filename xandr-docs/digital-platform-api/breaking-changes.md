@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Digital Platform API - Breaking Changes
 description: In this article, find information on what breaking changes are along with examples for breaking and non-breaking changes.
 ms.topic: release-notes
 ms.date: 1/27/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Breaking changes

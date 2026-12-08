@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Buyer Engagement Report
 description: In this article, learn about the Buyer Engagement report and the dimensions and metrics associated with it.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Buyer engagement report

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Privacy Service
 description: Explore the Privacy Service, which enables customers to create personalized consumer privacy experiences and respond to data subject access requests.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Privacy service

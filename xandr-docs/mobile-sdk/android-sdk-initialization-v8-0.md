@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Android SDK Initialization v8.0
 description: In this article, learn how to initialize Xandr Mobile SDK if you are working with Android SDK v8.0.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Android SDK initialization v8.0

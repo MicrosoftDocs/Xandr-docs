@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: MRAID and Mobile Video Tutorial
 description: This page gives an overview on MRAID and mobile video. Go through MRAID use cases and functionality along with complications with HTML5 video. 
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: industry-reference
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 
@@ -96,7 +97,7 @@ All the other fancy stuff that you may have seen mobile rich media creatives do 
 
 ## Mobile video
 
-There are several ways to play a video on a mobile device, each with its own capabilities and behaviors. You can see how MRAID and HTML5 videos behave by loading placement ID 2579103, size 300x250, in the [SDK app](https://play.google.com/store/apps/details?id=com.appnexus.opensdkapp). The code for each creative is described below.
+There are several ways to play a video on a mobile device, each with its own capabilities and behaviors. You can see how MRAID and HTML5 videos behave by loading placement ID 2579103, size 300x250, in the [SDK app](../mobile-sdk/xandr-sdk-app.md). The code for each creative is described below.
 
 ### Advertising SDK
 
@@ -147,7 +148,7 @@ document.getElementById("videoAd").addEventListener('touchstart', click_thru);
 - Devices running Android 4.4+ or iOS 6+ **do not** allow HTML5 videos to autoplay by default. This means developers have to add the `controls` attribute to the `<video>` element so that the video player shows the play/pause, seek bar, and mute controls so that the user can initiate and interact with the video. While autoplay behavior can be controlled by the advertising SDK that is running in the app, it will not solve the case for Mobile Web inventory, and does not promise consistent behavior for the creative across different apps running different advertising SDKs.
   
   > [!NOTE]
-  > The Xandr SDK supports autoplay for HTML5 videos, which is the behavior you will see when using the [SDK app](https://play.google.com/store/apps/details?id=com.appnexus.opensdkapp). However, a mobile browser on the same device will not autoplay the video.
+  > The Xandr SDK supports autoplay for HTML5 videos, which is the behavior you will see when using the [SDK app](../mobile-sdk/xandr-sdk-app.md). However, a mobile browser on the same device will not autoplay the video.
 
 - Full screen **iPhone** and **iPad** videos do not support click-through because they run in the device's native video player and not in a web browser (an iFrame / WebView). Android devices **do** support clicks on full screen videos.
 - It is possible to use click through for a creative running in an **in-app environment on iPhones only** by not allowing the video to go full screen. This requires adding the `webkit-playsinline`attribute to the `<video>` element, and enabling inline playback in the advertising SDK. This implementation is not standard and does not promise consistent behavior for the creative across different apps running different advertising SDKs.

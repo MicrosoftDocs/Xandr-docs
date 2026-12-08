@@ -1,4 +1,5 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Data Marketplace Overview
 description: Learn how to enable data providers, target Data Marketplace segments in curated deals, manage data costs, and review reporting and billing.
 ms.date: 09/10/2026

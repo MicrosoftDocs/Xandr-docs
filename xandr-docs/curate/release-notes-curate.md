@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Release Notes
 description: The articles describes the Release Notes that talks about the latest updates. The Release Note was published in June (26th and 27th), 2023 for Curate.
 ms.topic: release-notes
 ms.date: 1/21/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Release Notes

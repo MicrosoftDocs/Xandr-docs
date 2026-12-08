@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Prebid Server Premium Identity & User Syncing
 description: In this article, find information on the types of user identifiers available for monetization with Prebid Server Premium (PSP).
 ms.date: 12/15/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Prebid Server Premium identity & user syncing

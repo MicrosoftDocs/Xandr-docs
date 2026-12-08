@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Report on Viewability
 description: In this article, explore viewability definitions, metrics, reports, best practices, and learn how to incorporate viewability metrics.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Report on viewability

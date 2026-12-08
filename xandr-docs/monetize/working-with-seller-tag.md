@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Working with Microsoft Advertising's Seller Tag (AST)
 description: Explore Seller Tag (AST) consolidating ad slots for efficient auctions. Run this lightweight JavaScript SDK asynchronously.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Working with Microsoft Advertising's seller tag (AST)

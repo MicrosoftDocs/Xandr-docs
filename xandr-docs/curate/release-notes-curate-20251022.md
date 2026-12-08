@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Microsoft Curate - October 22, 2025 - Automated Deal Archival 
 description: Automated Deal Archival in Microsoft Curate ensures auctions are running efficiently on the Microsoft Advertising platform.
 ms.topic: release-notes
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

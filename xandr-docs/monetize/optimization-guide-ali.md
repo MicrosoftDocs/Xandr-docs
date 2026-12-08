@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Optimization Guide - ALI
 description: Explore ALI optimization for optimal ad efficiency. Utilize advanced algorithms, align with goals, automate pacing, optimize budget for results.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Optimization guide - ALI

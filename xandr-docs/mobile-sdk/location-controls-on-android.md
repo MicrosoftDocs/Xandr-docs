@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Location Controls on Android
 description: This article provides instructions to control the accuracy of location data sent to the ad server and HTML5 location access for creatives in a WebView.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Location controls on Android

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Set Up Geography Targeting for a Line Item
 description: Explore precise user targeting using geographic elements (country, region, city, metro, postal code),and include or exclude as needed.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Set up geography targeting for a line item

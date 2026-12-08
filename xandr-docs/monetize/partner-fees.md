@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Partner Fees
 description: In this article, learn what partner fees are and the common fees that you will need to budget for.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Partner fees

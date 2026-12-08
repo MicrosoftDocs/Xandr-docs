@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Understand Buyer Seat IDs
 description: Learn about Buyer Seat IDs, which let external DSPs use proprietary buyer IDs instead of Microsoft Advertising member IDs.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Understand buyer seat IDs

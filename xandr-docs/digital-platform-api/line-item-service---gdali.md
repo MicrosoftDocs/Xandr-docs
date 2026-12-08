@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Line Item Service - GDALI
 description: Explore the Line Item Service for a Guaranteed Delivery Augmented Line Item (GDALI), which defines your financial relationship with an advertiser.
 ms.date: 10/28/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Line Item service - GDALI

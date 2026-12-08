@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - API Semantics
 description: Learn about the semantics of REST API. It also provides information on how to ask a service about itself and filter and sort information.
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - API semantics
@@ -174,7 +175,7 @@ $ curl -b cookies -c cookies -X POST -d @auth.json 'https://api.appnexus.com/aut
 > [!TIP]
 > **Use single quotes around your request URL**
 >
-> Some requests require single quotes around your request URL, as in the above `curl` request. If you get an error message from your UNIX shell, make sure your request URL has single quotes before troubleshooting further. For more information on how UNIX shell quotes and escaping work, see [this documentation on quotes and escaping in shells](http://wiki.bash-hackers.org/syntax/quoting).
+> Some requests require single quotes around your request URL, as in the above `curl` request. If you get an error message from your UNIX shell, make sure your request URL has single quotes before troubleshooting further. For more information on how UNIX shell quotes and escaping work, see [this documentation on quotes and escaping in shells](https://flokoe.github.io/bash-hackers-wiki/syntax/quoting/).
 
 ## Filtering and sorting
 

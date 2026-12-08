@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Yield Analytics 7.26
 description: Learn how to use Direct Channel and what are the fixes within this feature.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Yield Analytics 7.26

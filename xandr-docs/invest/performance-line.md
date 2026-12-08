@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Performance Line
 description: Learn about the Performance Line feature in the Microsoft Invest UI that utilizes automated bidding. This new workflow seeks to enhance the efficiency and effectiveness of ad buying for advertisers.
 ms.date: 04/04/2024

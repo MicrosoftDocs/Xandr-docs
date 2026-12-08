@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Content Category Targeting
 description: Target universal and custom categories, emphasizing Standard Line Item exclusivity for content category targeting. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Content category targeting

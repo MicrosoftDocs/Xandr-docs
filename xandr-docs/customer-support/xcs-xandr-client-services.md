@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Client Services
 description: In this article, find information about Xandr Client Services and find out how they function.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: customer-support
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Client services

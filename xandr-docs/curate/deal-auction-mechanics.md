@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Deal Auction Mechanics
 description: This article provides information on deal mechanics based on the first-price auction.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Deal auction mechanics

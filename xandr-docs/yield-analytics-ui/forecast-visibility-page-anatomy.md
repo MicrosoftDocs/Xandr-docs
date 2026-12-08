@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Forecast Visibility Page Anatomy
 description: In this article, learn the layout of the Forecast Visibility page.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Anatomy of Forecast Visibility page

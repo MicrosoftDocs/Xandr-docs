@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Set Up Placements with AST
 description: This article contains a sample web page showing how AST functions can be implemented in the header and body of a sample client page.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Set up placements with AST

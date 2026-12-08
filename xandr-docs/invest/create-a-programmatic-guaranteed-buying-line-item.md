@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Create a Programmatic Guaranteed Buying Line Item
 description: This page covers prerequisites and steps to setup a Programmatic Guaranteed Buying Line Item in Microsoft Invest. 
 ms.date: 10/28/2023

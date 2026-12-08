@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Seller Tag Release Notes
 description: In this article, find the release notes of AST and the updates made for each release.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Seller Tag Release Notes

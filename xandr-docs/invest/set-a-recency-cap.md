@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Set a Recency Cap
 description: In this article, you'll learn how to set a recency cap. You can apply only one recency setting. Time frames for recency differ from frequency time frames.
 ms.date: 10/28/2023

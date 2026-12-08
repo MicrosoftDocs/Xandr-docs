@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Choosing the Most Useful Ad Quality Rules
 description: Explore optimizing ad display with effective Ad Quality Rules. Adjust settings for technical attributes, content, language, buyer, and brand.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Choosing the most useful ad quality rules

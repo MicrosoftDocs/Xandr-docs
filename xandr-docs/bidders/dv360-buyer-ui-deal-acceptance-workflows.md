@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - DV360 Buyer UI Deal Acceptance Workflows
 description: Explore DV360 Buyer UI deal acceptance workflows. Open for testing by selected sellers. Contact your account representative to participate.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidders - DV360 Buyer UI deal acceptance workflows

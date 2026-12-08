@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Working with Targeting Lists
 description: Explore targeting lists to easily group domains/apps with similar characteristics for campaign inclusion or exclusion.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Working with targeting lists

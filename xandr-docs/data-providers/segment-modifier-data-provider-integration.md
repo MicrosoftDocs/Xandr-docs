@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Segment Modifier Data Provider Integration
 description: In this article, learn how to do a server-side integration for a segment modifier.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Segment modifier data provider integration

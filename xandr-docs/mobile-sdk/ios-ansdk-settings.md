@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: iOS ANSDK Settings
 description: In this article, find information about the various iOS ANSDK settings to help you in the development of your app. 
 ms.custom: ios-sdk
 ms.date: 09/18/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # iOS ANSDK settings

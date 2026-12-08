@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Validate Inventory Item Service
 description: Explore the Validate Inventory Item service to check if the app bundle IDs and/or raw URLs (domains or apps) in your lists are currently supported by the system.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Validate Inventory Item service

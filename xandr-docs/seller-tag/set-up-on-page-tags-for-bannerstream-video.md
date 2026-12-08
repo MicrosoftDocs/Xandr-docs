@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Set Up On-Page Tags for Bannerstream Video
 description: This article explains about Bannerstream video. Bannerstream video uses seller tag (AST), an asynchronous JavaScript tag that runs in the header of the page.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Set up on-page tags for Bannerstream video

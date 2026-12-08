@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: View Availability Batch Lookups
 description: This article provides steps to check the status of your batch availability lookups and view the resulting Availability reports.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # View availability batch lookups

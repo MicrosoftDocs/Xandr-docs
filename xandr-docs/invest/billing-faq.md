@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Billing and Settlement FAQ
 description: In this article, find answers to some frequently asked questions regarding Billing like charges, credits, invoices, reporting, and so on.
 ms.date: 10/28/2023

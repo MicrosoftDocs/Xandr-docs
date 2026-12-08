@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Set Up Seller Creative Review
 description: Explore and approve creatives in the Political category before serving on seller inventory. Seller review will extend to additional categories.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Set up seller creative review

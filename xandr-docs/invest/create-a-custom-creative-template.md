@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Create a Custom Creative Template
 description: Learn steps to create a new custom creative template either from scratch or by modifying an existing template.
 ms.date: 10/28/2023

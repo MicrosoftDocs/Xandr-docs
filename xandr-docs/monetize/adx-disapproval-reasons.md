@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Google Ad Manager Disapproval Reasons
 description: In this article, find a list of reasons why your creative might be rejected by the Google Ad Manager along with the recommended action to resolve the rejection reason.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Google Ad Manager disapproval reasons

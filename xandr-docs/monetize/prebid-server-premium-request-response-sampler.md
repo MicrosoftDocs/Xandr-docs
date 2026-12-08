@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Prebid Server Premium Request Response Sampler
 description: Use Prebid Server Premium to send bid requests, analyze responses, and optimize revenue with the Request Response Sampler Tool.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Prebid Server Premium Request Response Sampler

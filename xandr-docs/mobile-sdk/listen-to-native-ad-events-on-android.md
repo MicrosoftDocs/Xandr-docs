@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Listen to native ad events on Android
 description: Learn how to use NativeAdEventListener to receive impression, click, navigation, and expiration events on Android.
 ms.custom: android-sdk
 ms.date: 09/18/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Listen to native ad events on Android

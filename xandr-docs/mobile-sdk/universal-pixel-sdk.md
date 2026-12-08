@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Universal pixel SDK
 description: The article covers user interactions on websites through a pixel and how the Universal Pixel SDK (Pixie SDK) allows easy integration within applications.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 # Universal pixel SDK
 

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Query String Feed
 description: In this article, find information about the Query string feed and details about the columns associated with this data feed.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: log-level-data
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Query string feed

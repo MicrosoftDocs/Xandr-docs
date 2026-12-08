@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Seller Slot Analytics Report
 description: Use the Seller Slot Analytics report to view metrics for impressions within groups of ads delivered sequentially in between segments of non-commercial video programming.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Seller Slot Analytics report

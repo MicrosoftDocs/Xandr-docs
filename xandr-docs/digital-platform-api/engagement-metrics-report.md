@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Engagement Metrics Report
 description: Use the Engagement Metrics report to get information about ad viewability and identify problems that might prevent measuring an impression's viewability.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Engagement Metrics report

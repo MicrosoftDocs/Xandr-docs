@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: IP Range List Service
 description: Explore the IP Range List service, designed for managing lists of IP ranges utilized for targeting by the profile service.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # IP Range List service

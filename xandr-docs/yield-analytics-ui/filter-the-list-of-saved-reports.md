@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Filter the List of Saved Reports
 description: In this article, learn how to filter a list of saved reports.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Filter list of saved reports

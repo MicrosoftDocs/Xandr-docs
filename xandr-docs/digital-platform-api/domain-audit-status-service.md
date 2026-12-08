@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Domain Audit Status Service
 description: Use the Domain Audit Status service to check whether specific domains are on the platform and how Xandr has classified them.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Domain Audit Status service

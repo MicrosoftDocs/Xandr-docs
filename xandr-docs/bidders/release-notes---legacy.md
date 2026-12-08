@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Release Notes - Legacy
 description: In this article, find links to the legacy release notes for the new impression bus API and Bidding Protocol features.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Release notes - Legacy

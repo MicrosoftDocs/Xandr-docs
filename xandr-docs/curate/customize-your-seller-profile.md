@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Customize your Seller Profile
 description: This article provides instructions to customize your seller profile.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Customize your seller profile

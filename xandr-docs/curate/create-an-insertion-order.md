@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Create an Insertion Order
 description: Organize, track, and allocate budgets efficiently by creating insertion orders. Linking line items preserves historical data and streamlines setup.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 # Microsoft Curate - Create an insertion order
 

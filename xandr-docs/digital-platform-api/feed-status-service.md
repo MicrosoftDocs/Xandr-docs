@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Feed Status Service
 description: Use the Feed Status service to check when new reporting data is available via the network analytics feed.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Feed Status service

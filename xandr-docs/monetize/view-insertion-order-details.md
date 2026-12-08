@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - View the SMW Grid for Insertion Orders
 description: Explore vital settings, metrics, and visuals in Insertion Order Details. Boost video viewability by using the VPAID wrapper. Learn how to access the Seller Monitoring Workflow (SMW) feature for Insertion Orders from any Microsoft Monetize screen.
 ms.date: 1/16/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - View the SMW grid for Insertion orders

@@ -11,8 +11,8 @@ metadata:
   description: Discover the documentation for Buying and Selling Platform offerings—products and services that help you unlock the full value of programmatic advertising across screens and connect with engaged audiences.
   ms.service: publisher-monetization
   ms.topic: hub-page
-  author: rupambaruah-xandr
-  ms.author: rupambaruah
+  author: rgaritta
+  ms.author: v-garittar
   ms.date: 10/21/2025
   featureFlags: clicktale
   

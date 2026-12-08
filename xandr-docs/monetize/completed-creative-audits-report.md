@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Completed Creative Audits 
 description: Explore Microsoft Advertising audit reports for creatives that passed the Microsoft Advertising audit and associated charges.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Completed creative audits report

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Deal List Service
 description: Deal List service facilitates search and fetching a specific or different deal lists. You can create, append and replace a deal list with comma-separated deal IDs.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Deal List service

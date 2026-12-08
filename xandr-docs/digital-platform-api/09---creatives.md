@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Creatives
 description: In this article, learn how a creative is associated with a campaign and explore the necessary fields with thorough examples.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Creatives

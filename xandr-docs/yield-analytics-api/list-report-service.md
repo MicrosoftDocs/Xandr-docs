@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Reporting Service - List Reports 
 description: In this article, understand what reporting service is and the various features and functions associated with it.
 ms.service: publisher-monetization

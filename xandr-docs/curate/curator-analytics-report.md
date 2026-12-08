@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Curator Analytics Report
 description: Explore this article to understand the Curator Analytics report, including its metrics, dimensions, and a detailed guide on running a report.
 ms.date: 1/28/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Curator Analytics report

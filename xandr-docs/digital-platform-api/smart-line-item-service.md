@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Smart Line Item Service 
 description: The Smart line item represents the agreed-upon strategies that is executed for the advertiser.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Smart line item service

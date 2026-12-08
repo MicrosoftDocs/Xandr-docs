@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Mobile App Service
 description: Use the Mobile App service to retrieve audited mobile apps and their associated instances, with mobile apps being the canonical representation.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Mobile App service

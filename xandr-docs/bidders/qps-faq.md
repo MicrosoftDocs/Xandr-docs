@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: QPS FAQ
 description: In this article, find information about QPS and how the final bid request traffic is calculated..
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # QPS FAQ

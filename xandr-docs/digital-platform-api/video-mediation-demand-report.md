@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Video Mediation Demand Report
 description: Explore the Video Mediation Demand report to evaluate performance of mediated networks and optimize waterfall priorities.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Video Mediation Demand report

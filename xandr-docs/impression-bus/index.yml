@@ -6,7 +6,8 @@ metadata:
   title: Impression Bus API
   description: Discover various reference docs about Impression Bus API
   ms.topic: landing-page
-  ms.author: rupambaruah
+  author: rgaritta
+  ms.author: v-garittar
   ms.service: publisher-monetization
   ms.date: 11/30/2023
   ms.subservice: microsoft-monetize

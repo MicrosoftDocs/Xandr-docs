@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Member Site Domain Performance Report
 description: Use the Member Site Domain Performance report to view performance and optimization data broken down by domain or mobile app across all advertisers.
 ms.date: 10/28/2023

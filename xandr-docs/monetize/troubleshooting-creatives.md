@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Troubleshooting Creatives
 description: In this article, learn how to troubleshoot your creatives along with detailed information about possible errors and warnings on your creatives.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Troubleshooting creatives

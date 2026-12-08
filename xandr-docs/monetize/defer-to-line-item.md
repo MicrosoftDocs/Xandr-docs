@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Defer to Line Item
 description: In this page, learn how Defer to Line Item works, and how you can turn it on.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

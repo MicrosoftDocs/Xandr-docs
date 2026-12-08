@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: User Sync
 description: This article explains about the user sync configuration object which offers publishers control over the behaviour of AST.
 ms.custom: seller-tag

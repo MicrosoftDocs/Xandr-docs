@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Buying OTT Video Inventory
 description: Learn how to purchase or sell OTT video inventory through Microsoft Monetize for ad transactions on OTT video properties.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Buying OTT video inventory

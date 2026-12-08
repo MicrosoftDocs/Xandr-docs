@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Open and Edit an Existing Report
 description: In this article, explore step-by-step instructions on how to open and edit an existing report.
 ms.date: 6/15/2026
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Open and edit an existing report

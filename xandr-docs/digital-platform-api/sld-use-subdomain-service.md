@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Sld Use Subdomain Service
 description: The SLD Use Subdomain service allows users to add rows to the api.sld_use_subdomain table for tracking subdomains.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # SLD Use Subdomain service

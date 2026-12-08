@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: IAB Content Taxonomy Support
 description: This article lists Interactive Advertising Bureau content categories that are supported by Xandr.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # IAB content taxonomy support

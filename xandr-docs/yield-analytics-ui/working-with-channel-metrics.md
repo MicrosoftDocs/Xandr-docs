@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Working with Channel Metrics
 description: Use the Channels tab to view high-level metrics for integrated supply-side platform along with the adserver data.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Work with channel metrics

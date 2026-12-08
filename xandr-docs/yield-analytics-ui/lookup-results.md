@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Lookup Results
 description: In this article, explore a detailed understanding of how to interpret lookup results.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Lookup results

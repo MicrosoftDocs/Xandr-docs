@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Duplicate a User Group
 description: In this article, explore step-by-step instructions on how to duplicate a user group with similar permissions.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Duplicate a user group

@@ -1,14 +1,16 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Buyer Video Error Report
 description: In this article, use the Buyer Video Error report for resolving video errors or issues related to buy-side video advertising.
-ms.date: 10/28/2023
+ms.date: 12/07/2026
 ---
 
 # Microsoft Invest - Buyer Video Error report
 
 The Buyer Video Error Report gives insight into video errors and their cause.
 
-You can use this report to troubleshoot video settings and eliminate errors relating to buy-side video advertising. [VAST 3 error codes](https://wiki.iabtechlab.com/index.php?title=VAST_Error_Code_Troubleshooting_Matrix) provide further insight into the source of errors.
+You can use this report to troubleshoot video settings and eliminate errors relating to buy-side video advertising. [VAST 3 error codes](https://iabtechlab.com/software/video-tech-faqs/) provide further insight into the source of errors.
 
 ## Time frame
 

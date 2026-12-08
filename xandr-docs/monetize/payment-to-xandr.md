@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Payments
 description: In this article, find details about payments, invoice information, and billing reports.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Payments

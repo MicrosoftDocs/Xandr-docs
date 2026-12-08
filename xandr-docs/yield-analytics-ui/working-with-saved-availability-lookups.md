@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Work With Saved Availability Lookups
 description: Using your administrative permissions, you can manage, remove the scheduling from, and delete saved availability lookups.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Work with saved availability lookups

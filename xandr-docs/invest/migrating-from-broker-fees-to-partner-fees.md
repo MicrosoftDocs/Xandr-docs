@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Migrate from Broker Fees to Partner Fees
 description: In this article, learn how to migrate from broker fees to partner fees, including reporting changes, transition periods, and affected reports.
 ms.date: 10/28/2023

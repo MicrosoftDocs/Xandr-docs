@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Ad Buying with Microsoft Advertising
 description: In this article, find information on Ad buying with Microsoft Advertising and the features it offers.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Ad buying with Microsoft Advertising

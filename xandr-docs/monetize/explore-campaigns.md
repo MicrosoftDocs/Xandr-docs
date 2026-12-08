@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Explore Campaigns
 description: Explore the Campaigns screen, highlight key metrics, detect issues, access campaigns swiftly, and enable bulk editing and reporting.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Explore campaigns

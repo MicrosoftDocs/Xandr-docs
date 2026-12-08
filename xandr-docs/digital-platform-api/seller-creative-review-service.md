@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Seller Creative Review Service
 description: Use the Seller Creative Review service report to get an insight into how seller members audit the creatives.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Seller Creative Review service

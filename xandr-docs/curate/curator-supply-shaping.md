@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Curator Supply Shaping
 description: Learn about Supply Shaping to target inventory and audiences with splits, set custom margins, floors, and allocations for better results.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Curator supply shaping

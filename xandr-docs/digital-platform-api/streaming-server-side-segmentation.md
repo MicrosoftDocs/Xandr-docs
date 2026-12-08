@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Streaming Server Side Segmentation - Overview
 description: Use the Instant Audience service to stream user data to the platform via API for real-time audience remodeling requirements.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Streaming server side segmentation - Overview

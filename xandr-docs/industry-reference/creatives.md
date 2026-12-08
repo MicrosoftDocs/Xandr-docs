@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Creatives
 description: In this article, learn about creatives, their types, CDNs, impressions, and ways to track clicks and conversions.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: industry-reference
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Creatives

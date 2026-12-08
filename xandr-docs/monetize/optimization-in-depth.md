@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Optimization In-Depth
 description: Explore optimization concepts, venue grouping, buying strategies, valuation, and levers influencing bid strategies in online advertising.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Optimization in-depth

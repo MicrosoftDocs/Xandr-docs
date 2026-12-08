@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Multi-Buyer Deals API Setup
 description: This article provides content to supplement the deal service and deal buyer access service documentation.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Multi-buyer deals API setup

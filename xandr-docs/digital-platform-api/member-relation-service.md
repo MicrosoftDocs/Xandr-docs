@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Member Relation Service
 description: The Member Relation service is an internal API service for monitoring financial arrangements between members, including clients, partners, buyers, and sellers.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Member Relation service

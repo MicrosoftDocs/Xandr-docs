@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Native Assembly FAQ
 description: In this article, find answers to frequently asked questions regarding Native Assembly.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Native Assembly FAQ

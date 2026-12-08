@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Advertiser Service
 description: Networks can use the advertiser service to add, modify, and view the advertisers that interact with Xandr.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Advertiser service

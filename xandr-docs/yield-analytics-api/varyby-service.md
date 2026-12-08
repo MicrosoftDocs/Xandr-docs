@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: VaryBy Service
 description: VaryBy functionality allows you to run availability lookups by varying one or more targeting attributes such as city, browser, or device, across a defined range of values.
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-api
-ms.author: shsrinivasan
-ms.date: 01/23/2026
+ms.author: v-garittar
+ms.date: 12/07/2026
 ---
 
 # VaryBy service
@@ -287,6 +288,7 @@ $ curl `https://api.appnexus.com/imf/api/v1/rest/product/inventory/filters/{filt
 ```
 
 #### JSON fields
+
 | Type | Name | Description | Required | Schema |
 |---|---|---| ---|---|
 | PathParameter | getFilters| Returns filter details to use in create batch body.| true | string |
@@ -412,7 +414,7 @@ POST /api/v1/rest/product/inventory/batch/varyby
 | date_range | Defines the start and end date for the lookup. | true | string |
 | group_by | Specifies how the results are displayed. This includes: <br> - Daily <br> - Weekly <br> - Monthly <br> - Quarterly <br> - Yearly <br> - All | true | string |
 | priority | Indicates the priority you want to use for the lookup. Higher priority values mean the line item will compete more aggressively for impressions compared to lower-priority items. Used in filtering and forecasting to respect delivery hierarchy. | true | integer |
-| multi_frequency_cap | Defines the frequency cap you want to apply to the lookup.| | true | string |
+| multi_frequency_cap | Defines the frequency cap you want to apply to the lookup. | true | string |
 | viewable | Specifies if the forecast needs to be applied to the lookup or not. When set to true, only inventory meeting viewability criteria is included in availability. | true | string |
 | roadblock | Indicates whether to include roadblocked inventory in the lookup. | true | string |
 | page_effects | A flag indicating whether page-level constraints (such as “one impression per page” or displacement rules) should be applied during availability checks. | true | string |

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Report Member Access Service
 description: Explore the Report Member Access service, allowing users to modify access permissions for restricted reports.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Report Member Access service

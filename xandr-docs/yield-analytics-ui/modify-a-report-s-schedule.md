@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Modify a Report's Schedule
 description: In this article, explore step-by-step instructions on how to modify a report's schedule.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Modify a report's schedule

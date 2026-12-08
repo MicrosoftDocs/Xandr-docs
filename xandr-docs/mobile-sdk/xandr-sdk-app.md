@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: The Mobile SDK App
 description: This article provides instructions on using Xandr's SDK application and explores various features of the Xandr advertising platform.
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 # The mobile SDK app
 
@@ -14,7 +15,7 @@ Use our SDK application on your mobile device to display and test the behavior o
 
 To test a creative you will need to know the placement ID that will load the creative you wish to test.
 > [!TIP]
-> Get the Xandr Mobile SDK App download for:
+> To build an app for testing creatives, use the SDK integration instructions:
 >
-> - [iOS](https://itunes.apple.com/us/app/appnexussdkapp/id736869833?mt=8)
-> - [Android](https://play.google.com/store/apps/details?id=com.appnexus.opensdkapp)
+> - [iOS](ios-sdk-integration-instructions.md)
+> - [Android](android-sdk-integration-instructions.md)

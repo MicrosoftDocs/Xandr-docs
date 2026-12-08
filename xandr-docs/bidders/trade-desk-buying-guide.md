@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Trade Desk Buying Guide
 description: This page is an overview about Trade Desk Buying Guide to help Xandr publishers communicate with their buyers. This page provides a step-by-step guide to create Deal workflow and Programmatic guaranteed (PG) workflow. Additionally, information on Deal troubleshooting tips & FAQs is given.  
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Trade desk buying guide
@@ -158,8 +159,8 @@ Go into the **Private Contract** rail in your Ad Group and click **Troubleshoot*
 
 The **Bid Exclusions Reasons** dialog would appear. You can
 
-|  |  |
-|--|--|
+| Control | Description |
+|---|---|
 | Contract Dropdown | Switch between contracts assigned to your Ad Group by selecting a different name from this dropdown. Select All Contracts to see reasons across all deals in your Ad Group. |
 | Deal | Select a specific deal for the contract in question or choose **All** to see issues from all deals associated with the contract. |
 | Date | Select a date range to filter issues. |

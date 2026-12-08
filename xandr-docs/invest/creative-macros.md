@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Creative Macros
 description: This page covers places where creative macros can be used and different use cases pertaining to it. 
 ms.date: 10/28/2023

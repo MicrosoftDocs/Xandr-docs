@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Universal Pixel Object Limits
 description: Learn about limits on how many audiences, conversions, custom events, and parameters you can create, as well as how ID will get truncated if your application ID is longer than 200 characters.
 ms.date: 10/28/2023

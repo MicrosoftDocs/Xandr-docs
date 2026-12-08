@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Update Splits
 description: In the Edit Line Item screen learn how you can duplicate a split, activate/deactivate a split, delete a split and remove all splits 
 ms.date: 10/28/2023

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Export Video Placement Tags
 description: Explore video placement tags, modify the tag options, generate tags for effective content placement.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Export video placement tags

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Listen-Through Targeting
 description: In this article, understand what listen-through targeting is, how it is predicted, and the advantages of listen-through targeting.
 ms.date: 10/28/2023

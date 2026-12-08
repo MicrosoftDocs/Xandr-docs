@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Publisher Guide for Deal Sync with The Trade Desk
 description: Learn how a seamless deal transaction between Microsoft Advertising Monetize publishers and The Trade Desk buyers is possible. This page also covers best practices to be followed for deal set up.
 ms.date: 11/12/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

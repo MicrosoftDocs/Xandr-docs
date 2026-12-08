@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title : Completed Creatives Audits Report
 description : This page discusses about Completed Creative Audits Report and how it allows bidders to see why your creative was audited, and how many creatives were audited over a period of time.  
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 
@@ -76,8 +77,8 @@ Options on how to run the report (select one):
 Options to save the report (Select both or one of the options):
 
 | Add to scheduled reports                                                                                                                        | Save as report template                                                                                                                                                                    |
-|-------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| If there is a report that you want every day, week, or month: <br> - Configure what you want that report to look like. <br> - Click **Add to scheduled reports**. | This allows you to configure different types of templates of reports that you plan on running frequently, or slightly modifying. Enter the name of the report in the **Report Name** text box. | 
+|---|---|
+| If there is a report that you want every day, week, or month: <br> - Configure what you want that report to look like. <br> - Click **Add to scheduled reports**. | This allows you to configure different types of templates of reports that you plan on running frequently, or slightly modifying. Enter the name of the report in the **Report Name** text box. |
 
 ## Run report
 

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - General Guidelines for Passing Creative Audits
 description: Explore key tips for successful creative audits. Gain insights and adopt best practices to ensure your work meets high standards.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - General guidelines for passing creative audits

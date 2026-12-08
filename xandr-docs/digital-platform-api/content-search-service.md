@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Content Search Service
 description: In this article, learn about the Content Search service, their JSON fields, and REST API with thorough examples.
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Content Search service
@@ -21,7 +22,7 @@ Xandr admins can use this read-only service to search for creative IDs that hav
 
 | HTTP Method | Endpoint | Description |
 |:---|:---|:---|
-| `GET` | [https://api.appnexus.com//creative-content-search?q=xxx](https://api.appnexus.com//creative-content-search?q=xxx) | Search for creative IDs based on terms in `content` and `media_url`. |
+| `GET` | `https://api.appnexus.com/creative-content-search?q=xxx` | Search for creative IDs based on terms in `content` and `media_url`. |
 
 ### Rules
 

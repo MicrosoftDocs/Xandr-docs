@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Data Marketplace FAQ(s)
 description: In this article, find answers to frequently asked questions regarding the Data Marketplace.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Data Marketplace FAQ(s)

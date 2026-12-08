@@ -1,4 +1,5 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Data Cost Calculation
 description: Learn when Data Marketplace costs are charged and how segment targeting logic determines which data costs apply to a curated deal.
 ms.date: 09/10/2026

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Exclude Competitive Brands for a Creative
 description: In this article, learn how to prevent creatives with competitive brands from serving alongside each other by applying competitive exclusions.
 ms.date: 10/28/2023

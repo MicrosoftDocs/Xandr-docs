@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Viewability measurement on Android
 description: Learn how the Android SDK supports ad viewability measurement.
 ms.custom: android-sdk
 ms.date: 09/21/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Viewability measurement on Android

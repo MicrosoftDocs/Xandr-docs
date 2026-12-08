@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Navigate to the Create New Line Item Screen
 description: This article provides instructions to create new augmented line items from the Create New Line Item screen.
 ms.date: 10/28/2023

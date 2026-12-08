@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Set Up Geography Targeting for a Line Item
 description: In this article, learn step-by-step instructions on how to set up geography targeting for a line item.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Set up geography targeting for a line item

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Creative CTV Guidelines and Specifications
 description: Learn about guidelines and specifications that your creatives should meet to serve on Microsoft Advertising publisher's CTV inventory.
 ms.date: 10/28/2023

@@ -1,9 +1,10 @@
 ---
+author: rgaritta
 title: GraphQL Service
 description: GraphQL is a query language for APIs and a runtime that executes queries against existing data. It enables you to request only the data you need, in a precise and efficient way.
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ms.date: 01/21/2026
 ---
 

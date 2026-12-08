@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Batch Segment Service - Sample PHP Script
 description: In this article, find a sample PHP script for the Batch Segment Service.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Batch Segment Service - Sample PHP script

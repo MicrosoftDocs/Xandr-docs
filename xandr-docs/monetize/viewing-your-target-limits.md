@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Viewing Your Target Limits 
 description: Explore Target Limits Report for target insights. Learn target type maximums to optimize campaigns for success.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Viewing your target limits

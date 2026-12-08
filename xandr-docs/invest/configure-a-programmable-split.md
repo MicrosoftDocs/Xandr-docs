@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Configure a Programmable Split
 description: In this page, learn how programmable splits can be used to split the inventory of augmented line item (ALI) and what are the advantages of using splits.  
 ms.date: 09/01/2026

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Rich Media - FAQ
 description: In this article, find answers to frequently asked questions regarding Rich Media.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Rich media - FAQ

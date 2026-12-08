@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Clear Request
 description: In this article, learn what the clearRequest function is and the parameters that can be added to this function.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Clear Request

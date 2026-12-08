@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Site Domain Performance Report
 description: Use the Site Domain Performance report to view performance and optimization data by domain for a specific advertiser.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Site Domain Performance report

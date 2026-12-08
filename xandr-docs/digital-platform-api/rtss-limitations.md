@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: RTSS Limitations
 description: Explore the Real-Time Signals Service (RTSS) limitations and use cases that don't work well with RTSS.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Real-Time Signals Service (RTSS) limitations

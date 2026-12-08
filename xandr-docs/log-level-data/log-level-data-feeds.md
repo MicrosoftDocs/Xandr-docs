@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Log Level Data Feeds
 description: In this article, learn about what Log level data feeds are, their use cases, and a list of all the log level feeds available.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: log-level-data
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Log level data feeds

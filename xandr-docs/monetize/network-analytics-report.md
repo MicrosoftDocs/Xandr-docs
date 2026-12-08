@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Analytics Report
 description: The article presents a network analytics report that provides comprehensive insights into both buy and sell-side data for your network.
 ms.date: 4/5/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network analytics report

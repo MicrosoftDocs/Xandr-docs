@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Windows App Inventory for Bidders
 description: In this article, learn about Microsoft Windows app inventory for bidders, their availability, inventory volume, specifications, and how to buy a mobile inventory.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Windows app inventory for bidders

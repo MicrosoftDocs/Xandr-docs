@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Line Item Service - ALI
 description: Explore the Line Item Service for Augmented Line Items (ALI), which defines your financial relationship with an advertiser.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Line Item service - ALI

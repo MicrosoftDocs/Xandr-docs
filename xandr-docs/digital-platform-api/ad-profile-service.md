@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Ad Profile Service
 description: In this article, learn about Digital Platform API's Ad Profile service, their JSON fields, and REST API with thorough examples.
 ms.date: 2/27/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Ad profile service

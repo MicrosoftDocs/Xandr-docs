@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Buyer Video Error Report
 description: Learn about The Buyer Video Error Report and how it gives insight into video errors and their causes. This page also covers steps to run this report.
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 
@@ -12,7 +13,7 @@ ms.author: shsrinivasan
 
 The Buyer Video Error Report gives insight into video errors and their cause.
 
-You can use this report to troubleshoot video settings and eliminate errors relating to buy-side video advertising. [VAST 3 error codes](https://wiki.iabtechlab.com/index.php?title=VAST_Error_Code_Troubleshooting_Matrix) provide further insight into the source of errors.
+You can use this report to troubleshoot video settings and eliminate errors relating to buy-side video advertising. [VAST 3 error codes](https://iabtechlab.com/software/video-tech-faqs/) provide further insight into the source of errors.
 
 ## Navigation
 

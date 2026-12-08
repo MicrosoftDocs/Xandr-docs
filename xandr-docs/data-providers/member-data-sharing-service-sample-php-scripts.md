@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Member Data Sharing Service - Sample PHP Scripts
 description: In this article, learn about the sample PHP scripts for the member data sharing service with a detailed set of examples.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Member data sharing service - Sample PHP scripts

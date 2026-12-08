@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - Buy Microsoft Outlook.com Inventory
 description: Learn how to buy Microsoft Outlook.com inventory and explore information about their volume, availability, creative specifications, and targeting instructions.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidders - Buy Microsoft Outlook.com inventory

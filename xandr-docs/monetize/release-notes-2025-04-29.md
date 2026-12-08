@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: April 30, 2025 - Deprecation of public Prebid Cache
 description: Explore the April 30, 2025 release, Deprecation of public Prebid Cache
 ms.topic: release-notes
 ms.date: 12/12/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: rupambaruah
+ms.author: v-garittar
 ---
 
 # December 12, 2025 - Upcoming deprecation of public Prebid Cache

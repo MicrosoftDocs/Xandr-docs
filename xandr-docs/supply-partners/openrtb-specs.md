@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: OpenRTB Specs
 description: Learn how Xandr's supply partners can integrate via the OpenRTB protocol.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

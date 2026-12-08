@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Notify Request - FAQ
 description: In this article, explore answers to frequently asked questions about notify request, their data center, and errors.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Notify request - FAQ

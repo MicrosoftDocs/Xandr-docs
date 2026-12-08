@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Data Providers - Segment Modifier
 description: In this article, learn step-by-step instructions on how you can associate a Segment Modifier with an audience segment.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Data Providers - Segment Modifier

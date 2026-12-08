@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Working with Video Inventory
 description: Explore concise guides for efficient video inventory management in alpha products, facilitating quickstart learning.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Working with video inventory

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Program Type Service
 description: Explore the read-only Program Type service to view video content fields that can be added to line item or deal line item targeting.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Program Type service

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Seller Fill and Delivery Publisher Report
 description: This report provides sellers granular information regarding all impressions sent to Microsoft Advertising and helps diagnose delivery issues all the way down to the tag and domain level. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Seller fill and delivery publisher report

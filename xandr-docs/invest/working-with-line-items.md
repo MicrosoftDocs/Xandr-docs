@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Work with Line Items
 description: Learn about working with line items.
 ms.date: 10/28/2023

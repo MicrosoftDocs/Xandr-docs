@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Demand Partner Schema Service
 description: Use the Demand Partner Schema service to validate which parameters are accepted by the demand partner.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Demand Partner Schema service

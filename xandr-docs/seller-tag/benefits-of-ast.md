@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Benefits of AST
 description: In this article, understand the benefits of AST to legacy tags.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Benefits of AST

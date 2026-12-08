@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Work with Segments
 description: Learn how Segment pixels use user information, like gender, location, visited webpages, and actions, to assign users to segments.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Work with segments

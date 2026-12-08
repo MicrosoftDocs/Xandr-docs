@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API  - Historical Reporting
 description: Learn how Monetize Historical Reporting consolidates legacy reports, offering enhanced analytics, streamlined navigation, and improved performance insights in Digital Platform API.
-ms.date: 7/6/2026
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API  - Historical reporting
@@ -441,11 +442,11 @@ Filters allow you to limit displayed data by specific dimensions. Available filt
 | `imp_type_id` | int | Yes | The type of transaction. (1=blank, 2=PSA, 3=Default Error, 4=default, 5=kept, 6=resold, 7=RTB, 8=PSA Error, 9=External Impression, 10=External Click, 11=Insertion) |
 | `call_type` | string  | Yes | The Impbus handler the impression originated from |
 | `sdk_version` | string | No | The version of the Xandr SDK (AST or Mobile SDK) used to generate the ad request. |
-| `mobile_application` | string  | No | Domain / App | The application the bundle on the ad request was mapped to |
-| `mobile_application_id` | int | No | Domain / App | The ID for the application the bundle on the ad request was mapped to |
-| `mobile_application_name` | string  | No | Domain / App | The name for the application the bundle on the ad request was mapped to |
-| `site_domain` | string| No   | Domain / App | The domain detected for the ad request |
-| `geo_country` | string  | Yes | Geography  | The country/region 2 digit code in which the impression took place. For impression requests for which Xandr received no indication that the ad was rendered (i.e., non-transacted), country/region information is not provided. Country/region information is detected by the IP address of the user. Note: Some discrepancies are normal with external data sources due to differences between country/region detection methods. |
+| `mobile_application` | string  | No | **Domain / App:** The application the bundle on the ad request was mapped to |
+| `mobile_application_id` | int | No | **Domain / App:** The ID for the application the bundle on the ad request was mapped to |
+| `mobile_application_name` | string  | No | **Domain / App:** The name for the application the bundle on the ad request was mapped to |
+| `site_domain` | string| No   | **Domain / App:** The domain detected for the ad request |
+| `geo_country` | string  | Yes | **Geography:** The country/region 2 digit code in which the impression took place. For impression requests for which Xandr received no indication that the ad was rendered (i.e., non-transacted), country/region information is not provided. Country/region information is detected by the IP address of the user. Note: Some discrepancies are normal with external data sources due to differences between country/region detection methods. |
 | `geo_country_name` | string  | No | The country/region name in which the impression took place. For impression requests for which Xandr received no indication that the ad was rendered (i.e., non-transacted), country/region information is not provided. Country/region information is detected by|
 | `day` | date  | No  | The day of the Auction |
 | `hour` | date  | No | The hour of the auction. Note: For impressions older than 100 days, the day will be returned rather than the hour.|

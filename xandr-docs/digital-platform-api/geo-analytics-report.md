@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Geo Analytics Report
 description: Use the Geo Analytics report to break down campaign delivery and performance by geographic area.
 ms.date: 09/01/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Geo Analytics report

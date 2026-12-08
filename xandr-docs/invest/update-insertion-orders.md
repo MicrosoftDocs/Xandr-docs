@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Update Insertion Orders
 description: Learn to activate/deactivate, and delete an Insertion Order in this page.  
 ms.date: 10/28/2023

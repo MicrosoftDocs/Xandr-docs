@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Update a Custom Creative Template
 description: Learn steps to modify code and macros in your own custom templates.
 ms.date: 10/28/2023

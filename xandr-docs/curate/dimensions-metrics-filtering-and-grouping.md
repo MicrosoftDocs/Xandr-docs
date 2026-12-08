@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Dimensions, Metrics, Filtering, and Grouping
 description: Learn how to design reports to reduce data set size, increase relevance, and get results quickly. Requesting smaller data sets increases reporting performance.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Dimensions, metrics, filtering, and grouping

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Data Science Toolkit - Custom Model API Reference
 description: In this article, explore the reference information about the API services used to implement custom models.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-science-toolkit
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Data Science Toolkit - Custom model API reference

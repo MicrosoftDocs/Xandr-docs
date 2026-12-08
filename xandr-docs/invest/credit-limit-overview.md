@@ -1,8 +1,9 @@
 ---
+author: rgaritta
 title: Microsoft Invest - Credit Limit Overview
 description: Learn FAQs on credit limit.
 ms.date: 10/28/2023
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

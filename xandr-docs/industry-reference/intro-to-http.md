@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Intro to HTTP
 description: Learn the basics of HTTP and how it is important for online advertising. This page covers different concepts related to HTTP like URL, Scheme, Hostname, Port and DNS.   
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: industry-reference
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

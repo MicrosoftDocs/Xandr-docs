@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Run an Existing Order Line through Scenario Manager
 description: Use Scenario Manager to simulate changes to an order line to troubleshoot under or over delivering orders.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Run an existing order line through Scenario Manager

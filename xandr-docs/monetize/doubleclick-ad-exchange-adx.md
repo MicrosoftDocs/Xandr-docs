@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Google Ad Manager
 description: This page lists different requirements to run ads through Google Ad Manager. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Google Ad manager

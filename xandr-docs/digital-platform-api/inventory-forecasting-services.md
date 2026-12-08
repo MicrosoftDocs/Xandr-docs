@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Inventory Forecasting Services
 description: In this article, explore about the Inventory Forecasting services that are designed to help you learn about inventory availability and contention.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Inventory Forecasting services

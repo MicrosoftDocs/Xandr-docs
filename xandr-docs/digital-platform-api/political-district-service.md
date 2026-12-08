@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Political District Service
 description: Explore the Political District service, enabling political buyers to target geographies based on legislative district boundaries.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Political District service

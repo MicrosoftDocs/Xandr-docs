@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Reporting Outages
 description: In this article, explore detailed instructions on how to report an outage and provide information on how an outage occurs.
 ms.custom: customer-support

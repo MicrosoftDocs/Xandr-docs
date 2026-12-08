@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Seller Best Practices
 description: The article provides optimal practices for Microsoft Monetize sellers, guiding them on maximizing revenue and optimizing monetization strategies.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: industry-reference
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Seller best practices

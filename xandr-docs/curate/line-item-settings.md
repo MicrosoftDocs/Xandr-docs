@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Line Item Settings
 description: Learn how the Settings tab of the Line Item Details pane displays information for the selected line item including settings, essential metrics, and performance visualizations.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

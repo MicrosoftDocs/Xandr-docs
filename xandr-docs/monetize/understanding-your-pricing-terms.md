@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Understanding Your Pricing Terms
 description: In this article, find information about the charges and fees for common activity on the platform.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Understanding your pricing terms

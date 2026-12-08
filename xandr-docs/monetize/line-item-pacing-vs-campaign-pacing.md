@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Line Item Pacing vs. Campaign Pacing
 description: In this article, find information about the different methods of setting pacing along with best practice recommendations.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Line item pacing vs. Campaign pacing

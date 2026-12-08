@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Selecting the Correct Template for Your Creative
 description: This article guides you to select the correct template for your creative.
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Selecting the correct template for your creative
@@ -40,7 +41,7 @@ You will need to pass the URL in the `media_url` field and set an `id` of `1` in
     "creative": {
         "width": 320,
         "height": 50,
-        "media_url": "http://test.com/piece_of_html",
+        "media_url": "http://example.com/piece_of_html",
         "template": {
             "id": 1
         }
@@ -51,7 +52,7 @@ You will need to pass the URL in the `media_url` field and set an `id` of `1` in
 The following will be sent to the user's browser.
 
 ```
-<iframe frameborder="0" width="320" height="50" marginheight="0" marginwidth="0" target="_blank" scrolling="no" src="http://test.com/piece_of_html"></iframe>
+<iframe frameborder="0" width="320" height="50" marginheight="0" marginwidth="0" target="_blank" scrolling="no" src="http://example.com/piece_of_html"></iframe>
 ```
 
 ## ID: 2
@@ -76,7 +77,7 @@ You will need to pass the URL in the `media_url` field and set an `id` of `2` in
     "creative": {
         "width": 320,
         "height": 50,
-        "media_url": "http://test.com/piece_of_js",
+        "media_url": "http://example.com/piece_of_js",
         "template": {
             "id": 2
         }
@@ -87,7 +88,7 @@ You will need to pass the URL in the `media_url` field and set an `id` of `2` in
 The following will be sent to the user's browser.
 
 ```
-<html><body style="margin-left: 0%; margin-right: 0%; margin-top: 0%; margin-bottom: 0%"><script type="text/javascript" src="http://test.com/piece_of_js"></script></body></html>
+<html><body style="margin-left: 0%; margin-right: 0%; margin-top: 0%; margin-bottom: 0%"><script type="text/javascript" src="http://example.com/piece_of_js"></script></body></html>
 ```
 
 ## ID: 5
@@ -112,7 +113,7 @@ You will need to pass the Javascript code in the `content` field and set an `id`
     "creative": {
         "width": 320,
         "height": 50,
-        "content": "var source = "http://test.com/test.img; var cw = 320; var ch = 50; ",
+        "content": "var source = "http://example.com/test.img; var cw = 320; var ch = 50; ",
         "template": {
             "id": 5
         }
@@ -123,7 +124,7 @@ You will need to pass the Javascript code in the `content` field and set an `id`
 The following will be sent to the user's browser.
 
 ```
-<html><body style="margin-left: 0%; margin-right: 0%; margin-top: 0%; margin-bottom: 0%"><script type="text/javascript">var source = "http://test.com/test.img"; var cw = 320; var ch = 50</script></body></html>
+<html><body style="margin-left: 0%; margin-right: 0%; margin-top: 0%; margin-bottom: 0%"><script type="text/javascript">var source = "http://example.com/test.img"; var cw = 320; var ch = 50</script></body></html>
 ```
 
 ## ID: 6

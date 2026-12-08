@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Video Ad Pods
 description: Learn how structured and dynamic video ad pods work in Microsoft Monetize and what publishers, supply partners, and bidders need to support them.
 ms.date: 09/24/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Video ad pods

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Seller Detected Site Domain Report
 description: The Seller Detected Site Domain report provides visibility into the actual domains that are being sold, and provides a tag or publisher level health-check.
 ms.date: 10/28/2023

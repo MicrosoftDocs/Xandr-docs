@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Integration Process
 description: This article provides information for supply partners to implement OpenRTB integration or migrate from a custom SSP protocol integration.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Integration process

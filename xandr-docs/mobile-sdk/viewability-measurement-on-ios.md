@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Viewability measurement on iOS
 description: Learn how the iOS SDK supports ad viewability measurement.
 ms.custom: ios-sdk
 ms.date: 09/21/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Viewability measurement on iOS

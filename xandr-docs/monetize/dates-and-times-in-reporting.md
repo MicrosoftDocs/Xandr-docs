@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Dates and Times in Reporting
 description: This page gives an overview on different timezones and daylight savings and reporting along with examples.
 ms.date: 12/7/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

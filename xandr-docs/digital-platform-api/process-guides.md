@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Process Guides
 description: In this article, explore the available process guides.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Process guides

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Deal Service
 description: Use the deal service to let buyers, sellers, and external bidders set up and manage negotiated deals.
 ms.date: 3/18/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Deal service

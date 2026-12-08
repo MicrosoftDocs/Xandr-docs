@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Native Creative Asset Specifications
 description: Explore how to configure a variety of standard and custom data and image specifications for native creatives. Customize standards efficiently.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Native creative asset specifications

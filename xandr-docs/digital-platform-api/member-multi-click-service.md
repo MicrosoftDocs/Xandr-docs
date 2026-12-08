@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Member Multi Click Service
 description: Use the Member Multi Click service to update the common.member_multi_click table.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Member Multi Click service

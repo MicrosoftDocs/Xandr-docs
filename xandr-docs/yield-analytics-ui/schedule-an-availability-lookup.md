@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Schedule an Availability Lookup
 description: This article provides instructions to schedule an availability lookup. You can send a report immediately or on a recurring schedule.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Schedule an availability lookup

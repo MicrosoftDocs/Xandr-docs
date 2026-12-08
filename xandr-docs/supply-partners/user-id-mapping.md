@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Supply Partners - User ID Mapping
 description: In this article, learn how to store the user ID mapping in your system.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Supply Partners - User ID mapping

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Enable Cookie Set
 description: In this article, learn about the Enable Cookie Set function that establishes cookies through link redirects. Currently, it's compatible only with Safari browser.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Enable Cookie Set

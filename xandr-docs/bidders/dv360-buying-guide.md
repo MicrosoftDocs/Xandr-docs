@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: DV360 Buying Guide
 description: Explore efficient connection on DV360, linking publishers and buyers for streamlined communication and optimization through inventory access and targeting.
-ms.date: 1/14/2026
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # DV360 buying guide
@@ -119,7 +120,7 @@ The following table shows content targeting options in DV360 and provides guida
 
 | Content Type | Limitations | Tips and Recommendations |
 |--|--|--|
-| [Brand Safety](https://support.google.com/displayvideo/answer/3032915?hl=en) | Using brand safety segments from IAS and DoubleVerify can sometimes cause limited reach if Xandr inventory is not yet categorized or is mis-categorized. | DV360 uses a crawler that checks aspects of all websites/apps and provides a digital content label. For more information on how inventory is labeled, see [Digital content labels in Display & Video 360](https://support.google.com/displayvideo/answer/2735881?hl=en&sjid=1732881213029061792-AP) in the DV360 Help. We recommend adhering to the [Domain transparency recommendations](#domain-transparency-recommendations) domain transparency guidance laid out in the next section. |
+| [Brand Safety](https://support.google.com/displayvideo/answer/3032915?hl=en) | Using brand safety segments from IAS and DoubleVerify can sometimes cause limited reach if Xandr inventory is not yet categorized or is mis-categorized. | DV360 uses a crawler that checks aspects of all websites/apps and provides a digital content label. For more information on how inventory is labeled, see [Digital content labels in Display & Video 360](https://support.google.com/displayvideo/answer/3441297) in the DV360 Help. We recommend adhering to the [Domain transparency recommendations](#domain-transparency-recommendations) domain transparency guidance laid out in the next section. |
 | [App, Channel, and Website](https://support.google.com/displayvideo/answer/2650521?hl=en) | N/A | N/A |
 | [Keyword](https://support.google.com/displayvideo/answer/2697825?hl=en) | For keywords to work, pages need to be crawlable. | We recommend a minimum of 100 branded keywords and/or 100 generic keywords. Ask the advertiser for their top converting keywords from Adwords. |
 | [Category](https://support.google.com/displayvideo/answer/2697826?hl=en) | DV360 does not read Xandr's content categories in the bid request. | We recommend targeting top categories to improve reach. |

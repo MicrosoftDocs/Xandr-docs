@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Transparency and Consent Framework (TCF) for Universal Pixel
 description: Learn about the Transparency and Consent Framework (TCF) for Universal Pixel and how to set it up in Invest.
 ms.date: 01/23/2025

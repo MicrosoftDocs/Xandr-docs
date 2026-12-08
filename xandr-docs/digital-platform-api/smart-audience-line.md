@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Smart Audience Line
 description: This document outlines how the Smart audience line serves performance campaigns for Microsoft Invest to enhance ROAS.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Smart audience line

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Set Up Line Item Optimization
 description: Explore optimizing line items, set goals, priorities, and link with conversion pixels for effective performance control.
-ms.date: 09/01/2026
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Set up line item optimization
@@ -19,67 +20,67 @@ Guaranteed Delivery Augmented Line Items (GDALIs) do not support an **Optimizati
 
 1. Enable or disable optimization.
 
-  When the **Optimization Method** toggle is **Enabled**, the Microsoft Advertising optimization engine considers your goal value and optimization method when bidding on inventory.
+   When the **Optimization Method** toggle is **Enabled**, the Microsoft Advertising optimization engine considers your goal value and optimization method when bidding on inventory.
 
-  When the **Optimization Method** toggle is **Disabled**, automatic optimization is disabled, including the algorithms for bid valuation, inventory discovery, and allocation. When optimization is disabled, adaptive pacing will still shade bids in response to delivery.
+   When the **Optimization Method** toggle is **Disabled**, automatic optimization is disabled, including the algorithms for bid valuation, inventory discovery, and allocation. When optimization is disabled, adaptive pacing will still shade bids in response to delivery.
 
 1. Select an **Optimization Method**.
 
-  This option is visible only if optimization is **Enabled**.
+   This option is visible only if optimization is **Enabled**.
 
-  Optimization methods can be used in conjunction with revenue types if an advertiser wants to track and report against a goal that is different from the payment type that they have chosen (for example, an advertiser wants to pay CPM but would like you to track against a $50 CPA goal).
+   Optimization methods can be used in conjunction with revenue types if an advertiser wants to track and report against a goal that is different from the payment type that they have chosen (for example, an advertiser wants to pay CPM but would like you to track against a $50 CPA goal).
 
-    You can optimize to:
+   You can optimize to:
 
-    - **Viewable CPM**
+   - **Viewable CPM**
 
       Select this option if your advertiser wants to track and report against a goal based on viewable impressions. Set the **Viewable CPM** field to the goal your advertiser has given you. This option is not available when your revenue type is **CPC**.
 
-    - **CPCV**
+   - **CPCV**
 
       Select this option if your advertiser wants to track and report against a goal based on video completes. A video complete requires the video ad to play for its full duration. Set the **CPCV** field to the goal your advertiser has given you. This option is only available if you selected **Video** as the **Ad Type** in **Basic Settings**. When your revenue type is also **CPCV**, optimization will inherit the goal value from your revenue value.
 
-    - **VCR**
+   - **VCR**
 
       Select this option if your advertiser wants to optimize to a video completion rate percentage. Enter the desired percentage in the text field. This option is only available if you selected **Video** as the **Ad Type** in **Basic Settings**.
 
       > [!NOTE]
       > VCR optimization is not available if you selected **Managed** as the **Supply Strategy** for the line item.
 
-    - **CTR**
+   - **CTR**
 
       Select this method if your advertiser wants to optimize to a clickthrough rate percentage. Enter the desired percentage in the text field.
 
-    - **CPC**
+   - **CPC**
 
       Select this method if your advertiser wants to track and report against a cost per click goal. Enter the CPC amount in the text field. If your revenue type is **CPC**, optimization will inherit the goal value from your revenue value.
 
-    - **CPA**
+   - **CPA**
 
       Select this method if your advertiser wants to achieve a cost per action goal. When choosing this optimization method, you have the option to optimize to only post-click conversions or to both post-click and post-view conversions.
 
-    If your advertiser wants to optimize to both post-click and post-view conversions:
+      If your advertiser wants to optimize to both post-click and post-view conversions:
 
-   1. Select **CPA** and enter the CPA amount in the text field.
+      1. Select **CPA** and enter the CPA amount in the text field.
 
-   1. If this is a retargeting line item (a line item that targets users who have already shown interest in the advertiser), select **Retargeting** and ensure that the line item targets at least one retargeting segment (a segment not in the Data Marketplace).
+      1. If this is a retargeting line item (a line item that targets users who have already shown interest in the advertiser), select **Retargeting** and ensure that the line item targets at least one retargeting segment (a segment not in the Data Marketplace).
 
-    1. If this is a prospecting line item (a line item that targets a wide spread of users who may become interested in the advertiser's brand), select **Prospecting**.
+      1. If this is a prospecting line item (a line item that targets a wide spread of users who may become interested in the advertiser's brand), select **Prospecting**.
 
-      > [!NOTE]
-      > CPA prospecting optimization is not recommended if you're optimizing to a rare event (an event with infrequent conversions). In that case, we recommend that you optimize to a higher-level conversion event that has more data.
+         > [!NOTE]
+         > CPA prospecting optimization is not recommended if you're optimizing to a rare event (an event with infrequent conversions). In that case, we recommend that you optimize to a higher-level conversion event that has more data.
 
-   1. Attach a conversion pixel.
+      1. Attach a conversion pixel.
 
-    If your advertiser wants to optimize to only post-click conversions:
+      If your advertiser wants to optimize to only post-click conversions:
 
       1. Select **CPA** and enter a CPA amount in the text field.
       1. Select **Post-click Only**.
       1. Enter a CPC amount in the text field. (If your Revenue Type is **CPC**, the CPC goal is inherited automatically).
       1. Attach a conversion pixel.
 
-    > [!NOTE]
-    > A CPC goal is required for [inventory discovery](discovery.md) and [bid valuation](valuation.md).
+      > [!NOTE]
+      > A CPC goal is required for [inventory discovery](discovery.md) and [bid valuation](valuation.md).
 
 1. Set the goal priority.
 

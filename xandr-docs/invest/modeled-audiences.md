@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Modeled Audiences
 description: In this article, learn about modeled audiences and how advertisers can take their first-party segments and expand them to similar users for targeting.
 ms.date: 07/08/2024

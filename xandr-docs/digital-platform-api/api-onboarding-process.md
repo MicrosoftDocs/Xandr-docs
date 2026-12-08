@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: API Onboarding Process
 description: Integrate with APIs by following the instructions in the API onboarding process.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # API onboarding process

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: New Ad Quality Technical Attribute
 description: Find the release note for the new Ad Quality technical attribute.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # New ad quality technical attribute

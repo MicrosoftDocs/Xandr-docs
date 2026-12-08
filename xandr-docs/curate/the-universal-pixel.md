@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Universal Pixel
 description: The universal pixel allows for easy segmentation and measurement of user interactions on a website through a central configuration interface and unified pixel code.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Universal pixel

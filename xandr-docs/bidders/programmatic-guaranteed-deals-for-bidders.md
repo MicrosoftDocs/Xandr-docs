@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Programmatic Guaranteed Deals for Bidders
 description: In this article, learn about the bidding process to buy guaranteed deal inventory, along with examples.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Programmatic guaranteed deals for bidders

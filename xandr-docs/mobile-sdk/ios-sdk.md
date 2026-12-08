@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: iOS SDK Overview
 description: Explore the iOS Mobile SDK, which offers an end-to-end solution for mobile app publishers.
 ms.custom: ios-sdk
 ms.date: 09/18/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # iOS SDK overview

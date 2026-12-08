@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Video Analytics Report
 description: Explore the Network Video Analytics report, revealing video event metrics across buyers and sellers for network members.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network video analytics report

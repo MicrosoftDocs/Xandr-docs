@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Publisher Analytics
 description: In this article, learn about the Publisher Analytics report along with the dimensions and metrics associated with it.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Publisher analytics

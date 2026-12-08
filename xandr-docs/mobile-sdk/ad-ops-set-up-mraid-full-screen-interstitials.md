@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Ad Ops - Set Up MRAID Full Screen Interstitials
 description: In this article, find Ad Ops setup instructions for serving MRAID full screen interstitials on Xandr mobile SDKs.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Ad Ops - Set up MRAID full screen interstitials

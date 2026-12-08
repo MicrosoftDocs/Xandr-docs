@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Segment Modifier FAQ
 description: In this article, explore answers to frequently asked questions about Segment Modifier.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Segment Modifier FAQ

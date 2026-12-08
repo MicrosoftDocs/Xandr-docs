@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Sell-Side Overview
 description: In this article, explore detailed information about sell-side and its various objects.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Sell-side overview

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Integrate a Bidder
 description: This article provides instructions to integrate a bidder with Xandr.
 ms.date: 09/22/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Integrate a bidder

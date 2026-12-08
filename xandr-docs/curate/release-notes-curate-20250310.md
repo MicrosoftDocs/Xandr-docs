@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Microsoft Curate - March 10, 2025 - Change log history tool
 description: Explore the March 10, 2025 release, delving into Microsoft Curate History tool, serves as a centralized hub to review and manage changes made to the platform that impacts revenue performance.
 ms.topic: release-notes
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

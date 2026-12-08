@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Introduction to APIs
 description: In this article, find basic information about what APIs are, examples of APIs, and advantages of using APIs.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: industry-reference
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Introduction to APIs

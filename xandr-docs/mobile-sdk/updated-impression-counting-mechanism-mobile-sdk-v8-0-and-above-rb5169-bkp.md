@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Impression Counting Mechanism - Mobile SDK v8.0 and above
 description: Learn the updated impression counting mechanism for the Mobile SDK and the change is included in Xandr’s Mobile SDK version 8.0 and above.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Impression counting mechanism - Mobile SDK v8.0 and above

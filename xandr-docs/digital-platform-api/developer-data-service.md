@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Developer Data Service
 description: Use the Developer Data service to add data about API objects.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Developer Data service

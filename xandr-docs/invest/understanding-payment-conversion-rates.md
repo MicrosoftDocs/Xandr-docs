@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Understand Payment Conversion Rates
 description: In this article, learn about payment conversion rates, auction outcome prediction, market-making fees, and their calculations.
 ms.date: 10/28/2023

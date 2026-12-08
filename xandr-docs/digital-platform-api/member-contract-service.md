@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Member Contract Service
 description: Sales operations admins can use the Member Contract service to view, create, update, and delete member contracts.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Member Contract service

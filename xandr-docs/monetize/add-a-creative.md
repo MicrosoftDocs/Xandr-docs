@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Add a Creative
 description: In this article, find step-by-step instructions for how to add a creative.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Add a creative

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Traffic Quality
 description: This article provides tips for dealing with suspicious traffic and answers frequently asked questions about traffic quality.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Traffic quality

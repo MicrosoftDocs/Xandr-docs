@@ -6,7 +6,8 @@ metadata:
   title: Digital Platform API
   description: Discover various resources for Digital Platform API
   ms.topic: landing-page
-  ms.author: shsrinivasan
+  author: rgaritta
+  ms.author: v-garittar
   ms.service: publisher-monetization
   ms.subservice: digital-platform-api
   ms.date: 10/22/2025

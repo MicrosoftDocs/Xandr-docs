@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Select an Audit Option for a Creative
 description: This article provides instructions to let you specify if you want to audit your own creatives or whether the platform can audit them.
 ms.date: 10/28/2023

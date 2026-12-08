@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - Buy MSN Inventory
 description: Learn about Microsoft MSN inventory's volume, availability, creative specifications, and targeting instructions.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidders - Buy MSN inventory

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Search User Groups
 description: Learn how to quickly search for user groups by group name, username, or permission.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Search user groups

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Integrate with PSP
 description: In this article, find information about how to integrate publisher inventory with Prebid Server Premium (PSP).
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Integrate with PSP

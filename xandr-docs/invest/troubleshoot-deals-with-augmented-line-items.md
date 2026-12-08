@@ -1,8 +1,9 @@
 ---
+author: rgaritta
 title: Troubleshoot Deals with Augmented Line Items 
 description: In this article, explore detailed steps to troubleshoot deals with Augmented Line Item (ALI).
 ms.date: 02/23/2025
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Troubleshoot deals with augmented line items 

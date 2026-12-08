@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Buy Microsoft Outlook.com Inventory
 description: In this article, learn about Microsoft Outlook.com inventory and how to add Outlook creatives and run them in the free Outlook.com webmail service.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Buy Microsoft Outlook.com inventory

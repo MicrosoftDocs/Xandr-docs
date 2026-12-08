@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Notify
 description: In this article, learn about the Notify function and its parameters with a detailed example.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Notify

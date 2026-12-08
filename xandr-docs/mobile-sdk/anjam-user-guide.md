@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: ANJAM User Guide
 description: In this article, learn what ANJAM is and the functions associated with it with examples.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # ANJAM user guide

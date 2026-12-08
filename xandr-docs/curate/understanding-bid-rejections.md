@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Understand Bid Rejections
 description: This article lists out error IDs you might encounter when a bid is rejected, the cause of the errors, and the actions you can take to resolve these errors.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Understand bid rejections

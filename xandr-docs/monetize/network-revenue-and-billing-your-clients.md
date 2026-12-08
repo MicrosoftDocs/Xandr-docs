@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Revenue and Billing Your Clients
 description: The article guides readers in comprehending Network Revenue, media cost, network profit, and client billing processes.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network revenue and billing your clients

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Understand the Debug Auction
 description: Learn how to run a debug auction and how to read the output you receive. This page also runs you through steps to interpret the debug auction log and the possible debug auction result. 
 ms.date: 10/28/2023

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Real-Time Signals Service API Reference
 description: Explore the Real-Time Signals Service (RTSS) for uploading ID-to-segment data or other key-value data, facilitating the addition of segments to bid requests.
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Real-time Signals Service API reference
@@ -327,6 +328,7 @@ This method provides a gzipped errors file containing job error details for a co
 
 > [!NOTE] 
 > Error files are retained for 7 days after processing. 
+
 | Method | Endpoint | Description |
 |:---|:---|:---|
 | `GET` | `/members/{member_id}/uploads/{upload_job_id}/errors` | Get job errors file for a single upload job. |

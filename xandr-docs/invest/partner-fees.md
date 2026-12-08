@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Partner Fees
 description: In this page, learn what are partner fees and what are the common fees that you might need to budget for. 
 ms.date: 10/28/2023

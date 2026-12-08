@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Registration Form Service
 description: Explore the Registration Form service to upload the registration forms required by certain states for political advertising purchased by independent expenditure committees.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Registration Form service

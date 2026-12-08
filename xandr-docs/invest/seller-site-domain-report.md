@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Seller Site Domain Report
 description: The Seller Site Domain report provides sellers with information on web and mobile app inventory coming through publishers.
 ms.date: 10/28/2023

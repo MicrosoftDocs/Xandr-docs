@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Yield Analytics API - Authentication Process
 description: This page walks you through the authentication process for the Yield Analytics API.
 ms.date: 02/11/2026
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Yield Analytics API - Authentication process

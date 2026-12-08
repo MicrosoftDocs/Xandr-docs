@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Schedule a Saved Report
 description: Share reports with one or more user groups. This article provides steps to schedule a saved report.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Schedule a saved report

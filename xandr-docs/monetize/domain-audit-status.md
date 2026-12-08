@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Domain Audit Status
 description: Explore the Domain Audit Status tool to check the audit status of your domains and access various associated information.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Domain Audit Status

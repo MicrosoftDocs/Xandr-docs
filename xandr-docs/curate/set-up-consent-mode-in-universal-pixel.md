@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Set up Consent Mode in Universal Pixel
 description: Explore this article to learn how to set up consent mode in Universal Pixel, which provides control over the reading and writing of both first-party and third-party cookies based on customer consent.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Set up consent mode in Universal Pixel

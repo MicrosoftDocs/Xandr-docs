@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Mediate with iOS
 description: Learn how to add and set up mediation adapters for the iOS SDK.
 ms.date: 11/10/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: subramaniank
+ms.author: v-garittar
 ---
 
 # Mediate with iOS

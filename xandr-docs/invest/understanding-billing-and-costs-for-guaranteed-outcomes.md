@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Understand Billing and Costs for Guaranteed Outcomes
 description: Explore Guaranteed Outcomes billing covering the buyer's media costs per outcome, with potential impression-based CPM fees.
 ms.date: 10/28/2023

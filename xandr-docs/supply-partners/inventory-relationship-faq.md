@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: FAQ - Supply Partner Inventory Relationship
 description: This article addresses the frequently asked questions about supply partner inventory relationship.
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # FAQ - Supply partner inventory relationship
@@ -23,9 +24,10 @@ There are talks within online advertising self-regulatory groups to produce simi
 
 For a complete list of fields and their usage requirements, refer to the [Publisher Service](../digital-platform-api/publisher-service.md) documentation.
 
-||||Managed|||
+The managed inventory relationship options are:
+
+| Attribute | Relationship undeclared | Owned & Operated | Single publisher sourced directly from publisher | Single publisher sourced indirectly from partner(s) | Multiple publishers sourced indirectly from partner(s) |
 |:---|:---|:---|:---|:---|:---|
-| |**Relationship undeclared** | **Owned & Operated** | **Single publisher sourced directly from publisher** | **Single publisher sourced indirectly from partner(s)** | **Multiple publishers sourced indirectly from partner(s)** |  |
 | Description of Inventory Source | Relationship undeclared means you have not yet disclosed the publisher's details and how the inventory is accessed. | You are a publisher | You are sourcing the inventory from only one publisher directly. | You are sourcing the inventory via an intermediary (such as a network, SSP, or exchange) from only one publisher. | You are sourcing the inventory via an intermediary (such as a network, SSP, or exchange) from multiple publishers . |
 | Required Fields | NA | Publisher Business Name<br><br> Publisher Contact<br> - Name<br> - Email<br>- Phone | Publisher Business Name<br><br> Publisher Contact <br> <br> Publisher Address<br> - Name<br>- Email<br> - Phone | Inventory Source Name<br><br> Publisher Business Name<br><br> Publisher Contact Publisher Address<br> - Name<br>- Email<br>- Phone | Xandr's [Best Practices for Selling Inventory](./best-practices.md) guidelines advise that our Supply Partners sell inventory from direct publishers. |
 

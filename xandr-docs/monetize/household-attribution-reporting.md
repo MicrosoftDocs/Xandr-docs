@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Household Attribution Reporting
 description: Learn about household attribution reporting Microsoft Monetize.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Household Attribution reporting

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Set Up Cross-Device Attribution
 description: Explore setting up line items, conversion pixels, and segment targeting for precise attribute conversions in multi-device consumer journeys.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Set up cross-device attribution

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Member Data Sharing Service (Contextual Only)
 description: In this page, learn steps on how Member Data Sharing Service allows you to share your segments with other platform members, along with some examples. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

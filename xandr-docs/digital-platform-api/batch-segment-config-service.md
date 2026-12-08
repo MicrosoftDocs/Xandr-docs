@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Batch Segment Config Service
 description: In this article, find information on the Batch Segment Config service and the fields associated with it.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Batch Segment Config service

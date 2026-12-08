@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Push
 description: Learn how this function adds a given function to the `apntag` command queue. This page also lists a parameter that can be sent as an argument in the function along with an example. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Set Reserve Prices on iOS
 description: This page covers reserve price which is the minimum bid amount you'll accept to show an ad in iOS.
 ms.custom: ios-sdk 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

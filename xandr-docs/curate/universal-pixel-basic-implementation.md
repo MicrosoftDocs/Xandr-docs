@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Universal Pixel Basic Implementation
 description: Learn how to implement the universal pixel at the basic level. The universal pixel can track page views and identify URLs. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Universal pixel basic implementation

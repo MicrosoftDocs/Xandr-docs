@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Analytics
 description: Use the Network Analytics report to view the buy and sell-side data for network members, including direct advertiser impressions and direct publishers sold across platforms.
-ms.date: 4/5/2026
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network analytics
@@ -70,7 +71,7 @@ If you are frequently requesting network analytics reports via the API which inc
 > Some dimensions have attributes. Dimension attributes are a more granular element of data about the parent dimension. If a dimension has attributes, the name of its attributes will appear below it using the following syntax: `dimension_name.attribute_name`.
 
 | Column | Type | Filter? | Example | Description |
-|:---|:---|:---|:---|:---|
+|---|---|---|---|---|
 | `hour` | time | No | `"2010-02-01 06:00:00"` | The hour of the auction.<br><br>**Note**: For impressions older than 100 days, the day will be returned rather than the hour. |
 | `day` | time | No | `"2010-02-01"` | The day of the auction. |
 | `month` | time | No | `"2010-02"` | The month of the auction. |
@@ -145,8 +146,8 @@ If you are frequently requesting network analytics reports via the API which inc
 | `type_for_line_item` | string | Yes | `"Branding IO"` | A custom reporting field describing the type of line item. See the `labels` field in the [Line Item Service](./line-item-service.md) for more information. You may only select one reporting label per report. |
 | `salesrep_for_line_item` | string | Yes | `"Patricia Martin"` | A custom reporting field containing the sales representative for the line item. See the `labels` field in the [Line Item Service](./line-item-service.md) for more information. You may only select one reporting label per report. |
 | `trafficker_for_line_item` | string | Yes | `"George Martin"` | A custom reporting field containing the trafficker for the line item. See the `labels` field in the [Line Item Service](./line-item-service.md) for more information. You may only select one reporting label per report. |
-| `is_curated` | Yes | Indicates whether an impression was sold involving a Curator Member. Returns `true` if a Curator Member is involved, otherwise `false`. |
-| `curator_member` | No | The Curator for the impression. |
+| `is_curated` | boolean | Yes | `true` | Indicates whether an impression was sold involving a Curator Member. Returns `true` if a Curator Member is involved, otherwise `false`. |
+| `curator_member` | string | No | `"My Account (123)"` | The Curator for the impression. |
 | `campaign_id` | int | Yes | `222` | The ID of the campaign. |
 | `campaign_name` | string | No | `"Default Campaign"` | The name of the campaign. |
 | `campaign_code` | string | No | `"Default Campaign Code"` | The custom code for the campaign. |
@@ -242,7 +243,7 @@ If you are frequently requesting network analytics reports via the API which inc
 | `content_category` | string | No | `"My category(11)"` | **Deprecated**. |
 | `content_category_name` | string | No | `"My category"` | **Deprecated**. |
 | `buyer_member` | string | No | `"My Network (123)"` | **Deprecated**. |
-| `seller_member` | string | No | `"That Seller (456)"` | **Deprecated**. |``
+| `seller_member` | string | No | `"That Seller (456)"` | **Deprecated**. |
 | `advertiser` | string | No | `"Verizon Wireless (789)"` | **Deprecated**. |
 | `publisher` | string | No | `"Newscorp (321)"` | **Deprecated**. |
 | `deal` | string | No | `"Private deal for buyer 1085 with floor of $2.50 (45)`" | **Deprecated**. |

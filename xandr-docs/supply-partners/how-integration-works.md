@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: How Integration Works
 description: This article explains the outcome of receiving an ad call by an integrated supply partner.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # How integration works

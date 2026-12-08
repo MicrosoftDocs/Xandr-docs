@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Create a Legacy Insertion Order
 description: In this article, find information on how to create and set up a legacy insertion order.
 ms.date: 10/28/2023

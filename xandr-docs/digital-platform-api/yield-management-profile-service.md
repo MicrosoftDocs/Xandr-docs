@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Yield Management Profile Service
 description: Explore the Yield Management Profile service, to create and update profiles that define dynamic price floors, bid biases, and auction tiers for a publisher.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Yield Management Profile service

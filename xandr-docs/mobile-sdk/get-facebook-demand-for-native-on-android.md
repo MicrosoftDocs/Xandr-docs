@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Get Facebook demand for native on Android
 description: Learn how to use the Android SDK Facebook adapter to request, render, and track Facebook native ads.
 ms.custom: android-sdk
 ms.date: 09/18/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: subramaniank
+ms.author: v-garittar
 ---
 
 # Get Facebook demand for native on Android

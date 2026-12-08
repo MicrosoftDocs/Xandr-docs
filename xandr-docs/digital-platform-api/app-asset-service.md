@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: App Asset Service
 description: Use the App Asset service to add app-related images to Akamai.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # App Asset service

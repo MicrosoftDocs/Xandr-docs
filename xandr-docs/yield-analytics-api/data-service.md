@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Data Service
 description: In this article, understand what data service is and the various features and functions associated with it.
 ms.service: publisher-monetization

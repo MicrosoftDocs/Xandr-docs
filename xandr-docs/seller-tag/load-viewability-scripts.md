@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Load Viewability Scripts
 description: In this article, learn about the Load Viewability Scripts function and its parameter with a detailed example.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Load Viewability Scripts

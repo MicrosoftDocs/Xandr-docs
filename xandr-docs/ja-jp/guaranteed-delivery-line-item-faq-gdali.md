@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Guaranteed Delivery Line Item FAQ (GDALI) (JP)
 description: In this article, find answers to frequently asked questions regarding guaranteed delivery augmented line items (GDALI).
 ms.date: 10/28/2023

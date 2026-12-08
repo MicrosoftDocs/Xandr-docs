@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Create an Impression Tracker
 description: In this article, find step-by-step instructions on how to create and set up impression trackers.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Create an impression tracker

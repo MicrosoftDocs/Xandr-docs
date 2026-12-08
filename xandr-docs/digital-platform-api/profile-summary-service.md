@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Profile Summary Service
 description: Explore the read-only Profile Summary service that retrieves the campaign IDs associated with the line item and profiles targeting the specified target types.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Profile Summary service

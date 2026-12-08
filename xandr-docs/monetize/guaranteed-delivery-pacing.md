@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Guaranteed Delivery Pacing
 description: In this article, find information about the pacing algorithm that governs how Guaranteed Delivery line items meet their budgets.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Guaranteed delivery pacing

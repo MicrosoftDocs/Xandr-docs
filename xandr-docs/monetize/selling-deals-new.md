@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Selling Deals in Monetize
 description: In this page, learn about the selling deals in Monetize 
 ms.date: 2/3/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 # Selling Deals
 

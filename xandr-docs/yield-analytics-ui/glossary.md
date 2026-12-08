@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Yield Analytics UI Glossary
 description: In this article, explore the glossary containing definitions of frequently used terms throughout the application.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Yield Analytics UI Glossary

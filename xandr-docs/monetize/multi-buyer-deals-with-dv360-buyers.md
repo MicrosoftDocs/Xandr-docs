@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Set up multi-buyer deals with DV360 buyers
 description: In this page, learn how to setup multi-buyer deals with DV360 buyers
 ms.date: 1/14/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: rupmabaruah
+ms.author: v-garittar
 ---
 
 # Set up multi-buyer deals with DV360 buyers

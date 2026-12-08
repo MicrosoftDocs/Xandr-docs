@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Video Players
 description: Explore video player options, discover optimal uses, and understand Instream and Outstream Video distinctions for effective ad placement.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Video players

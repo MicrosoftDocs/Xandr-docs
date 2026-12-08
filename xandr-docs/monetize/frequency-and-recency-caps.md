@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Frequency and Recency Caps
 description: Explore controlling creative exposure to users with frequency and recency caps, preventing overexposure by managing displays.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Frequency and recency caps

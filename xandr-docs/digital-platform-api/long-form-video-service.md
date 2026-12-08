@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Long Form Video Service
 description: In this article, learn about the Long Form Video service, their request and response process, and parameters with an example.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Long Form Video Service

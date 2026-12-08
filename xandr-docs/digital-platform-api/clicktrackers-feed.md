@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Clicktrackers Feed
 description: In this article, learn about the Clicktrackers feed, their Dimensions, and Metrics.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Clicktrackers feed

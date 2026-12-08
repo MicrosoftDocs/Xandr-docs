@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: API Authentication
 description: In this article, learn step-by-step instructions on how to authenticate an API service with thorough examples.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # API authentication

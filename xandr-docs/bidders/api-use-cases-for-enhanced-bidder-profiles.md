@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: API Use Cases for Enhanced Bidder Profiles
 description: In this article, find some common use cases with Enhanced Bidder Profiles.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # API use cases for enhanced bidder profiles

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Editing a Bidder Profile
 description: Edit bidder profile by selecting it from left table on Profiles screen. Access Bidder Profile Targeting Options to make changes and save.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Editing a Bidder's profile

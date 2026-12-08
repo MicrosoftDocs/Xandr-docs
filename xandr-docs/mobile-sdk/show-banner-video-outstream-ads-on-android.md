@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Show Banner Video (Outstream) ads on Android
 description: This page explains the steps by which the Mobile SDK supports serving multiple creative formats through a single banner entry point.
 ms.custom: android-sdk
 ms.date: 2/18/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Show Banner Video (Outstream) ads on Android

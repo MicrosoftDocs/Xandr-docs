@@ -1,4 +1,5 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Curator Vendor Usage Report
 description: Learn about the Curator Vendor Usage Report, including its time ranges, dimensions, metrics, delivery options, and data cost details.
 ms.date: 09/10/2026

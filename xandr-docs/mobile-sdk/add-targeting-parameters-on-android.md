@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Add Targeting Parameters on Android
 description: In this article, learn how to add targeting parameters for ads on Android.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Add targeting parameters on Android

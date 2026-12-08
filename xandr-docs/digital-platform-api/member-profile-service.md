@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Member Profile Service
 description: Use the Member Profile service to create a global profile to limit third-party impressions.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Member Profile service

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Troubleshoot Multi-Factor Authentication (MFA)
 description: This article provides solutions to the most common issues associated with MFA. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Troubleshoot Multi-Factor Authentication (MFA)

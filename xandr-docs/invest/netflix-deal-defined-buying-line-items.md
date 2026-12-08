@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Netflix Deal Defined Buying Line Items
 description: This article explains about the Netflix PMP deals which are seller-defined. The seller defines the targeting parameters the buyer is allowed to configure.
 ms.date: 10/28/2023

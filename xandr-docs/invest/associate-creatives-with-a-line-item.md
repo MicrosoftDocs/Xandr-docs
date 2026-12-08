@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Associate Creatives with a Line Item 
 description: Learn to associate creatives with an augmented line item (ALI) in this page.
 ms.date: 10/28/2023

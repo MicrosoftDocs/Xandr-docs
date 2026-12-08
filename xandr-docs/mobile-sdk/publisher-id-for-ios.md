@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Publisher ID for iOS
 description: Learn how to use publisherId to control which default creative is served when an ad request fails at the placement level on iOS.
 ms.custom: ios-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Publisher ID for iOS

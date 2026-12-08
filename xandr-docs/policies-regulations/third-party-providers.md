@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Third Party Providers
 description: Learn about list of Third Party Providers, Ad-server Partners, Bidder Partners and User Sync Providers. 
 ms.date: 09/17/2026
 ms.service: publisher-monetization
 ms.subservice: policies-regulation
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

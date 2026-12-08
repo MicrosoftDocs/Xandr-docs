@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Third-Party Inventory Targeting
 description: In this article, find instructions on how to implement third-party inventory targeting.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Third-party inventory targeting

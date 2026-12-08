@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Microsoft Identity Platform Login
 description: In this page, learn how to authenticate users for Microsoft Advertising Advertising Products using Microsoft Identity Platform and what are the benefits of doing this.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Microsoft identity platform login

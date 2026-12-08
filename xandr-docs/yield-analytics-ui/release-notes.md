@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Yield Analytics UI - Release Notes
 description: This page lists all the Yield Analytics release notes.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Yield Analytics UI - Release notes

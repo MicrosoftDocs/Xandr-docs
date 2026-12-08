@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Update Line Items
 description: From the Line Items screen, learn to edit line items, bulk edit flight dates, duplicate the line items and delete line items.   
 ms.date: 10/28/2023

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Yield Analytics 7.3
 description: Learn about the New Reports screen and different highlights of this new release.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Yield Analytics 7.3

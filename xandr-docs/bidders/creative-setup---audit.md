@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Creative Setup & Audit
 description: This page lists links for Creative Setup & Audit.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

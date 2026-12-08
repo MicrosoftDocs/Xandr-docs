@@ -6,7 +6,8 @@ metadata:
   title: Log Level Data Feeds
   description: Discover various reference docs about Log-Level Data Feeds
   ms.topic: landing-page
-  ms.author: shsrinivasan
+  author: rgaritta
+  ms.author: v-garittar
   ms.service: publisher-monetization
   ms.subservice: log-level-data
   ms.date: 10/22/2025

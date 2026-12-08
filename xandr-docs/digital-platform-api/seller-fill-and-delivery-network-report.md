@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Seller Fill and Delivery Network Report
 description: Sellers can use the Seller Fill and Delivery Network report to troubleshoot impressions and diagnose delivery issues with new descriptive fields, ad response, and request metrics.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Seller Fill and Delivery Network report

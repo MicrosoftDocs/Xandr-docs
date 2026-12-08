@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Guaranteed Outcomes Bidder Integration Guide
 description: This article outlines the Guaranteed Outcome feature of Xandr's Exchange.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Guaranteed Outcomes Bidder Integration Guide

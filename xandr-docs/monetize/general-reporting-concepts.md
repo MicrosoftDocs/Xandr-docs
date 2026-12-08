@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - General Reporting Concepts
 description: Explore reporting concepts, system's date/time handling, efficient report requests, data types/operations, and diverse data delivery methods.
 ms.date: 10/30/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - General reporting concepts

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Publisher Brand Review Report
 description: Explore the publisher brand review report to view brand performance across a specific publisher's inventory.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Publisher brand review report

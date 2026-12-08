@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Exchange Service
 description: Explore seller groups for efficient supply targeting, effortlessly target inventory, combine domain and member targeting, exclude/include members individually.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Exchange service

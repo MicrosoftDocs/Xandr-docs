@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: About Flags in Evaluate Orders
 description: In this article, learn the different types of flags in Evaluate Orders and understand how to use them.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # About flags in evaluate orders

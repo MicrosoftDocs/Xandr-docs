@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Buyer Bid Error Report
 description: Learn how Buyer Bid Error Report can be used to assess rejected demand after going through 5% of the errors logged on the Microsoft Advertising platform. 
 ms.date: 6/17/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

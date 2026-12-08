@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Export Conversion Pixels
 description: In this article, follow our step-by-step instructions to export conversion pixel tags after setting up conversion pixels.
 ms.date: 10/28/2023

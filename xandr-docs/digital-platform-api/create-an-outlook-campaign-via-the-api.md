@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Create an Outlook Campaign via the API
 description: In this article, learn step-by-step instructions on how to create an Outlook campaign via the API.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Create an Outlook campaign via the API

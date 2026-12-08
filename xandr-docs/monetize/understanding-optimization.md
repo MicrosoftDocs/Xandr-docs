@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Understanding Optimization
 description: In this article, find information about what optimization is, how it works, and when to use optimization.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Understanding optimization

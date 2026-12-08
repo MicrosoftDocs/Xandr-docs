@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Set Page Options
 description: Use the set page options function to set page-level options placements. You can use various parameters as arguments in this function.
 ms.date: 12/15/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Set page options

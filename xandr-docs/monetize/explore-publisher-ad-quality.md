@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Explore Publisher Ad Quality
 description: Explore Publisher Ad Quality screen, highlighting network ad settings like Network Profile, Publisher Templates, and so on.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 
 ---
 # Explore publisher ad quality

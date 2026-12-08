@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Tag Parser Service
 description: Use the Tag Parser service to parse ad tags from Atlas, Mediamind, or DoubleClick files, but base64-encode the file first.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Tag Parser service

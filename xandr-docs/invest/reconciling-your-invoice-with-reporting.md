@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Reconcile Your Invoice with Reports
 description: Explore this article to learn how to confirm charges on your invoice using reports, and understand what the cost of media, buyer auction service fee, creative overage fee and other charges are.
 ms.date: 10/28/2023

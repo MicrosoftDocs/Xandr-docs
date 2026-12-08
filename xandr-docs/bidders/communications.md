@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Communications
 description: Learn how we keep our clients informed on breaking changes and new releases. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Finance - Understanding Your Seller Statement
 description: As a member who sells inventory on Microsoft Advertising's platform, you receive a monthly statement indicating the amount of revenue you have earned.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: finance
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

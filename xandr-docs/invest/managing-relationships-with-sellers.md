@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Manage Relationships with Sellers
 description: In this article, explore valuable insights on how a buyer can use the Partner Center to manage relationships with specific sellers.
 ms.date: 10/28/2023

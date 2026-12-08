@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: User Agent Client Hints for SSP Clients
 description: In this article, learn about the user-agent client hints API for SSP clients and the supported Open RTB for maximum performance and optimal device targeting.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # User agent client hints for SSP clients

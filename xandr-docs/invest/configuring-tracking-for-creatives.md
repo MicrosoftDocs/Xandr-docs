@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Configure Tracking for Creatives
 description: Learn to set tracking parameters like frequency and recency caps, third-party tracking pixels and segment pixels in this page.   
 ms.date: 10/28/2023

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Create a VAST Extension
 description: In this article, find step-by-step instructions on how to create and set up VAST extensions.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Create a VAST extension

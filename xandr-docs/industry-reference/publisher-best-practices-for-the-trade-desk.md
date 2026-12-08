@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Publisher Best Practices for The Trade Desk
 description: Outline the best practices for publishers and optimize revenue for Trade Desk publishers with updated inventory policies.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: industry-reference
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Publisher best practices for The Trade Desk

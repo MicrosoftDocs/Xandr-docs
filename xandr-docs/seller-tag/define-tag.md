@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Define Tag
 description: In this article, learn how the Define Tag is utilized to establish parameters for an ad placement.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Define Tag

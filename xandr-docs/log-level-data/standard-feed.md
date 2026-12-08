@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Standard Feed
 description: In this article, find information about the Standard feed and details about the columns associated with this data feed.
 ms.date: 6/1/2026
 ms.service: publisher-monetization
 ms.subservice: log-level-data
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Standard feed

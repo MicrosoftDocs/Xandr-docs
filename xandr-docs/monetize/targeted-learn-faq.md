@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Targeted Learn FAQ
 description: In this article, find answers to frequently asked questions regarding Targeted Learn.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Targeted Learn FAQ

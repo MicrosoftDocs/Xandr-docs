@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Create an Augmented Line Item
 description: In this page, learn how to create a line item and the different tasks you need to perform before you proceed.
 ms.date: 10/28/2023

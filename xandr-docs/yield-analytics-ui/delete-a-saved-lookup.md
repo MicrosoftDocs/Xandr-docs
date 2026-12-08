@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Delete a Saved Lookup
 description: The article provides guidance that highlights the capability to delete saved lookups, emphasizing  administrative power.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Delete a saved lookup

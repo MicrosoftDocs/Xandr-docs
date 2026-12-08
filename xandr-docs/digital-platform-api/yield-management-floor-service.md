@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Yield Management Floor Service
 description: Explore the Yield Management Floor service to create and update floors within an existing Yield Management Profile.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Yield Management Floor service

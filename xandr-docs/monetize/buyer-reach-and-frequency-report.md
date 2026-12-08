@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Buyer Reach and Frequency Report
 description: Learn how by using Buyer Reach and Frequency Report buyers get insight on how cross device impacts the number of times a single person sees their ads across all their devices using this report.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

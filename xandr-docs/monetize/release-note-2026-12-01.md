@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Microsoft Monetize (January 12, 2026) Seller Monitoring Workflow (SMW) UI Modernization (Fluent UI)
 description: Learn about the new Enhanced Seller Monitoring Workflow (SMW) UI
 ms.topic: release-notes
 ms.date: 01/12/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: rupambaruah
+ms.author: v-garittar
 ---
 
 # Seller Monitoring Workflow (SMW) UI Modernization (Fluent UI)

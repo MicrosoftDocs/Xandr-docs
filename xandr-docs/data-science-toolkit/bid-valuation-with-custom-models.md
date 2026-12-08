@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Data Science Toolkit - Bid Valuation with Custom Models
 description: Learn how setting different goals and revenue types on your line item affects the final Bid Valuation (BV) and gain insights into the functioning of custom models.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-science-toolkit
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Data Science Toolkit - Bid valuation with custom models

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Video Completion Rate Targeting
 description: Learn how you can buy only video impressions by clicking Video Completion Rate Threshold checkbox.  
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

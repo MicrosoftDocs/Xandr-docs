@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Video Analytics
 description: Use the Network Video Analytics report to view video event metrics for network members and granular analytics for specific advertisers/publishers.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network video analytics

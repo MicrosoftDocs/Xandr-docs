@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Operations
 description: Explore efficient business operation and billing management on our platform. Easily handle all tasks through the listed features.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network operations

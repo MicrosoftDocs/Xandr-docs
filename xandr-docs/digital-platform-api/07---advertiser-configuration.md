@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Advertiser Configuration
 description: In this article, learn about advertiser configuration and explore detailed information about the various parameters configured at the advertiser level.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Advertiser configuration

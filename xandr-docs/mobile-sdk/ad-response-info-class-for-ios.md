@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: adResponseInfo Class for iOS
 description: In this article, understand what the adResponseInfo class is, its properties, and find code samples of this class for iOS Mobile SDK.
 ms.custom: ios-sdk
 ms.date: 2/19/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # adResponseInfo class for iOS

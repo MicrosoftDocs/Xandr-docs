@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Buying Microsoft Windows 3rd Party AppNetwork Inventory
 description: Learn how Windows AppNetwork and Windows Phone AppNetwork allow brands to access millions of engaged users through hundreds of thousands of 3rd party apps. 
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 
@@ -98,8 +99,8 @@ To target **Windows AppNetwork** and/or **Windows Phone AppNetwork** by deal:
 
 **Targeting criteria information**
 
-|  | Windows AppNetwork (Desktop/Tablet) | Windows Phone AppNetwork (Phone) |
-|--|--|--|
+| Attribute | Windows AppNetwork (Desktop/Tablet) | Windows Phone AppNetwork (Phone) |
+|---|---|---|
 | Targeting Criteria | Pub ID 348882 | Pub ID 336212 |
 | Seller Member | 280 |  |
 | Language | Available |  |

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Anonymous Reach Expansion
 description: In this article, learn about Anonymous Reach Expansion and how to reach to users for whom we do not have identifiable information.
 ms.date: 11/04/2024

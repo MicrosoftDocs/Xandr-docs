@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Transactional Reporting Options
 description: This article offers reporting options for clients who need to go beyond the capabilities exposed by Curate.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Transactional reporting options

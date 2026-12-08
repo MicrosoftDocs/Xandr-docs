@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Exploring Creatives
 description: Manage creatives easily on the Creative Manager screen, view, add, and update creatives linked to an advertiser.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Exploring creatives

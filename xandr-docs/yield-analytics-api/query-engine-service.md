@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Query Engine Service
 description: In this article, understand what query engine service is and the various features and functions associated with it.
 ms.service: publisher-monetization

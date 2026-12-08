@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Data Science Toolkit - Bonsai Smart Leaves
 description: Explore the concept of Bonsai Smart Leaves, with syntax explanations, input fields, and a comprehensive set of examples.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-science-toolkit
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Data Science Toolkit - Bonsai smart leaves

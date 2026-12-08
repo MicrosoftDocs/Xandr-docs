@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - View Line Item Details (SMW)
 description: Explore Line Items Details to optimize settings, troubleshoot, and visualize performance metrics, enhancing overall efficiency. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - View line item details (SMW)

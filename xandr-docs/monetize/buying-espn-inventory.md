@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Buying ESPN Inventory
 description: Learn pointers to buy OTT inventory serving on ESPN Video On Demand on CTV or ESPN Live Streaming Video. This page also mentions about a link that explains how to upload video creatives.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

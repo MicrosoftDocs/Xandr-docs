@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - The Universal Pixel
 description: In this article, find information about the universal pixel and how it helps to segment users and track conversions.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - The universal pixel

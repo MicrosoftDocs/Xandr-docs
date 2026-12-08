@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Data Science Toolkit - Custom Model Service
 description: Learn how the Custom Model service lets you add and maintain custom predictive models (decision trees) for use in campaigns.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-science-toolkit
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

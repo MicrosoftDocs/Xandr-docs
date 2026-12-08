@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Associate Line Items with a Creative 
 description: In this page, Learn how to associate creatives at the line item level.   
 ms.date: 10/28/2023

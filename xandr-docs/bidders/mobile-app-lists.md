@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Mobile App Lists
 description: Use the Bidder UI to manage mobile app bundle ID lists for targeting or blocking app traffic using unique app identifiers from app stores.
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Mobile app lists
@@ -83,7 +84,7 @@ PUT https://api.adnxs.com/app-bundle-list/22
         "name": "Test Bidder Bundle List 2",
         "description": "Not another bundle list",
         "bundles": [
-            "com.test.com",
+            "com.example.com",
             "memcache.8",
             "memcache.9"
         ]

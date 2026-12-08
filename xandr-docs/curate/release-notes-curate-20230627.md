@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Microsoft Curate - New Advertiser and Insertion Order screens in the Microsoft Curate UI
 description: Introduce Microsoft UI updates, featuring new advertiser and insertion order screens per June 27, 2023 Release Note.
 ms.topic: release-notes
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - June 27, 2023: New advertiser and insertion order screens in the Microsoft Curate UI

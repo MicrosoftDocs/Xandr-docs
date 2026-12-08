@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Build an HTML5 Xandr Creative in Adobe Edge
 description: In this article, learn step-by-step instructions about how to build an HTML5 Xandr creative in Adobe Edge.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: industry-reference
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Build an HTML5 Xandr creative in Adobe Edge

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Advertiser Video Analytics
 description: Use the Network Advertiser Video Analytics report to get detailed video event metrics for specific advertisers. It is only available to network users.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network advertiser video analytics

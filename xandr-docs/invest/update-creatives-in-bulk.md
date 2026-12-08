@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Update Creatives in bulk
 description: This page provides steps to update individual or multiple creatives from the Creative Manager screen. 
 ms.date: 10/28/2023

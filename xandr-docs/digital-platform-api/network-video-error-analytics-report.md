@@ -1,17 +1,18 @@
 ---
+author: rgaritta
 title: Network Video Error Analytics Report
 description: Use the Network Video Error Analytics report to troubleshoot video settings and eliminate errors related to buy-side and sell-side video advertising.
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network Video Error Analytics report
 
 The **Network Video Error Report** gives insight into video errors and their cause.
 
-You can use this report to troubleshoot video settings and eliminate errors related to buy-side and sell-side video advertising. [VAST 3 error codes](https://wiki.iabtechlab.com/index.php?title=VAST_Error_Code_Troubleshooting_Matrix) provide further insight into the source of errors.
+You can use this report to troubleshoot video settings and eliminate errors related to buy-side and sell-side video advertising. [VAST 3 error codes](https://iabtechlab.com/software/video-tech-faqs/) provide further insight into the source of errors.
 
 > [!NOTE]
 > For instructions on retrieving a report, please see [Report Service](./report-service.md) or the [example](#example) below.

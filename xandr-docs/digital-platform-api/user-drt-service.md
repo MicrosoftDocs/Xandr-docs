@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: User DRT Service
 description: Explore the User DRT service to control access for users.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # User DRT service

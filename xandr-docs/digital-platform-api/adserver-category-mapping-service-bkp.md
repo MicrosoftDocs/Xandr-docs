@@ -1,15 +1,16 @@
 ---
+author: rgaritta
 title: Ad Server Category Mapping Service
 description: Learn about Ad Server Category Mapping service. It returns all or a specific ad server category mapping.
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Ad Server Category Mapping service
 
-The Ad Server Category Mapping Service returns all or a specific ad server category mapping. It enables creation, update and deletion of ad server category mappings. These map Monetize content categories to [IAB subcategory codes](https://www.iab.com/guidelines/iab-quality-assurance-guidelines-qag-taxonomy/) for the ad server category mapping. The IAB subcategory code is part of the [IAB Content Taxonomy](https://www.iab.com/guidelines/content-taxonomy/) that helps buyers understand seller inventory, and in turn, helps sellers better monetize their supply.
+The Ad Server Category Mapping Service returns all or a specific ad server category mapping. It enables creation, update and deletion of ad server category mappings. These map Monetize content categories to [IAB subcategory codes](https://iabtechlab.com/standards/content-taxonomy/) for the ad server category mapping. The IAB subcategory code is part of the [IAB Content Taxonomy](https://www.iab.com/guidelines/content-taxonomy/) that helps buyers understand seller inventory, and in turn, helps sellers better monetize their supply.
 
 ## REST API
 

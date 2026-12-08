@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Impression Tracker Service
 description: Learn about the Impression Tracker service, its JSON fields, and methods for tracking impressions with third-party ad servers, along with detailed examples.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Impression Tracker service

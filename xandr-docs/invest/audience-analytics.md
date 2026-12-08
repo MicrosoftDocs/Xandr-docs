@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Audience Analytics
 description: Learn how Creative Frequency and Recency report and the Buyer Reach and the Frequency Report helps analyze your audience. 
 ms.date: 10/28/2023

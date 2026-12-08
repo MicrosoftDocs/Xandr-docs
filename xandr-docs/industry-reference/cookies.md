@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Cookies
 description: In this article, explore answers to commonly asked questions about browser cookies.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: industry-reference
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Cookies

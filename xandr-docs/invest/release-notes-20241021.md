@@ -1,9 +1,10 @@
 ---
+author: rgaritta
 title: October 21, 2024 – Microsoft Invest DSP UI Localization
 description: Find the release note on Microsoft Invest DSP UI Localization
 ms.date: 10/21/2024
 ms.topic: release-notes
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # October 21, 2024 – Microsoft Invest DSP UI Localization

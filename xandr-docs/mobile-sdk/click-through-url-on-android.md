@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Click-Through URL on Android
 description: In this article, learn what click-through refers to and the methods used to implement it on Android with examples.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Click-through URL on Android

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Add a User to a Role using the API
 description: This article provides instructions for adding a user to a role using the API.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Add a user to a role using the API

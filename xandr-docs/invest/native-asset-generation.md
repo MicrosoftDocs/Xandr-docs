@@ -1,8 +1,9 @@
 ---
+author: rgaritta
 title: Microsoft Invest - Native Asset Generation
 description: This article outlines the process of Native Asset Generation for Microsoft Invest.
 ms.date: 08/22/2025
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Invest - Native Asset generation

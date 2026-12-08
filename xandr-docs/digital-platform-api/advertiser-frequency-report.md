@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Advertiser Frequency Report
 description: Use the Advertiser Frequency report to view how frequently users are viewing a specific advertiser's creatives.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Advertiser Frequency report

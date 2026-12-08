@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Line Item Analytics
 description: This page provides line items analytics. Learn about Line Item Analytics, the replacement for Visual Success Data.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Line item analytics  

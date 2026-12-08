@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Create a Conversion Pixel
 description: This page is a step-by-step guide to create a conversion pixel.
 ms.date: 10/28/2023

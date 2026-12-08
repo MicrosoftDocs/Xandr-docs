@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Supply Partners - IAB Content Taxonomy Support
 description: This article provides an extensive list of supported Interactive Advertising Bureau (IAB) content categories.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Supply Partners - IAB content taxonomy support

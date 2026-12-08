@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Set Up a Combined Segment and Conversion Pixel
 description: Explore simplified pixel creation for unified segmentation and conversion tracking, streamlining advertiser page implementation.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Set up a combined segment and conversion pixel

@@ -1,8 +1,9 @@
 ---
+author: rgaritta
 title: Microsoft Invest - Set Up Household Attribution 
 description: Learn about setting up household attribution on Microsoft Invest.
 ms.date: 08/18/2024
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Invest - Set up Household Attribution

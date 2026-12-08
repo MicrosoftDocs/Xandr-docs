@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Work with Third-Party Inventory
 description: This page contains reference material and instructions for researching and discovering Third-Party Inventory on the Microsoft Advertising Platform.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Work with third-party inventory

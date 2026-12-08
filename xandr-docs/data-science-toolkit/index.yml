@@ -6,7 +6,8 @@ metadata:
   title: Data Science Toolkit Reference Documentation
   description: Discover various products of the Data Science Toolkit
   ms.topic: landing-page
-  ms.author: shsrinivasan
+  author: rgaritta
+  ms.author: v-garittar
   ms.service: publisher-monetization
   ms.subservice: data-science-toolkit
   ms.date: 10/22/2025

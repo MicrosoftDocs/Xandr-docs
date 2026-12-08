@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Ad-Juster Discrepancy
 description: In this article, explore several possible reasons for a Ad-Juster discrepancy.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Ad-Juster discrepancy

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Selling Programmatic Guaranteed Deals
 description: In this article, find information about what PG selling line items are and how to create and sell PG deals to various clients.
 ms.date: 4/5/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Selling Programmatic Guaranteed deals

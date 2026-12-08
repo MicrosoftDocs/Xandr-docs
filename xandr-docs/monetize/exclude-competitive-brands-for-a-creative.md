@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Exclude Competitive Brands for a Creative
 description: Explore preventing the display of competitive brands together by using competitive exclusions when adding creatives.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Exclude competitive brands for a creative

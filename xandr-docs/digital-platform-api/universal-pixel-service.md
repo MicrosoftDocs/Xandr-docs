@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Universal Pixel Service
 description: Explore the Universal Pixel service, enabling access to one or more Universal Pixels and any associated audiences and conversions.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Universal Pixel service

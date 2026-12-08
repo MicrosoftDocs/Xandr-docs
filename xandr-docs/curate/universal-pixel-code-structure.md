@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Universal Pixel Code Structure
 description: Learn the code structure of the universal Pixel for general and custom event deployments on advertiser websites.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Universal Pixel code structure

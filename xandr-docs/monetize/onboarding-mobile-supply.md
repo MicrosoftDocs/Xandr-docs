@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Onboarding Mobile Supply
 description: Explore mobile supply integration via ad calls, detailing supported integrations, including supply type and query parameters.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Onboarding mobile supply

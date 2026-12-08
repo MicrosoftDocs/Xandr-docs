@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Explore Placements
 description: Explore Inventory Manager, discover key metrics, quick access to details, and default creatives for all placements. 
 ms.date: 4/5/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Explore placements

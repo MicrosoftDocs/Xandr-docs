@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Cap Daily Spend on Third-Party Inventory (Safety Budget)
 description: Learn how to set and manage a safety budget, which can be 5-10 times the daily spend. A safety budget limits daily media cost spend on third-party inventory.
 ms.date: 10/28/2023

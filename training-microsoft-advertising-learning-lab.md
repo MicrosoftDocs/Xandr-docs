@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 Title : Training: Microsoft Advertising's Learning Lab
 Description : lorem ipsum
 ---

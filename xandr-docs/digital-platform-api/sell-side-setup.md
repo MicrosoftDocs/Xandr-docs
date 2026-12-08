@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Sell-Side Setup
 description: This article provides guidance to create and configure sell-side objects for a typical Xandr API setup.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Sell-side setup

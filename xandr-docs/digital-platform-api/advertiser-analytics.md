@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Advertiser Analytics
 description: Use the Advertiser Analytics report to view performance, revenue, and profit data across a specific advertiser's creatives and campaigns.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Advertiser analytics

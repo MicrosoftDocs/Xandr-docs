@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Onboarding Your Audience Data
 description: Explore client-side Segmentation for targeted pixels, while batch and streaming server-side segmentation adds users in real-time via API.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Onboarding your audience data

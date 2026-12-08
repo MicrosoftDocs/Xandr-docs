@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - View Line Item Details
 description: Learn about the Line Item Details screen.
 ms.date: 10/28/2023

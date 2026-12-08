@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Invalid Postal and ZIP Codes
 description: In this article, learn why some real ZIP or postal codes can be marked as invalid within the Microsoft Advertising geography targeting system.
 ms.date: 10/28/2023

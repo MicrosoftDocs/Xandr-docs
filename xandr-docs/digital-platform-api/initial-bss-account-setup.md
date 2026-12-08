@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Initial BSS Account Setup
 description: In this article, learn about the Batch Segment Service (BSS) account setup.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Initial BSS account setup

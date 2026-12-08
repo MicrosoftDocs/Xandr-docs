@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Price Reduction Mechanics
 description: In this article, learn about Price Reduction Mechanics and the Estimated Clear Price (ECP) mechanism.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Price reduction mechanics

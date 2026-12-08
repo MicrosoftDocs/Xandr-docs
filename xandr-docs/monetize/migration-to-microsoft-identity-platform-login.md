@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Migration to Microsoft Identity Platform Login
 description: This page provides step-by-step guide on how to migrate existing authentication process in Microsoft Advertising products to Microsoft Identity Platform.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Create a Curated Deal Line Item 
 description: Establish curated deals where users create buyer-specific agreements, negotiating with curators to merge assets with Microsoft Advertising Marketplace supply.
 ms.date: 2/18/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Create a curated deal line item

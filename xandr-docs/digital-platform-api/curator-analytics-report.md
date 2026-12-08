@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Curator Analytics Report
 description: Use the Curator Analytics report to get curators insight into how money flows from demand to supply within their curated marketplace.
 ms.date: 10/15/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Curator Analytics report

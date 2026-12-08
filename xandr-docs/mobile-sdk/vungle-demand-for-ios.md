@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Vungle Demand for iOS
 description: Learn how to integrate Vungle demand for interstitial video ads on iOS using the AppNexus SDK and ANVungleAdapter.
 ms.custom: ios-sdk
 ms.date: 09/18/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Vungle demand for iOS

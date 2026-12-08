@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Self-Auditing Creatives
 description: This article explains about the self-auditing creatives that are only eligible to run on sellers' inventory with set trust levels.
 ms.date: 08/22/2025

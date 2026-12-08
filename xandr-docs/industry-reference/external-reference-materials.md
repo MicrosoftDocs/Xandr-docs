@@ -1,25 +1,22 @@
 ---
+author: rgaritta
 title: External Reference Materials - Blogs and Publications
 description: In this article, find external resources about the online advertising industry.
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: industry-reference
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # External reference materials - Blogs and publications
 
-There are a lot of good materials out there about the online advertising industry. Here is the list of our favorites, listed in no particular order except for the first two.
+There are a lot of good materials out there about the online advertising industry. Here is the list of our favorites, listed in no particular order.
 
 ## Personal blogs
-
-[Mike On Ads](http://www.mikeonads.com/): The personal blog of Former AppNexus CTO Mike Nolet. Mike’s post topics can be wide-ranging, but mostly focus on online advertising from a technical perspective. He is well known in the ad world for explaining things in easy-to-understand terms.
 
 [Ari Paparo](https://aripaparo.com/): The personal blog of Former AppNexus SVP of Product Ari Paparo.
 
 [Lies, Damned Lies...](http://www.liesdamnedlies.com/): The personal blog of a Microsoft Ad Platform Evangelist that works in Microsoft's Advertising Platform group. His 2008 series on [Online Advertising 101](https://www.liesdamnedlies.com/2008/06/online-advertis-4.html) is very popular with people new to the ad industry.
-
-[JayWeintraub.com](https://www.jayweintraub.com/): The personal blog of Jay Weintraub. He spent 2.5 years at Advertising.com. He also contributes to DMConfidential.com.
 
 [Adbyte](http://adbyte.blogspot.com/): The personal blog of Roland Cozzolino, the CTO of MediaMath.
 

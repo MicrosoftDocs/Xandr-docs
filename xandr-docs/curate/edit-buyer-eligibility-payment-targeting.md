@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Edit Buyer Eligibility, Allowed Payment Types, and Targeting Access
 description: Set the eligibility, allowed payment types, and targeting access for buyers within the Partner Center screen or on the Partner Controls tab.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Edit buyer eligibility, allowed payment types, and targeting access

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Create a User
 description: Create and assign roles to users, determining access levels. Personalize decimal and large number formats for each user. Follow the walkthrough.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Create a user

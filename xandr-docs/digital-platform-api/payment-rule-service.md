@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Payment Rule Service
 description: Learn about Payment Rule service. A payment rule sets terms for networks to pay managed publishers.
-ms.date: 12/15/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Payment Rule service
@@ -68,7 +69,7 @@ Because of this behavior, you can’t use payment rule demand filtering to adjus
     When a payment rule _includes_ a specific line item, that line item is excluded from the auction when the payment rule is applied. Only other managed line items and RTB        demand are eligible to serve. For example, if filtered_line_items = `1234` and demand_filter_action = `include`, line item `1234` won’t be eligible to bid when this            payment rule is selected.
   - **Excluding a line item**:
     When a payment rule excludes a specific line item, only that line item is eligible to bid from managed demand. All other managed line items are excluded, while RTB demand      remains eligible. For example, if filtered_line_items = `1234` and demand_filter_action = `exclude`, only line item `1234` can bid from managed demand when this payment        rule is selected. If that line item reaches its frequency cap, is pacing, or is otherwise ineligible, no managed demand will be eligible to serve while the payment rule        remains selected.
-3. Placement-level filtering takes precedence: Demand filtering configured at the placement level overrides demand filtering configured at the payment rule level. If demand inclusions or exclusions are set on a placement, all payment rule–level demand filtering is ignored. For more information, see [Placement demand filtering](https://learn.microsoft.com/xandr/monetize/create-a-placement#step-7-apply-advanced-settings-to-your-placement-optional).
+3. Placement-level filtering takes precedence: Demand filtering configured at the placement level overrides demand filtering configured at the payment rule level. If demand inclusions or exclusions are set on a placement, all payment rule–level demand filtering is ignored. For more information, see [Placement demand filtering](../monetize/create-a-placement.md#step-7-apply-advanced-settings-to-your-placement-optional).
 
 ### Filtered advertisers
 

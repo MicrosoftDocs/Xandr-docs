@@ -6,7 +6,8 @@ metadata:
   title: Digital Platform API Internal Services
   description: Discover various resources for the Internal Services provided for Digital Platform API
   ms.topic: landing-page
-  ms.author: rupambaruah
+  author: rgaritta
+  ms.author: v-garittar
   ms.service: publisher-monetization
   ms.date: 01/10/2024
   ms.subservice: microsoft-monetize

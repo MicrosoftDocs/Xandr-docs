@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Understanding Payment Conversion Rates
 description: In this article, find information about payment conversion rates, auction outcome predictions, and market-making fee.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Understanding payment conversion rates

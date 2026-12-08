@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Creative Format Service
 description: In this article, learn about the Creative Format service, their JSON fields, and REST API with thorough examples.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Creative Format service

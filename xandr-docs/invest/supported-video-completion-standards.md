@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Supported Video Completion Standards
 description: In this article, learn the standards supported for video completion.
 ms.date: 10/28/2023

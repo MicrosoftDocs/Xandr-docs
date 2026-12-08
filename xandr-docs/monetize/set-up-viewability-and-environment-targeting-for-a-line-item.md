@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Set Up Viewability and Environment Targeting for a Line Item
 description: Explore how to optimize ad reach by setting viewability and environment targets. Narrow campaign focus for valuable inventory.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Set up viewability and environment targeting for a line item

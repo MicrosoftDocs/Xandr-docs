@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Seller Tag Release History
 description: In this article, find release history of AST.
 ms.date: 7/17/2026

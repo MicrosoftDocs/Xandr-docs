@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Incoming Bid Request from SSPs
 description: This article provides information on the incoming bid request from SSPs.
 ms.date: 12/04/2026
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Incoming bid request from SSPs

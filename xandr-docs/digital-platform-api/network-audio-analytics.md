@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Audio Analytics
 description: Use the Network Audio Analytics report to view audio event metrics for network members.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network audio analytics

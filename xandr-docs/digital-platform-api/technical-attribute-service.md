@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Technical Attribute Service
 description: Use the Technical Attribute service to view the list of technical attributes that you can target in the ad profile service via ID.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Technical Attribute service

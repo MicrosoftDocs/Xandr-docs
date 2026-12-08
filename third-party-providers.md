@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 Title: Third Party Providers
 Description: lorem-ipsum
 ---

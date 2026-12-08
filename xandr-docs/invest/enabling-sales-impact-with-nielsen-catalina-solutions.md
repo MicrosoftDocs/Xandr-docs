@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Enable Sales Impact for Line Item Delivery with Nielsen Catalina Solutions
 description: In this article, understand the advantages of activating Nielsen's Sales Impact tracking for your line item.
 ms.date: 10/28/2023

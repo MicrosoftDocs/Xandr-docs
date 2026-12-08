@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Builder Tab
 description: The article explains how you can access builder tab and build your target expressions on builder screen.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Builder tab

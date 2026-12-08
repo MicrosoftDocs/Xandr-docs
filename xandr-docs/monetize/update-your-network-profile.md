@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Update Your Network Profile
 description: This page is a step-by-step guide to update Network Profile which is a collection of ad qualty settings that is created by a network administrator. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

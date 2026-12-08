@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Segment Overlap Report
 description: Use the Segment Overlap report to view data on inventory intersection with specific segments, filtered by location, seller, or audit status. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Segment Overlap report

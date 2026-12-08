@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Reporting Instructions
 description: In this article, explore the facts about the scheduled reports.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Reporting instructions

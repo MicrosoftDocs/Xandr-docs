@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Data Science Toolkit - Linear-Log Bucketing
 description: Learn about the linear-log bucketing feature, which combines the approaches taken by linear bucketing and log bucketing.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-science-toolkit
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Data Science Toolkit - Linear-log bucketing

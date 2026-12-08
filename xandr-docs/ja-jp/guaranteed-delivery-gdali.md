@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Guaranteed Delivery (GDALI) (JP)
 description: In this article, learn about Guaranteed delivery augmented line items and the different delivery types that they have.
 ms.date: 10/28/2023

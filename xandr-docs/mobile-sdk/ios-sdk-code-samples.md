@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: iOS SDK Code Samples Overview
 description: In this article, explore detailed information about iOS SDK code samples.
 ms.custom: ios-sdk
 ms.date: 09/18/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # iOS SDK code samples overview

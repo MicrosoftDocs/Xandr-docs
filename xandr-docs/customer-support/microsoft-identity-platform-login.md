@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Customer Support Portal - Microsoft Identity Platform Login
 description: In this article, explore an overview of authenticating users for Microsoft Advertising products while setting up the Microsoft Identity Platform login account.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: customer-support
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Customer Support Portal - Microsoft Identity Platform login

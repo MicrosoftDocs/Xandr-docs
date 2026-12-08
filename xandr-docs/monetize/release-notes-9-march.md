@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Microsoft Monetize (March 9, 2026) Seller Monitoring Workflow (SMW) UI modernization
 description: Learn about Seller Monitoring Workflow (SMW) UI modernization
 ms.topic: release-notes
 ms.date: 03/09/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: rbaruah
+ms.author: v-garittar
 ---
 
 # Seller Monitoring Workflow (SMW) UI modernization now generally available

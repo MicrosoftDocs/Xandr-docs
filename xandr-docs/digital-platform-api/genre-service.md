@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Genre Service
 description: Use the read-only Genre service to see what video content genres are registered in the system.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Genre service

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Sherlock - Creative Quality Control
 description: In this article, learn what Sherlock is and how Microsoft Advertising deals with malware.
 ms.date: 10/28/2023

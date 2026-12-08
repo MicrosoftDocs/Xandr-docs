@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Data Providers - Check Usage Statistics
 description: The statistics are deduplicated per request made to the service. This page explains about the fields that can be set in the query string when making a call to the API to retrieve statistics.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

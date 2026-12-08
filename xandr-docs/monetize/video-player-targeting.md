@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Video Player Targeting
 description: Optimize your video inventory targeting with expert insights on playback methods, player size, position, creative duration, and framework. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Video player targeting

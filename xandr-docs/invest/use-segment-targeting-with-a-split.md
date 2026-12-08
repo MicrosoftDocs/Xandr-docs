@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Use Segment Targeting with a Split
 description: In this page, learn the criterias on the basis of which you can target splits, and the steps to do so. 
 ms.date: 09/01/2026

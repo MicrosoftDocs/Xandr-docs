@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Create Custom Events and Parameters
 description: Learn steps to set up custom events and parameters using the UI.
 ms.date: 10/28/2023

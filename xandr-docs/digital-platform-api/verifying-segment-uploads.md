@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Verifying Segment Uploads
 description: Learn how to verify the success of your segment uploads.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Verifying segment uploads

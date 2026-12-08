@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Buyer Geo Analytics Report
 description: Learn about the Buyer Geo Analytics report that allows you to break down delivery and performance based on specific geographic area.
 ms.date: 09/01/2026

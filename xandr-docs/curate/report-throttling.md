@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Report Throttling
 description: Manage report requests by throttling at member and user levels, ensuring smooth system operation for all users.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Report throttling

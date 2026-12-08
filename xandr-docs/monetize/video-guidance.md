@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Video Guidance
 description: Learn how to run video inventory through Prebid Server Premium (PSP). This page covers concepts on Instream and Outstream along with examples.   
 ms.date: 12/19/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Video guidance

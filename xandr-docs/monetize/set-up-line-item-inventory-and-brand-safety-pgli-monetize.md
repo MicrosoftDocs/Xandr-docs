@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Set Up Line Item Inventory and Brand Safety (PGLI)
 description: Explore targeting options, specify inventory types for universal or custom content categories using the Inventory and Brand Safety section.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Set up line item inventory and brand safety (PGLI)

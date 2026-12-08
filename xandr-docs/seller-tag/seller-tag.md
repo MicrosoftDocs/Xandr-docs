@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Seller Tag
 description: In this page, learn about Microsoft's seller tag (AST), how to implement it, an API refernce, and using AST in specific conditions. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

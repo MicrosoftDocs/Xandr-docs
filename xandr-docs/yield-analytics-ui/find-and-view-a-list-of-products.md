@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Find and View a List of Products
 description: In this article, explore step-by-step instructions on how to find and view a list of products.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Find and view a list of products

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Standard Events and Parameters
 description: Track the standard events using the universal pixel. You can pass the standard query parameters as part of a standard or custom event.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Standard events and parameters

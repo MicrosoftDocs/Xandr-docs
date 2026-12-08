@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Incoming Bid Response from Bidder
 description: This article explains the process of implementing and receiving the bid response from bidder.
 ms.date: 12/02/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Incoming bid response from bidder

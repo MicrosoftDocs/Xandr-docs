@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Publisher Page-Level Options for Outstream
 description: This page describes different settings available for configuring outstream video in page code. Some of the settings described in this page are Disable Collapse settings, End Card settings, Player Skinning settings, Sidestream settings to name a few.   
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 
@@ -20,27 +21,27 @@ The following outstream options are set at the publisher level, within the `rend
 ## General options
 
 | Option | Type | Default | Description |
-|--|--|--|--|
-| `alignment` | string | center | Alignment of the player if its size is smaller than the container. Accepted values are:<br>- center<br> - left<br> - right |  |
+|---|---|---|---|
+| `alignment` | string | center | Alignment of the player if its size is smaller than the container. Accepted values are:<br>- center<br> - left<br> - right |
 | `aspectRatio` | string | If not defined, and fixedSizePlayer is false, 16:9 | The aspect ratio of the video portion of the player. Does not take into account any control bars which do not overlay the video. The "auto" setting uses the aspect ratio defined in the video metadata. Accepted values are:<br>- "auto"<br>- "16:9"<br>- "4:3" |
 | `audioOnMouseover (deprecated)` | - true<br>- false<br>- integer | true | This setting is no longer supported or tested because of current browser limitations on sounds.<br>Play audio when the user's mouse is over the video, pause/unmute audio when the mouse is not over the video.<br>If an integer is specified, the audio will not start until that many milliseconds of continuous mouse hovering over the video. |
 | `autoInitialSize` | boolean | false | If true, the player width will match the page container. If false, the player width set on the placement will be used. |
 | `cbNotification` |  |  | Callback function to be called on specific ad unit. Function footprint is:<br>```adCallback(eventType, eventName, adId, eventData)```<br>where eventType is one of VPAID, VAST, AdUnit and eventName will be in one of the following eventType categories: See [Table 1. Event Type Categories](#event-type-categories)<br><br>The `adId` value will be the id for the ad which is defined by AST (target element ID) and passed to the renderer upon `renderAd()` call.<br>The `eventData` value will be additional data passed in with the event.<br>For a waterfall event, this will be an object containing the following fields:<br>```status (stepStart, stepFail, stepSuccess, timeout), step, totalAvailableSteps, stepLimit, maxTime, timeRemaining, failureReason (if status = stepFail)``` |
-| `disableCollapse` | object | n/a | Enables the user to control what actions will occur when the video playback has completed. See the Disable Collapse Settings table below for more details. |  |
-| `endCard` | object | n/a | Configurations to determine whether an end card is displayed when the player remains open after video play is complete. See the End Card settings table below for detailed information. |  |
-| `fixedSizePlayer` | boolean | false | If true, final rendered player height will be the height of the entire player, including any top or bottom control bars.<br>If false, final rendered player height will be the height of the video area, and any extra control bars (top bar, bottom control bar) will increase the total height of the player. |  |
-| `learnMore` | object | n/a | If enabled a learnMore button is enabled  and clicking the video causes an ad-click and click-thru. See the Learn More Settings table below for more details. |  |
-| `maxHeight` | true/false/height in pixels | false | Optionally, enable and set a maximum height for the player as shown in the following example. The player will adjust to maintain the aspect ratio.<br>`"maxHeight": { "enabled": true, "height": 480 }`<br>This setting was designed to optimize vertical video presentations and should only be used with a vertical aspect ratio. For more information, including recommended values, see  [Vertical Video Formats](../monetize/vertical-video-formats.md). |  |
-| `parentIframeGeometryCb` | function callback | n/a | For non-friendly iFrame implementation cases only. |  |
-| `parentIframeGeometryEvent` | string | n/a | For non-friendly iFrame implementation cases only. |  |
-| `playerSkin` | object | n/a | Configurations to determine the look and feel of the outstream player. See the Player Skinning Settings table below for detailed information. |  |
-| `playOnMouseover` | boolean | false | When this setting is true, while the user's mouse is over the video it will play. If the mouse leaves the video it will pause and resume playing when the mouse returns over the video.<br>When this setting is false, the video plays regardless of the user's mouse. |  |
-| `playVideoVisibleThreshold` | integer | 50 | The video will not start playing until the video container's visibility is above this threshold. If the video container's visibility drops below this threshold the video follows the behavior specified in  nonViewableBehavior . Accepted range is 1-100. |  |
-| `sidestream` | object | n/a | Configurations to determine whether and how videos are played in sidestream mode. See the Sidestream Settings table below for detailed information. |  |
-| `skippable` | object | n/a | Configurations to determine if the video can be skipped and the skipping behavior. See the Skippable Settings table below for more details. |  |
-| `vpaidEnvironmentVars` | JSON object | n/a | Sends JSON object containing vpaidEnvironmentVars to VPAID creative as "envinronmentVars" parameter of VPAID initAd() call. |  |
-| `waterfallSteps` | integer | -1 | Maximum number of waterfall attempts that are allowed to try and display the ad. See the Waterfall Handling Settings with Mediation section below for more details. |  |
-| `waterfallTimeout` | integer | 15000 | Maximum amount of time in milliseconds that waterfall processing of mediated ad sources is allowed to run before it stops attempting to deliver a viable ad. See the Waterfall Handling Settings with Mediation section below for more details. |  | 
+| `disableCollapse` | object | n/a | Enables the user to control what actions will occur when the video playback has completed. See the Disable Collapse Settings table below for more details. |
+| `endCard` | object | n/a | Configurations to determine whether an end card is displayed when the player remains open after video play is complete. See the End Card settings table below for detailed information. |
+| `fixedSizePlayer` | boolean | false | If true, final rendered player height will be the height of the entire player, including any top or bottom control bars.<br>If false, final rendered player height will be the height of the video area, and any extra control bars (top bar, bottom control bar) will increase the total height of the player. |
+| `learnMore` | object | n/a | If enabled a learnMore button is enabled  and clicking the video causes an ad-click and click-thru. See the Learn More Settings table below for more details. |
+| `maxHeight` | true/false/height in pixels | false | Optionally, enable and set a maximum height for the player as shown in the following example. The player will adjust to maintain the aspect ratio.<br>`"maxHeight": { "enabled": true, "height": 480 }`<br>This setting was designed to optimize vertical video presentations and should only be used with a vertical aspect ratio. For more information, including recommended values, see  [Vertical Video Formats](../monetize/vertical-video-formats.md). |
+| `parentIframeGeometryCb` | function callback | n/a | For non-friendly iFrame implementation cases only. |
+| `parentIframeGeometryEvent` | string | n/a | For non-friendly iFrame implementation cases only. |
+| `playerSkin` | object | n/a | Configurations to determine the look and feel of the outstream player. See the Player Skinning Settings table below for detailed information. |
+| `playOnMouseover` | boolean | false | When this setting is true, while the user's mouse is over the video it will play. If the mouse leaves the video it will pause and resume playing when the mouse returns over the video.<br>When this setting is false, the video plays regardless of the user's mouse. |
+| `playVideoVisibleThreshold` | integer | 50 | The video will not start playing until the video container's visibility is above this threshold. If the video container's visibility drops below this threshold the video follows the behavior specified in  nonViewableBehavior . Accepted range is 1-100. |
+| `sidestream` | object | n/a | Configurations to determine whether and how videos are played in sidestream mode. See the Sidestream Settings table below for detailed information. |
+| `skippable` | object | n/a | Configurations to determine if the video can be skipped and the skipping behavior. See the Skippable Settings table below for more details. |
+| `vpaidEnvironmentVars` | JSON object | n/a | Sends JSON object containing vpaidEnvironmentVars to VPAID creative as "envinronmentVars" parameter of VPAID initAd() call. |
+| `waterfallSteps` | integer | -1 | Maximum number of waterfall attempts that are allowed to try and display the ad. See the Waterfall Handling Settings with Mediation section below for more details. |
+| `waterfallTimeout` | integer | 15000 | Maximum amount of time in milliseconds that waterfall processing of mediated ad sources is allowed to run before it stops attempting to deliver a viable ad. See the Waterfall Handling Settings with Mediation section below for more details. |
 
 ### Event Type Categories
 
@@ -157,7 +158,7 @@ The possible values for this option are interpreted as follows:
 ## Player's chrome setting
 
 | Option | Type | Default | Description |
-|--|--|--|--|
+|---|---|---|---|
 | `adText` | string | Ad | Ad indicator text shown in the top-right hand corner of the outstream ad unit.<br>If `skipLocation` is also top-right, the skipText, and subsequently `skipButtonText`, will be shown to the left of adText in the top-right corner (see skippable object below). |
 | `allowFullscreen` | boolean | true | Show or hide the fullscreen button. |
 | `controlBarPosition` | string | over (except on Android) | Determines whether the position of the bottom control bar floats over the playback area or is fixed. Specify  over  to have the bottom control bar float over the playback area when the user interacts with the video Specify  below  to have the bottom control bar remain visible in a fixed position below the playback area during the duration of the ad. On Android, the control bar is always displayed in this position. |
@@ -165,7 +166,7 @@ The possible values for this option are interpreted as follows:
 | `disableTopBar` | boolean | false | If set to  true , the top player chrome bar (with adText and skipText/skipButtonText) will not display. If set to  false  the top player chrome bar will display except in the following case - If empty text fields are specified, a chrome bar will still be displayed, but will be empty. |
 | `showMute` | boolean | true | Show or hide the mute button in the control bar.<br>If `audioOnMouseOver` is set to false, a user activates sound by disabling the audio mute button. If `showMute` is also false and the audio mute button is hidden, a user activates sound by dragging the volume slider. |
 | `showProgressBar` | boolean | false | Show or hide the progress bar on the control bar. |
-| `showVolume` | boolean | false | Show or hide the volume slider on the control bar. |  | 
+| `showVolume` | boolean | false | Show or hide the volume slider on the control bar. |
 
 ### VPAID handler settings
 

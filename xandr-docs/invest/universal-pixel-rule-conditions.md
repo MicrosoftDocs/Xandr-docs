@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Universal Pixel Rule Conditions
 description: Learn about available universal pixel rule conditions in this page.
 ms.date: 10/28/2023

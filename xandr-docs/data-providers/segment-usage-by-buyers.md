@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Segment Usage by Buyers
 description: Explore this article to understand how clients can get detailed auction information from their bidder or view available segments using traffic campaigns. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Segment usage by buyers

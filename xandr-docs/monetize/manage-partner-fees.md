@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Manage Partner Fees
 description: Learn how the Partner Fees page allows you to create, view, modify, and delete fees.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

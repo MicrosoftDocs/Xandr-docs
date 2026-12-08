@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Yield Management Auction Tier Service
 description: Explore the Yield Management Auction Tier service, allowing you to modify the standard auction mechanics.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Yield Management Auction Tier service

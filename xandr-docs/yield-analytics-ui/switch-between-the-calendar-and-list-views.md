@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Switch between the Calendar and List Views
 description: Display the View Calendar page as a calendar view or list view.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Switch between the calendar and list views

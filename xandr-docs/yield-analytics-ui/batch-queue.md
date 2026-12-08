@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Batch Queue
 description: Monitor and manage daily batches using Batch Queue tab, including instructions for retrieving or canceling.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Batch queue

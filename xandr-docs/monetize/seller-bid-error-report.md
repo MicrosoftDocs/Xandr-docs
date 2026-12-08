@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Seller Bid Error Report
 description: Learn what is the Seller Bid Error Report and how it can be used to troubleshoot sell-side and buy-side settings that result in auction errors, thereby blocking spend.  
 ms.date: 6/17/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

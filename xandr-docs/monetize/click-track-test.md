@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title : Microsoft Monetize - Click Track Test
 description: Explore Microsoft Advertising's pre-upload checks, highlighting the click track test's role in ensuring platform integrity.
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Click track test
@@ -35,7 +36,7 @@ For a creative to pass the click track test, the above URL must fire in the netw
 
 | Failures | Reasons and Recommended Solutions |
 |--|--|
-| Failed to click on creative that appears blank | The creative may be configured with blocklists on Microsoft Advertising-domains that control where the creative is allowed to render. Ensure that your server-configurations have no blocks on the following domains:<br><br> - [adnxs.net](https://about.ads.microsoft.com/en-us/solutions/xandr/xandr-premium-programmatic-advertising)<br> - [adnxs.com](http://audit.adnxs.net/)<br> - [creative-preview-an.com](https://about.ads.microsoft.com/en-us/solutions/xandr/xandr-premium-programmatic-advertising)<br> - [audit.adnxs.net](http://audit.adnxs.net/) |
+| Failed to click on creative that appears blank | The creative may be configured with blocklists on Microsoft Advertising-domains that control where the creative is allowed to render. Ensure that your server-configurations have no blocks on the following domains:<br><br> - `adnxs.net`<br> - `adnxs.com`<br> - `creative-preview-an.com`<br> - `audit.adnxs.net` |
 | Failed to click on a creative | - The creative might not be clickable. The recommandation would be to verify the creative's behavior and update it if it is needed.<br> - The creative only has a specific area that is clickable: Our **Click Track Test** tool might not be able to detect this. If this is the case, please manually test the creative to see if Microsoft Advertising click tracker fires while a click is initiated. All the instructions are on this [page](test-click-tracking-manually.md).<br> - Microsoft Advertising performs click-track testing from a Firefox Browser. So, if your creative fails to click on Firefox environments, it will fail the test. Ensure that your creative renders and is clickable on all supported browsers such as Chrome, Firefox, Safari, and Edge. |
 | Creative loads landing page in the same browser window | Ensure that Microsoft Advertising's click macro is properly embedded within your creative's tag and that the creative clicks through to a new tab and/or window. |
 | Microsoft Advertising's Click tracker URL did not fire | Ensure that the Microsoft Advertising click macro is properly embedded in your creative's tag. This macro is a placeholder value for Microsoft Advertising's click-tracker URL, which is used to measure clicks on Microsoft Advertising's Server. |

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - Currency Service
 description: This page covers Currency service that shows you the list of currencies that you can set a line-item or insertion-order to use. This page also lists code examples for viewing all available currencies.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidders - Currency service

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Set Up Conversions with Universal Pixel
 description: Explore setting up universal pixel conversions using rules, conditions, and Microsoft Monetize reporting for efficient tracking.
 ms.date: 2/18/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Set up conversions with universal pixel

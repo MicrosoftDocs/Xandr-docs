@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Add and Edit Adjustments
 description: In this article, learn how to add or edit seasonal adjustments and manual adjustments.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Add and edit adjustments

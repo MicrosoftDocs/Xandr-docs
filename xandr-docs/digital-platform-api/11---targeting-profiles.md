@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Targeting Profiles
 description: In this article, learn about targeting profiles and explore detailed information about the most common targeting parameters.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Targeting profiles

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - FAQs on Deal Sync with DV360 
 description: Learn FAQs on Deal Synchronization with DV360. 
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 
@@ -27,8 +28,8 @@ Ask the DV360 buyer to confirm they have accepted the deal in the DV360 UI. We a
 
 The following details are shared with DV360 APIs:
 
-|  |  |  |
-|--|--|--|
+| Deal identifiers | Deal configuration | Pricing and creative requirements |
+|---|---|---|
 | - Deal Name<br> - Buyer Seat ID<br> - Seller Name<br> - Deal ID | - Deal Type<br> - Deal Auction Type<br> - Start Date<br> - End Date | - Currency<br> - Floor Price/Ask Price<br> - Allowed Media Types (PG Deals ONLY)<br> - Allowed Creative Sizes (PG Deals ONLY) |
 
 ## What will happen to existing DV360 deals that were created before enablement of deal sync?

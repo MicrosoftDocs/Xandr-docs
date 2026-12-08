@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Universal pixel SDK for iOS
 description: This article provides instructions on how publishers can integrate and install the Universal Pixel SDK (Pixie SDK) for iOS.
 ms.custom: ios-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Universal pixel SDK for iOS

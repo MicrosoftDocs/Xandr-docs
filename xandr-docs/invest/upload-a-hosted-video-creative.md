@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Upload a Hosted Video Creative
 description: This page explains steps to upload VAST video creatives and other considerations for working with VAST 2.0 and VAST 3.0 which Microsoft Advertising supports.  
 ms.date:  09/11/2025

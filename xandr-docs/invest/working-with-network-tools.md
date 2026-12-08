@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Work with Member Settings
 description: Learn how to manage network-level settings.
 ms.date: 10/28/2023

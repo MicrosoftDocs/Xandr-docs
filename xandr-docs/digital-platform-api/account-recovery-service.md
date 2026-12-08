@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Account Recovery Service
 description: In this article, learn about the Account Recovery service and step-by-step instructions on how to reset your acoount password or retrieve your username.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Account Recovery service

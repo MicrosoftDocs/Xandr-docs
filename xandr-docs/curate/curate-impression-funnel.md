@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Impression Funnel
 description: In this article, explore detailed information about the Impression funnel and its various settings and metrics.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Impression funnel

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Universal Pixel Code Structure
 description: In this article, find samples of the general universal pixel codes to be deployed.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Universal Pixel code structure

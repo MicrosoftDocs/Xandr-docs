@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Release Notes
 description: Read about the latest updates to Monetize.
 ms.topic: release-notes
 ms.date: 4/1/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: rupambaruah
+ms.author: v-garittar
 ---
 
 

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: OTT and CTV Video Integrations
 description: In this article, get an overview of the supported integrations with various OTT hardware platforms, including CTV.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: ott-ctv
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # OTT and CTV video integrations

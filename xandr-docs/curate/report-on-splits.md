@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Split Report Details
 description: Learn about the Curator Analytics report's Split dimension to analyze curated impressions and refine targeting or create new splits.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Split report details

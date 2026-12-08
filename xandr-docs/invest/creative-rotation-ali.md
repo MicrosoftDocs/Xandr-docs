@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Creative Rotation (ALI)
 description: Learn how creative rotation and manual weighting works in this page. 
 ms.date: 10/28/2023

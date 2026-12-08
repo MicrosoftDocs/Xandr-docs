@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Export Placement Tags
 description: Explore cookie-free Microsoft Ads, ensuring data-consent-free experience with advantages like relevant calls, avoiding extra cookies.
 ms.date: 4/5/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Export placement tags

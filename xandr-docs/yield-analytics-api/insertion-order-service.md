@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Data Analytics API - Insertion Order Service
 description: In this article, understand what insertion order service is and the various features and functions associated with it.
 ms.service: publisher-monetization

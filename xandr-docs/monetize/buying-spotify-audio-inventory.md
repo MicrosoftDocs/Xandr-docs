@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Buying Spotify Audio Inventory
 description: Explore Spotify Audio, grasp creative specs, campaign setup, target inventory, access supply info, leverage data, and utilize reporting options.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Buying spotify audio inventory

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Video Inventory Availability Report
 description: Use the Network Video Inventory Availability report to check if inventory meets your buying requirements and predict future success of inventory targeting.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network Video Inventory Availability report

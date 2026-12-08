@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Data Usage Report
 description: In this article, learn about data usage report, its time frame, intervals, dimensions, metrics, and steps to run your report.
 ms.date: 10/28/2023

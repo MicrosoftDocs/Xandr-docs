@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Reporting Options for Dimension, Primary, and Secondary Metrics
 description: This article lists the reporting options for dimension, primary and secondary metrics.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Report options for dimension, primary and secondary metrics

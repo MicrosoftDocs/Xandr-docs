@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - CTV Video Buying Best Practices
 description: In this article, explore key insights on the best practices for buying an ad inventory on connected TV (CTV) devices.
 ms.date: 10/28/2023

@@ -6,7 +6,8 @@ metadata:
   title: Japanese Reference Documentation
   description: Discover various reference docs for Japanese Reference Documentation
   ms.topic: landing-page
-  ms.author: shsrinivasan
+  author: rgaritta
+  ms.author: v-garittar
   ms.service: publisher-monetization
   ms.date: 12/01/2023
   ms.subservice: microsoft-monetize

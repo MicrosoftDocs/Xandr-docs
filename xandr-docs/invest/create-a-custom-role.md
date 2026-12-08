@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Create a Custom Role
 description: Learn how to control what a user sees in Microsoft Invest page by creating a custom role. 
 ms.date: 10/28/2023

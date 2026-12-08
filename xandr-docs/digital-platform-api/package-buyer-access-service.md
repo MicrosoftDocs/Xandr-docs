@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Package Buyer Access Service
 description: Buyers can view and generate deals for sellers' packages through Package Buyer Access service. Packages are deals sellers are prepared to offer to buyers.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Package Buyer Access service

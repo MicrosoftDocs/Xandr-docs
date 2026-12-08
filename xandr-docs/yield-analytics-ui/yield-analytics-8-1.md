@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Yield Analytics 8.1
 description: In this page, learn about the Best Practices Folder for saved reports and feature enhancements in Xandr Channel integration.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Yield Analytics 8.1

@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Android SDK Integration Overview
 description: In this article, find links to resources that provide instructions on integrating our Android SDK with your project. 
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Android SDK Integration Overview

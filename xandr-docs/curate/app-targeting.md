@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - App Targeting
 description: In this article, understand what App Targeting is and the different ways you can target apps. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - App target options

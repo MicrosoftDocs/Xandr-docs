@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Technical Limitations of Mobile Buying
 description: Explore mobile buying limitations such as, user identification, frequency capping, device and geographic targeting, and more.
 ms.date: 10/28/2023

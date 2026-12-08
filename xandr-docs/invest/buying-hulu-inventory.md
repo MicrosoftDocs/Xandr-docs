@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Buy Hulu Inventory
 description: In this article, learn about the instructions detailing the process of buying Hulu inventory within the Microsoft Invest platform.
 ms.date: 10/28/2023

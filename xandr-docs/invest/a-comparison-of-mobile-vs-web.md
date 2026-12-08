@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - A Comparison of Mobile App vs. Web
 description: Learn how the mobile app features are different from the web features.
 ms.date: 10/28/2023

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Prebid Server Premium Config Services
 description: In this article, discover pages providing guidance on utilizing different API services related to Prebid Server Premium (PSP).
 ms.date: 10/28/2023

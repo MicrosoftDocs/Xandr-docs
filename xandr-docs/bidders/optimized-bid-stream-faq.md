@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Optimized Bid Stream FAQ
 description: In this article, explore answers to frequently asked questions (FAQs) about optimized bid stream.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Optimized Bid Stream FAQ

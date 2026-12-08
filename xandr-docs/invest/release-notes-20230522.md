@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: May 22, 2023 - Platform Support Additional CTV Identifiers
 description: Learn how LG Unique Device ID and Vizio Advertising ID can be utilized for frequency capping, audience onboarding, and reporting purposes.
 ms.date: 10/28/2023

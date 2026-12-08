@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Other Considerations
 description: Explore information about Bidders documentation.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Other considerations

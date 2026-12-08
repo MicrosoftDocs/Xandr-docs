@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - Selecting the Correct Template for Your Creative
 description: In this article, find information on how to determine which template to use for your creative.
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidders - Selecting the correct template for your creative
@@ -37,7 +38,7 @@ Creative:
     "creative": {
                 "width": 320,
                 "height": 50,
-        "media_url": "https://test.com/piece_of_html",
+        "media_url": "https://example.com/piece_of_html",
         "template": {
             "id": 1
         }
@@ -48,7 +49,7 @@ Creative:
 The following will be sent to the user's browser.
 
 ```
-<iframe frameborder="0" width="320" height="50" marginheight="0" marginwidth="0" target="_blank" scrolling="no" src="https://test.com/piece_of_html"></iframe>
+<iframe frameborder="0" width="320" height="50" marginheight="0" marginwidth="0" target="_blank" scrolling="no" src="https://example.com/piece_of_html"></iframe>
 ```
 
 ## ID: 2
@@ -72,7 +73,7 @@ Creative:
     "creative": {
                 "width": 320,
                 "height": 50,
-        "media_url": "https://test.com/piece_of_js",
+        "media_url": "https://example.com/piece_of_js",
         "template": {
             "id": 2
         }
@@ -83,7 +84,7 @@ Creative:
 The following will be sent to the user's browser.
 
 ```
-<html><body style="margin-left: 0%; margin-right: 0%; margin-top: 0%; margin-bottom: 0%"><script type="text/javascript" src="https://test.com/piece_of_js"></script></body></html>
+<html><body style="margin-left: 0%; margin-right: 0%; margin-top: 0%; margin-bottom: 0%"><script type="text/javascript" src="https://example.com/piece_of_js"></script></body></html>
 ```
 
 ## ID: 5
@@ -107,7 +108,7 @@ Creative:
     "creative": {
                 "width": 320,
                 "height": 50,
-        "content": "var source = "https://test.com/test.img; var cw = 320; var ch = 50; ",
+        "content": "var source = "https://example.com/test.img; var cw = 320; var ch = 50; ",
         "template": {
             "id": 5
         }
@@ -118,7 +119,7 @@ Creative:
 The following will be sent to the user's browser.
 
 ```
-<html><body style="margin-left: 0%; margin-right: 0%; margin-top: 0%; margin-bottom: 0%"><script type="text/javascript">var source = "https://test.com/test.img"; var cw = 320; var ch = 50</script></body></html>
+<html><body style="margin-left: 0%; margin-right: 0%; margin-top: 0%; margin-bottom: 0%"><script type="text/javascript">var source = "https://example.com/test.img"; var cw = 320; var ch = 50</script></body></html>
 ```
 
 ## ID: 6

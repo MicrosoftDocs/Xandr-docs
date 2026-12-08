@@ -1,8 +1,9 @@
 ---
+author: rgaritta
 title: Microsoft Invest - Household Attribution Reporting
 description: Learn about household attribution reporting on Microsoft Invest.
 ms.date: 10/19/2024
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Invest - Household Attribution reporting

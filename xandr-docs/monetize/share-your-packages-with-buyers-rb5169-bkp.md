@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Monetize - Share Your Packages with Buyers
 description: Explore marketing packages by sharing links with external buyers and follow a step-by-step walkthrough for sellers.
 ms.date: 10/28/2023

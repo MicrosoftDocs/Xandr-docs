@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Data Science Toolkit - Line Item Model Service
 description: Learn how Line Item Model service provides distinction between client uploaded models and Xandr generated models, and why this distinction is important.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-science-toolkit
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Data Science Toolkit - Line Item Model service

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Forecasts and Adjustments
 description: In this article, learn what forecasts are, the types of adjustments you can make, and their use cases.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Forecasts and adjustments

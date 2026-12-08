@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Data Cost Calculation Mechanics
 description: In this article, find information about how buyers are billed for the segments they acquire through Data Marketplace.
 ms.date: 10/28/2023

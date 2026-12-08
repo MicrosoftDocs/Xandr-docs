@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Create a Bias Rule
 description: Optimize auctions:, apply bias, set buyer rules, use conditional impressions. Define biases (frequency, geography, placement) without altering winning bids.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Create a bias rule

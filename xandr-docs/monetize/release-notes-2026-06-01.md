@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Microsoft Monetize (January 7, 2026) Ad Quality - Enhanced bidder blocks (Closed Beta)
 description: Learn about the new Enhanced bidder blocks in Microsoft Monetize
 ms.topic: release-notes
 ms.date: 01/06/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: rupambaruah
+ms.author: v-garittar
 ---
 
 # Ad Quality: Enhanced bidder blocks (Limited Beta)

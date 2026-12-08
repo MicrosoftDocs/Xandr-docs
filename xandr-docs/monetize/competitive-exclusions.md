@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title : Microsoft Monetize - Competitive Exclusion
 description: Explore preventing display conflicts and use competitive exclusions to separate creatives with competitive brands or offers.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Competitive exclusion

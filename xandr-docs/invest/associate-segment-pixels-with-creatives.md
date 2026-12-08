@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Associate Segment Pixels with Creatives
 description: In this page, learn to associate specific segment pixels with your creatives and find the difference between adding users to segment pixels and placing a segment pixel on the page.  
 ms.date: 10/28/2023

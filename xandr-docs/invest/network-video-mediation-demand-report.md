@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Member Video Mediation Demand Report
 description: Use the Member Video Mediation Demand report to view video mediation demand metrics across multiple buyers and publishers.
 ms.date: 10/28/2023

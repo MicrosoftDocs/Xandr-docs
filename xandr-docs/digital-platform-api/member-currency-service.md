@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Member Currency Service
 description: Member Currency service is read-only and shows you the list of currencies used by a member's publisher.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Member Currency service

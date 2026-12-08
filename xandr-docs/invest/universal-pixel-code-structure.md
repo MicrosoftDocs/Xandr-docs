@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Universal Pixel Code Structure
 description: Learn how Universal pixel initialization code is different from Event code in the way they are placed in advertiser's website.    
 ms.date: 10/28/2023

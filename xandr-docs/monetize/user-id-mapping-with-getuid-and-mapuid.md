@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - User ID Mapping with getUID and mapUID
 description: Learn how getUID and mapUID can be used to map your internal user IDs and Microsoft Advertising user IDs in order to match user IDs on future requests.   
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 
@@ -19,8 +20,8 @@ The **getUID** service retrieves the Microsoft Advertising ID so you can coordin
 
 ## A basic mapping example
 
-|  |  |
-|--|--|
+| Identifier | Example value |
+|---|---|
 | **Prostarr User ID** | PS123 |
 | **Microsoft Advertising User ID** | 2894234234 |
 | **Shoe buyer Segment ID** | 0005 |

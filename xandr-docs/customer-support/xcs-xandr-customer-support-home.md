@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Advertising Support Team
 description: In this article, find useful information on Microsoft Advertising Customer Support.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: customer-support
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Advertising support team

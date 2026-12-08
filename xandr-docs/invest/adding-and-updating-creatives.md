@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Add and Update Creatives
 description: In this article, learn step-by-step instructions on adding and updating multiple creatives in bulk using the Creative Manager.
 ms.date: 10/28/2023

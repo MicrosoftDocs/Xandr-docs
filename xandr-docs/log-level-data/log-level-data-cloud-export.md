@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Log Level Data - Cloud Export
 description: In this article, find information about Cloud Export, Cloud Export setup, manifest files, and troubleshooting.
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: log-level-data
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Log level data - Cloud export
@@ -173,7 +174,7 @@ Manifest files are created when the feed begins processing for a given hour. The
 
 ### Status: "Processing"
 
-|   |   |
+| Property | Value |
 |---|---|
 | **Suffix** | -processing |
 | **Example** | standard_feed-998-2017013109-20170131132522`.json-processing` |
@@ -183,14 +184,14 @@ Manifest files are created when the feed begins processing for a given hour. The
 > [!NOTE]
 > Since failures can occur from unrecoverable situations that make it impossible to change the manifest file's suffix, it is possible that a manifest file suffix is changed from “processing” to “failed” sometime later (e.g., during the next successful run). For example, if a Cloud Export process fails because of a change to the bucket's access policy, it will no longer be able to write to that bucket (and the export will be deactivated). The manifest's file suffix will remain "-processing" until the export is reactivated and runs successfully.
 
-|   |   |
+| Property | Value |
 |---|---|
 | **Suffix** | -failed |
 | **Example** | standard_feed-998-2017013109-20170131132522`.json-failed` |
 
 ### Status: "Successful"
 
-|   |   |
+| Property | Value |
 |---|---|
 | **Suffix** | None |
 | **Example** | standard_feed-998-2017013109-20170131132522`.json` |

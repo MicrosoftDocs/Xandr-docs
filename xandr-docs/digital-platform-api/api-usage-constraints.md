@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - API Usage Constraints
 description: Learn about the constraints in API usage.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - API usage constraints

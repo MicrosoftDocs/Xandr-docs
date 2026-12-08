@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Dealing with Campaign Under-Delivery
 description: The article discusses diagnosing and fixing under-delivery issues in different scenarios, exploring root causes and noting how political obstacles complicate solutions.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Deal with campaign under-delivery

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Impression Bus API onboarding process
 description: Integrate with Impression Bus APIs by following the instructions in the API onboarding process.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Impression Bus API onboarding process

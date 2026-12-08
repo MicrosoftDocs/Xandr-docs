@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Multi-Key Value Analytics Report
 description: Explore analytics report for Multi-Key values in your network, revealing info linked to various targeting keys and values.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Multi-key value analytics report

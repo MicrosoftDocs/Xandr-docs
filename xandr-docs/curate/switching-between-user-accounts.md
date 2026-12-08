@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Switching between User Accounts
 description: Learn how to use the account switcher to switch between user accounts.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Switch between user accounts

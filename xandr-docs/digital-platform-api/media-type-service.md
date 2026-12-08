@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Media Type Service
 description: Explore the read-only Media Type service and ways to view all of its supported media types.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Media Type service

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Understanding the Sell-Side Object Hierarchy
 description: This page deals with sell-side Object hierarchy and the relationship between objects like Publishers and placements. 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Understand Invalid Traffic
 description: Learn the process of submitting claims and simplifying refunds for buyers (excluding bidders) who have purchased invalid traffic.
 ms.date: 10/28/2023

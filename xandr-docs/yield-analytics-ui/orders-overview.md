@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Orders Overview
 description: In this article, learn information about the Orders tab in Yield Analytics.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Orders overview

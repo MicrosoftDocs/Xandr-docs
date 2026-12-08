@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: External Seller Troubleshooting
 description: In this article, explore the common challenges encountered by external sellers, along with troubleshooting guidance to help resolve them.
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: supply-partners
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # External seller troubleshooting
@@ -102,7 +103,7 @@ In regards to click tracking, similar timing differences will account for discre
 
 As described above, Xandr relies on a win notify call in order to count an impression. Display discrepancies can arise when an outside system is tracking impressions at a different time in the ad call chain than the firing of this call (for example, on creative render vs. on delivery of creative content to the page).
 
-Similarly, video discrepancies are most commonly caused by a difference in the VAST tracking event that is used to count the impression. Xandr counts a VAST impression when the impression tracking URL in our VAST wrapper is fired, which, as per the [IAB spec](https://www.iab.com/guidelines/iab-display-advertising-guidelines/), should be sent by the player once the first frame of the video is rendered. If an outside system is tracking impressions on the delivery of the ad content, the start event, or any other VAST tracking event, the impression numbers recorded in this system are NOT likely to line up with those recorded by Xandr.
+Similarly, video discrepancies are most commonly caused by a difference in the VAST tracking event that is used to count the impression. Xandr counts a VAST impression when the impression tracking URL in our VAST wrapper is fired, which, as per the [IAB spec](https://iabtechlab.com/standards/vast/), should be sent by the player once the first frame of the video is rendered. If an outside system is tracking impressions on the delivery of the ad content, the start event, or any other VAST tracking event, the impression numbers recorded in this system are NOT likely to line up with those recorded by Xandr.
 
 ### Incorrect handling of auction price macro
 

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Mobile Ad Call Reference
 description: This document describes our mobile ad calls, the `/ssmob` and `/mob` calls, which are used to request ads for mobile apps. These calls include information about the client device as query string parameters.
 ms.date: 3/11/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

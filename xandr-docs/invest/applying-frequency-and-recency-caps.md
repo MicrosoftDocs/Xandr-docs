@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Apply Frequency and Recency Caps
 description: Apply frequency and recency caps at different levels with the most restrictive setting taking precedence. Caps apply according to the strictest settings available. 
 ms.date: 10/28/2023

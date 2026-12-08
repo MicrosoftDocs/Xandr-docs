@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Advertiser Attributed Conversions
 description: Use the Advertiser Attributed Conversions report to view conversion pixel IDs, order IDs, times of attributed clicks or impressions, and other related information.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Advertiser attributed conversions

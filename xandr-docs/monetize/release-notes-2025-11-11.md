@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - November 11, 2025 - New Deals Screen in Microsoft Monetize
 description: Learn about the new New Deals Screen in Microsoft Monetize
 ms.topic: release-notes
 ms.date: 11/11/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: rupambaruah
+ms.author: v-garittar
 ---
 
 # New Deals Screen in Microsoft Monetize

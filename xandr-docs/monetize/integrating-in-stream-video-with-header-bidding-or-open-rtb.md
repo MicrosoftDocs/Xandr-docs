@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Integrating In-Stream Video with Header Bidding or OpenRTB
 description: In this article, find information about integrating in-stream video with header bidding or OpenRTB.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Integrating in-stream video with header bidding or OpenRTB

@@ -1,7 +1,8 @@
 ---
+author: rgaritta
 title: Adform Buying Guide-Backup
 description: In partnership with Adform, Microsoft has created this guide to help Monetize publishers communicate with their buyers about accessing and targeting Monetize’ publisher inventory using Adform as their DSP Backup. 
-ms.author: shsrinivasan
+ms.author: v-garittar
 ms.date: 07/22/2024
 ---
 

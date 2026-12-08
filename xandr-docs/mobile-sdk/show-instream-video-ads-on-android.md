@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Show Instream Video Ads on Android
 description: On this page learn how to use the SDK to fetch and display instream video ads in Android.
 ms.custom: android-sdk
 ms.date: 10/7/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: subramaniank
+ms.author: v-garittar
 ---
 
 # Show instream video ads on Android

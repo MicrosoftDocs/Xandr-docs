@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: PSP Common Issues and Best Practices
 description: Navigate PSP integration with tips on maximizing performance, troubleshooting errors, and optimizing collaboration with demand partners.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # PSP common issues and best practices

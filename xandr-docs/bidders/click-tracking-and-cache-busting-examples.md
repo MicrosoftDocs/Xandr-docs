@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Click Tracking and Cache-Busting Examples for Top Ad Servers
 description: Learn about the appropriate locations in which to insert the click tracking macro in your third-party ad tags in order for Xandr to track clicks properly.
 ms.date: 5/21/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

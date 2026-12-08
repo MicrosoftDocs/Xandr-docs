@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Environment Metadata Service - Build Info
 description: In this article, understand what environment metadata service is and the various features and functions associated with it.
 ms.service: publisher-monetization

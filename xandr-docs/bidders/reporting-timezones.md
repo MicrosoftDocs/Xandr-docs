@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Reporting Timezones
 description: In this article, find information about the Reporting timezones and a list of supported timezone values for reporting.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Reporting timezones

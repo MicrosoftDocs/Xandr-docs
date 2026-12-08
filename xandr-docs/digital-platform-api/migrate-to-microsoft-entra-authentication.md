@@ -1,4 +1,5 @@
 ---
+author: rgaritta
 title: Xandr API Authentication Migration to Microsoft Entra
 description: Migrate Xandr API authentication to Microsoft Entra. Set up an application identity, connect a service account, and test your Monetize or Curate client.
 #customer intent: As a developer using the Monetize or Curate API, I want to migrate authentication to Microsoft Entra so that my integration no longer relies on a Xandr password.
@@ -6,7 +7,7 @@ ms.date: 12/02/2026
 ms.topic: how-to
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: jonmeyers
+ms.author: v-garittar
 ---
 
 # Migrate your Xandr API client to access-token authentication

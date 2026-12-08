@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Viewability FAQ
 description: Discover viewability metrics and reporting insights in this FAQ module, including data and measurement methods.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

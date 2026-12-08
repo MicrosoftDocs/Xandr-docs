@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Audio Creative Guidelines and Specifications
 description: Learn about guidelines and specifications to adhere to while creating audio creatives. 
 ms.date: 10/28/2023

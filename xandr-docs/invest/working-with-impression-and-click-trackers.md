@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Work with Impression and Click Trackers
 description: Learn more about working with impression and click trackers.
 ms.date: 10/28/2023

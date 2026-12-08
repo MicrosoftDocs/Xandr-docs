@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Create an Augmented Line Item
 description: In this article, find step-by-step instructions on how to create and set up augmented line items (ALIs).
 ms.date: 09/01/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Create an augmented line item

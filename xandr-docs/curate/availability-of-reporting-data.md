@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Availability of Reporting Data
 description: In this article, learn how, when, and for how long reporting data is available to you.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Availability of reporting data

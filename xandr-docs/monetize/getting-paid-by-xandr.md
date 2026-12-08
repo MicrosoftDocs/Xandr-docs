@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Getting Paid
 description: Secure prompt Microsoft Ad payments by sharing banking details at contract signing and learn to update this info for timely transactions.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Getting paid

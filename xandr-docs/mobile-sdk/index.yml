@@ -6,7 +6,8 @@ metadata:
   title: Mobile SDK Developer Documentation
   description: Discover various modules of Mobile SDK
   ms.topic: landing-page
-  ms.author: shsrinivasan
+  author: rgaritta
+  ms.author: v-garittar
   ms.service: publisher-monetization
   ms.subservice: mobile-sdk
   ms.date: 09/03/2026

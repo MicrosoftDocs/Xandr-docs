@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Demography Targeting
 description: This page is a step-by-step guide to target users on the basis of demographic information. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

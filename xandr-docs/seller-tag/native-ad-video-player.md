@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Native Ad Video Player
 description: In this article, explore the features of the Native Ad Video Player, its API entry points and player options, and how to invoke this player with a detailed example.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Native ad video player

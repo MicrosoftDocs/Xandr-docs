@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Managing seed segments 
 description: Managing seed segments for Modeled Audiences in Microsoft Curate.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Managing seed segments 

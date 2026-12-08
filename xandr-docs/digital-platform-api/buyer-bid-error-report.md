@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Buyer Bid Error Report
 description: In this article, learn about the Buyer Bid Error Report and the dimensions and metrics associated with it.
 ms.date: 6/17/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Buyer bid error report

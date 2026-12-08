@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Set IDFA usage for iOS
 description: This page covers Identifier for Advertisers (**IDFA**) which is an Apple provided id to track the users for advertising purposes by the publishers who have an app on the Apple App Store.   
 ms.custom: ios-sdk 
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

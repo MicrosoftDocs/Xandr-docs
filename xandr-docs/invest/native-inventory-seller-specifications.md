@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Native Inventory Seller Specifications
 description: This page outlines requirements defined by sellers for serving creatives on their native ad inventory. It can also help troubleshoot creatives that aren't serving.
 ms.date: 10/28/2023

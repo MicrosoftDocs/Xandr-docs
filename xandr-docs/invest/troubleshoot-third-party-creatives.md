@@ -1,8 +1,9 @@
 ---
+author: rgaritta
 title: Microsoft Invest - Troubleshoot Third-party Creatives across Microsoft Advertising Inventory 
 description: Microsoft Advertising supports creatives served by third-party ad servers. These creatives are subject to the same policies and quality standards as hosted creatives on our Microsoft Invest platform.
-ms.date: 06/13/2025
-ms.author: shsrinivasan
+ms.date: 12/07/2026
+ms.author: v-garittar
 ---
 
 # Microsoft Invest - Troubleshoot third-party creatives across Microsoft Advertising inventory 
@@ -44,7 +45,7 @@ Follow these recommendations to ensure your creative displays correctly across M
 - **Use third-party rendering tools:**
     - For video creatives, use Google Video Suite Inspector to validate rendering and VAST structure. 
     - For display creatives, tools like JSFiddle can help you inspect and test HTML/JavaScript behavior. 
-- **Use Microsoft’s creative preview tool:** Access a cached preview of your creative by visiting: [https://creative-preview-an.com/cached/creative/<creative_id>](https://creative-preview-an.com/cached/creative/<creative_id>)
+- **Use Microsoft’s creative preview tool:** Access a cached preview of your creative by visiting: `https://creative-preview-an.com/cached/creative/<creative_id>`
 
 
 ## Related topics

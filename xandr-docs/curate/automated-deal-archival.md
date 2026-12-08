@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Automated Deal Archival  
 description: Automatic deal archival in Microsoft Curate ensures auctions are running efficiently on the Microsoft Advertising platform.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Automated Deal Archival 

@@ -1,7 +1,9 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Troubleshoot Creatives
 description: In this article, learn how to troubleshoot your creatives and analyze error messages, types, descriptions, and resolutions in detail.
-ms.date: 10/28/2023
+ms.date: 12/07/2026
 ---
 
 # Microsoft Invest - Troubleshoot creatives
@@ -48,7 +50,7 @@ To access the **Troubleshooting Tab**:
 | **Banner** | Creative is loading X files which is over the allowed limit. | Warning |  | The banner creative was loaded with more than 20 files. | Re-upload the creative with less than 20 files. |
 | **Banner** | Creative is loading X Kb which is over the allowed limit. | Warning |  | The banner creative was loaded with a file size of more than 4 MB. | Re-upload the creative with a file size of less than 4 MB. |
 | **Video** | Invalid formats video/x-flv detected. These are not supported by Microsoft Advertising Player. | Warning | This creative has a Flash based transcoding, which may not be supported by all video players. | This video format is not accepted. The video creative must be created using one of the following file types: 3G2 (3GPP2), 3GP (3GPP), Advanced Systems Format (ASF), Audio Video Interactive (AVI), M2V, M4V, MKV, MOV, M4P, MPE, MPEG, MPEG-2 (MP2), MPEG-4 (MP4), MPG, MPV, OGG, OGV, QuickTime (QT), RM, SWF, TS, VOB, WebM, and Windows Media Video (WMV). | Re-upload the creative with a supported format to preview the creative. |
-| **Video** | Targeting Outstream is recommended for creatives over 30 seconds. | Warning | 15-30 seconds is the normal accepted range for Instream videos. | Your video creative is over 30 seconds and therefore does not meet industry standards. It may be limited in serving on all inventory. | For more information, see [Instream vs. Outstream Video Ads](https://www.brid.tv/instream-vs-outstream-video-ads/). |
+| **Video** | Targeting Outstream is recommended for creatives over 30 seconds. | Warning | 15-30 seconds is the normal accepted range for Instream videos. | Your video creative is over 30 seconds and therefore does not meet industry standards. It may be limited in serving on all inventory. | For more information, see [Instream vs. Outstream Video Ads](https://target-video.com/instream-vs-outstream-video-ads/). |
 | **Video** | To serve on CTV inventory, upload a VAST creative with MP4 format, minimum resolution of 1280x720 and minimum bitrate of 2000 kbps. | Warning |  | For VPAID creatives, if the MP4 file type is missing, the following error message will be displayed. | Re-upload the creative with a supported file type and recommended specifications. |
 | **Video** | VAST with format video/x-flv. Provide video/mp4 and/or video/webm formats to maximize reach. | Warning | This creative has a Flash based transcoding, which may not be supported by all video players. | Flash-based video file format is only accepted by some publishers. It is more likely to be accepted by publishers if the file format used is mp4 or webm. | Re-upload the creative with video/mp4 and/or video/webm formats to maximize reach. |
 | **Video** | Max provided resolution and bitrate do not meet recommended CTV specifications of 1280x720 and minimum bitrate of 2000 kbps. | Warning |  | For non-VPAID creatives that have an MP4 file, either the height and/or width and/or bitrate is above the max height/width/bitrate specifications. | Re-upload the creative with the recommended CTV specifications. |

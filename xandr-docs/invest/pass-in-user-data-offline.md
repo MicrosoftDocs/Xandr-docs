@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Pass in User Data Offline
 description: Learn how to transfer your data from the ad server or data warehouse to the Server Side Cookie Store.
 ms.date: 10/28/2023

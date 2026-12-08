@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bulk Campaign Profile Service
 description: In this article, find information about the Bulk campaign profile service.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bulk campaign profile service

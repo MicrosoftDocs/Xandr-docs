@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Show Banners on Android
 description: This page has instructions and code samples for showing banner ads on Android.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

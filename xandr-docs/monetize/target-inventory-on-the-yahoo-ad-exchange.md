@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Target Inventory on the Yahoo Ad Exchange
 description: Explore optimizing Yahoo Ad Exchange campaigns, understand target inventory, set up effective campaigns for YAX inventory.
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Target inventory on the Yahoo ad exchange
@@ -31,7 +32,7 @@ Buyers that do not have access to the Yahoo Ad Exchange through Microsoft Advert
 
 Each creative that you want to serve on YAX inventory must meet the following requirements:
 
-- The creative must meet YAX's [size requirements](https://developer.yahooinc.com/native/guide/native-ad-specs/matrix-view/)
+- The creative must meet YAX's [size requirements](https://adspecs.yahooinc.com/format/native-stream-programmatic-)
 - The creative must meet YAX's [language requirements](https://asia.adspecs.yahooinc.com/pages/policies-guidelines/yahoo-ad-policy/creative-content-guidelines/language)
 - The creative format must be flash, image, raw-js, raw-html, iframe-html, or url-html.
 - The creative template must be a Standard template.

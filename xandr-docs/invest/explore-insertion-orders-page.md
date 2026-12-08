@@ -1,8 +1,9 @@
 ---
+author: rgaritta
 title: Explore Insertion Orders Page
 description: The Insertion Orders page is a central hub for advertisers, offering a streamlined interface to provide insights by giving advertisers a single place where they can monitor their Insertion Orders.
 ms.date: 06/30/2024
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Explore Insertion Orders page

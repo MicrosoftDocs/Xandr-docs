@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Get Facebook demand for native on iOS
 description: Learn how to use the iOS SDK Facebook adapter to request, render, and track Facebook native ads.
 ms.custom: ios-sdk
 ms.date: 09/03/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: subramaniank
+ms.author: v-garittar
 ---
 
 # Get Facebook demand for native on iOS

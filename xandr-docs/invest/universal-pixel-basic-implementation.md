@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Universal Pixel Basic Implementation
 description: Learn how setting up the basic implementation requires you to set up the Universal Pixel object in Invest DSP. In this page, learn to create, deploy, and test the pixel.  
 ms.date: 10/28/2023

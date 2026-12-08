@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Supported VAST Features
 description: In this article, find lists of all VAST features supported and their descriptions.
 ms.date: 10/28/2023

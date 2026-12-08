@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Seller Deal Metrics
 description: Explore this article to understand the Seller Deal Metrics report, including its metrics, dimensions, and a detailed guide on running a report.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Seller Deal metrics

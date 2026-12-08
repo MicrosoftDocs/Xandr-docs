@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Create and Activate a Plan
 description: This page provides instructions on creating and activating a plan for your ad campaign.
 ms.date: 10/28/2023

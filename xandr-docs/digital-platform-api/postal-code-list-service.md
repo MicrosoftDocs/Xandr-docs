@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Postal Code List Service
 description: Explore the features of Postal Code List service, enabling users to search, create, fetch, and delete a specific postal code list.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Postal Code List service

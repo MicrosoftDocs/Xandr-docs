@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Create Event Code from the UI
 description: Generate event code using universal pixel UI, instructing web developer without punctuation constraints.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Create event code from UI

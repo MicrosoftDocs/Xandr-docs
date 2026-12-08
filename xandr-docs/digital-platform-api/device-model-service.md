@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Device Model Service
 description: Use the read-only Device Model service to view the registered models of mobile devices in the system, the make, device type, device screen size, and other details.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Device Model service

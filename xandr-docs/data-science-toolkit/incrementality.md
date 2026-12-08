@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Data Science Toolkit - Incrementality
 description: Learn what is Incrementality and why advertisers need to measure incrementality. This page also explains how Xandr helps customers to plan their incrementality strategies and testing.     
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-science-toolkit
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

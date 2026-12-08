@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: January 09, 2025 - Prebid Server Premium Flexible Configurations
 description: Explore the January 09, 2025 release, delving into PSP flexible configurations
 ms.topic: release-notes
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # January 09, 2025 - Prebid Server Premium Flexible Configurations

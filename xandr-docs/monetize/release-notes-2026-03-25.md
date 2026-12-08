@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Microsoft Monetize (March 25, 2026) Inventory Manager UI modernization now generally available
 description: Learn about the new Inventory Manager UI modernization 
 ms.topic: release-notes
 ms.date: 04/1/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: rupambaruah
+ms.author: v-garittar
 ---
 
 # Inventory Manager UI modernization now generally available

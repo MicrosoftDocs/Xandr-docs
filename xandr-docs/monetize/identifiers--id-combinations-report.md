@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Identifiers - ID Combinations Report
 description: In this article, learn about the ID Combinations report along with the dimensions and metrics associated with it.
 ms.date: 7/6/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Identifiers: ID combinations report

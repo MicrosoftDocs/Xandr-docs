@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest Roles
 description: Learn about the Microsoft Invest Roles.
 ms.date: 10/28/2023

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - Delivery Type Service
 description: Explore the Delivery Type Service, enabling users to identify video delivery types and add content fields for precise targeting in line items.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Bidders - Delivery type service

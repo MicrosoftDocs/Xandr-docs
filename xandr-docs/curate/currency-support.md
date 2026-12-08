@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Currency Support
 description: In this article, learn about the supported currencies, gain insights on all essential concepts, intricate processes, and various settings associated with it.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Currency support

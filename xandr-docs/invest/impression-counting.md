@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Impression Counting
 description: In this article, learn how Microsoft Advertising counts an impression and find a list of media types with their respective look-back windows.
 ms.date: 10/28/2023

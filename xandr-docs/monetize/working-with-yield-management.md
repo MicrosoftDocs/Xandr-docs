@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Working with Yield Management
 description: Explore Yield Management tools to control impression pricing, optimize yields, and prevent conflicts for networks and publishers.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Working with yield management

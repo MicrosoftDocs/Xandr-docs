@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - OTT Video Creative Specifications
 description: Explore technical specifications of Over-the-Top (OTT) videos, focusing on the requirements for premium digital content.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - OTT video creative specifications

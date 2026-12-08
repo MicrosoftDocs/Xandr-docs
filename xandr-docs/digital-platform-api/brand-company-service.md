@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Brand Company Service
 description: In this article, find information about the Brand Company Service and the fields associated with it.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Brand company service

@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Export and Import Object Details in Bulk
 description: In this article, learn how to export and import details for multiple line items, creatives, segment groups, splits, and split segment groups simultaneously.
 ms.date: 10/28/2023

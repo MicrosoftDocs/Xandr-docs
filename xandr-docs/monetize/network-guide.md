@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Network Guide
 description: Explore universal network features for all advertisers and publishers. Understand account-wide settings for seamless operations.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Network guide

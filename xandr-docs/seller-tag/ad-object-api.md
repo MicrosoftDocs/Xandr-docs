@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Ad Object API
 description: In this article, find information about the various eventType fields and examples for adType objects.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: seller-tag
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Ad Object API

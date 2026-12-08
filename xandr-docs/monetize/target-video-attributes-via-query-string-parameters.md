@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Target Video Attributes via Query String Parameters
 description: Explore versatile VAST XML tags to streamline video targeting. Achieve precise, user-friendly solutions for diverse devices and formats.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Target video attributes via query string parameters

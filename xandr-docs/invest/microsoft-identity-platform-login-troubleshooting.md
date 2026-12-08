@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Identity Platform Login Troubleshooting
 description: In this article, explore the different scenarios in which users might have questions while using the Microsoft Identity Platform.
 ms.date: 10/28/2023

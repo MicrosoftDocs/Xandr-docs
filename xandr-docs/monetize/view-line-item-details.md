@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - View Line Item Details
 description: Explore Line Item Details for insights—settings, metrics, visualizations. Swiftly access child campaigns' performance.
 ms.date: 5/3/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - View Line Item Details

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Forecast-Shaped Pacing 
 description: Explore Forecast-Shaped Pacing which governs daily pacing schedules for all impression-based guaranteed line items on the platform.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 # Forecast-Shaped Pacing (FSP)
 

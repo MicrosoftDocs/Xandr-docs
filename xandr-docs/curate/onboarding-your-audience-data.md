@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Onboard Your Audience Data
 description: This article provides links to resources detailing three effective methods for onboarding your audience data seamlessly.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Onboard your audience data

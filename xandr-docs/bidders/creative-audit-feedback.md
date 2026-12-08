@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Creative Audit Feedback
 description: Learn about the creative standards set by Xandr, Google Ad Manager, and Microsoft. The page lists dos and dont's for creatives and inventory, and reasons why a creative can get rejected. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Creative audit feedback

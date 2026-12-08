@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - View the SMW grid for Advertisers
 description: Explore Advertiser Details for insights. Optimize through settings, metrics, and visualizations. Unlock valuable data.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - View the SMW grid for Advertisers

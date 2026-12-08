@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Understand the Debug Auction
 description: Learn how to run a debug auction and read the output you receive.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 # Microsoft Curate - Understand debug auction
 

@@ -1,7 +1,8 @@
 ---
+author: rgaritta
 title: Microsoft Invest - Currency Support
 description: In this article, learn about the supported currencies, covering all essential concepts, intricate processes, and various settings associated with it.
-ms.author: shsrinivasan
+ms.author: v-garittar
 ms.date: 10/28/2023
 ---
 

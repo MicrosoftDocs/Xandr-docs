@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Admin Custom Report
 description: Use the admin custom report to run custom queries against the internal reporting cluster.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Admin Custom report

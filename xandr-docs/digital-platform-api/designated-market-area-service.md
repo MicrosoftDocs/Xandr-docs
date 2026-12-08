@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Designated Market Area Service
 description: Use the read-only Designated Market Area service to retrieve the IDs of designated market areas for targeting in campaigns.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Designated Market Area service

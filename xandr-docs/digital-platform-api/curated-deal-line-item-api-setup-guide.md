@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Curated Deal Line Item API Setup Guide
 description: Learn the process of setting up an API implementation of a curated deal line item to target a deal.
 ms.date: 09/10/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Curated Deal Line Item API setup guide

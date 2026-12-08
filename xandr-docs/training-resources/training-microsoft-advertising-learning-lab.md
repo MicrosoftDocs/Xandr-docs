@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title : Training Microsoft Advertising's Learning Lab
 description : Learn using Microsoft Advertising's Learning Lab.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: training-resources
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

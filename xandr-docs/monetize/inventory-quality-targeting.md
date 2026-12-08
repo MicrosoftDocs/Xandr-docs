@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Inventory Quality Targeting
 description: In this article, learn how to restrict your campaign to target inventory based on inventory quality.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Inventory quality targeting

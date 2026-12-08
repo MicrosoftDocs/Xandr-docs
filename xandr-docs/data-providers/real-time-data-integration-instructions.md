@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Real Time Data Integration Instructions
 description: In this article, explore step-by-step real time data integration instructions.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Real time data integration instructions

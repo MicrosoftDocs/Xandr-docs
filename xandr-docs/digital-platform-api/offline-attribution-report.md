@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Offline Attribution Report
 description: Use the Offline Attribution report to track in-store purchases. It is only available to clients with offline sales attribution enabled for their line items.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Offline Attribution report

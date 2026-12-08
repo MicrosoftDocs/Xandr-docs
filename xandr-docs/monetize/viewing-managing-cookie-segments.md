@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Viewing & Managing Cookie Segments
 description: Explore efficient troubleshooting by viewing/managing segments, customizing cookie details, and effortlessly mimicking diverse user profiles.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Viewing & managing cookie segments

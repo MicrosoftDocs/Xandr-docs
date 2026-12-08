@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Nielsen Digital Ad Ratings - Site/Split Report
 description: Learn how to use Nielsen Digital Ad Ratings (DAR) - Site/Split Report to get an insight on publisher domains and audiences connected to your line item's impressions.  
 ms.date: 10/28/2023

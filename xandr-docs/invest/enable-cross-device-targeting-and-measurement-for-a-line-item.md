@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Enable Cross-Device Targeting and Measurement for a Line Item
 description: In this article, learn how to optionally enable the cross-device targeting and measurement feature on a line item to set up actions for individual users across multiple devices.
 ms.date: 07/14/2025

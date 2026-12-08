@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Configure a Line Item to Buy Guaranteed Outcomes
 description: In this page, learn how to configure a line item to buy Guaranteed Views and Guaranteed Completes.
 ms.date: 10/28/2023

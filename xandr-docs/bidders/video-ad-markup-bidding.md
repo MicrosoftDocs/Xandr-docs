@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Video Ad Markup Bidding (ADM)
 description: Learn how to submit raw video XML via ADM for bidding, simplifying creative registration and enabling dynamic ad delivery in OpenRTB.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Video Ad Markup bidding (ADM)

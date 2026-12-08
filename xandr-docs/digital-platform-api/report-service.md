@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Digital Platform API - Report Service
 description: Use the Report service to access different types of reports.
 ms.date: 12/05/2026
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Digital Platform API - Report service

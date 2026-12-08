@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Integration Help
 description: In this article, learn step-by-step instructions on where you can direct your integration inquiries.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Integration help

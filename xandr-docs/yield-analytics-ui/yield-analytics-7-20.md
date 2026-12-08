@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Yield Analytics 7.20
 description: In this page, learn how to build and use the new advanced filter in the Availability screen called Roadblock.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Yield Analytics 7.20

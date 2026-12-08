@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Xandr Macros
 description: Explain how macros populate URLs, acting as variables for useful information in ad creatives, revealing their replaced values during ad calls.
 ms.date: 05/21/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Xandr macros

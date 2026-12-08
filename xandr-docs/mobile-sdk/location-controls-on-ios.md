@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Location Controls on iOS
 description: This article provides instructions to control location data accuracy and HTML5 location access for advertisers to improve monetization of ads.
 ms.custom: ios-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Location controls on iOS

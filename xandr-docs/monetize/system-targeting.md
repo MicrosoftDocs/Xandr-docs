@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - System Targeting
 description: Explore targeting options in the article, specifying operating systems, browsers, language, device model, or carrier. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - System targeting

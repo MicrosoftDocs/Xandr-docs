@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: AdX Guidelines and Restrictions
 description: In this article, find information about the guidelines and restrictions of the Google Ad Manager platform.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # AdX guidelines and restrictions

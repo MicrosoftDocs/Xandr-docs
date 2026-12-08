@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Search Service
 description: Explore the Search service to search for objects without specifying an object type.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Search service

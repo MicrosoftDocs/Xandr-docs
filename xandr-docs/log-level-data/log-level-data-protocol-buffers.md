@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Log Level Data - Install and Configure Protocol Buffers
 description: In this article, learn what protocol buffers is and find instructions for installation and configuration.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: log-level-data
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Log level data - Install and Configure Protocol Buffers

@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Monetize - Advertiser Video Analytics Report
 description: In this article, learn about the Advertiser video analytics report along with the dimensions and metrics associated with it.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Monetize - Advertiser video analytics report

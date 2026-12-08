@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Open Beta for Monetize Insights, Bid Rejections
 description: Find the release note for the updates made to Monetize Insights.
 ms.topic: release-notes
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Open Beta for Monetize Insights, bid rejections

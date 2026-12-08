@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Fulfilling a Proposed Campaign
 description: In this article, learn the process of fulfilling a proposed campaign request in Yield Analytics.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: yield-analytics-ui
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Fulfill a proposed campaign

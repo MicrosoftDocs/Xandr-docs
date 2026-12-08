@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Partnership Details Screen
 description: Learn how to navigate through the Partnership Details Screen and get information on your interaction with the seller.
 ms.date: 10/28/2023

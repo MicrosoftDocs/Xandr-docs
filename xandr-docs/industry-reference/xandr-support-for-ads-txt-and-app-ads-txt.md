@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Xandr Support for Ads.txt and App-Ads.txt
 description: Implement Ads.txt and App-Ads.txt to integrate support, boost ad campaign reliability, and safeguard revenue against fraudulent impressions.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: industry-reference
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Xandr support for Ads.txt and App-Ads.txt

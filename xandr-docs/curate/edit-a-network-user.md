@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Edit a Member User
 description: In this article, you'll find steps to edit a member user, including contact information and peer approval requirements.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Microsoft Curate - Edit a member user

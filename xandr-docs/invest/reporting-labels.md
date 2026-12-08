@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Run a Report using Reporting Labels
 description: In this article, learn how to assign and run reports using reporting labels as a filter or a dimension in Member Analytics and Advertiser Analytics.
 ms.date: 10/28/2023

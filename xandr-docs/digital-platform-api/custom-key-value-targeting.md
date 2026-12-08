@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Custom Key Value Targeting
 description: Publishers can use custom key/value targeting to help advertisers reach their intended audience through API services.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: digital-platform-api
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Custom key value targeting

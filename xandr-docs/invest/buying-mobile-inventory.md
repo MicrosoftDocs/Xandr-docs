@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Buy Mobile Inventory
 description: In this article, learn how to buy and set up your campaign for mobile inventory, and explore approaches to work with mobile advertisers.
 ms.date: 10/28/2023

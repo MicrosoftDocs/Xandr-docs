@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Segment Pixels - Advanced
 description: Learn how to manually create secure pixels and place them on HTTPS pages. Insecure pixels must be placed on HTTP pages.
 ms.date: 10/09/2024

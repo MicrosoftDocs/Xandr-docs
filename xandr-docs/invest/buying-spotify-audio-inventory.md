@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Buy Spotify Audio Inventory
 description: This article provides information on spotify audio, including creative specifications, audio inventory targeting, available supply, deals, and reporting options.
 ms.date: 10/28/2023

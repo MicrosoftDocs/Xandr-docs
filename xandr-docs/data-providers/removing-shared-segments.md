@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Removing Shared Segments
 description: Explore the complex dependencies associated with the removal of a shared segment.
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Removing shared segments

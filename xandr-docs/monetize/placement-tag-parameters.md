@@ -1,16 +1,17 @@
 ---
+author: rgaritta
 title: Placement Tag Parameters
 description: In this article, find information about the parameters associated with placement tags along with an example.
-ms.date: 10/21/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Placement tag parameters
 
 > [!NOTE]
-> Microsoft Advertising now supports a domain, [adnxs-simple.com](http://adnxs-simple.com/), which does not send or read browser cookies on requests. Clients can leverage this cookie-free domain when there is no consent to use personal data. Relevant calls initiated by Microsoft Advertising will automatically use this domain when there is no consent or when cookies are not required for the function. For more information, see [Part of Service Policies](../policies-regulations/index.yml).
+> Microsoft Advertising now supports a domain, `adnxs-simple.com`, which does not send or read browser cookies on requests. Clients can leverage this cookie-free domain when there is no consent to use personal data. Relevant calls initiated by Microsoft Advertising will automatically use this domain when there is no consent or when cookies are not required for the function. For more information, see [Part of Service Policies](../policies-regulations/index.yml).
 
 When you export a placement tag, you can include placeholders to pass in additional query string parameters to the Microsoft Advertising platform during the ad call. This document describes the allowed parameters. For the parameters used for video placements, see [Target Video Attributes via Query String Parameters](target-video-attributes-via-query-string-parameters.md).
 

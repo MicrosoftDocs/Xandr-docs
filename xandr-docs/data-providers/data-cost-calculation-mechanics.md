@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Data Cost Calculation
 description: Learn about key steps in assessing data cost. This page illustrates segment targeting using *AND* and *OR* boolean along with examples.
-ms.date: 10/22/2025
+ms.date: 12/07/2026
 ms.service: publisher-monetization
 ms.subservice: data-providers
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Data cost calculation
@@ -112,44 +113,44 @@ Pricing of segments is determined by the following pricing methodologies. We off
 
 ### Pricing methodology 2
 
-|  |  |
-|--|--|
+| Component | Details |
+|---|---|
 | Summary | When multiple segments are used under this pricing methodology, Xandr will charge the highest CPM segment across all publishers. |
 
-|  |  |
-|--|--|
+| Component | Details |
+|---|---|
 | Diagram | :::image type="content" source="media/pricing-methodology-a.png" alt-text="Screenshot of Pricing Methodology 2."::: |
 
-|  |  |
-|--|--|
+| Component | Details |
+|---|---|
 | Example | Final Price: $1.50 CPM<br>:::image type="content" source="media/pricing-methodology-b.png" alt-text="Screenshot showing the bundled price for all four segments."::: <br> - Four segments were used to win the impression and the buyer will be charged for the usage of all segments <br> - The bundled price for all four segments is $1.50 CPM (the highest CPM category) |
 
 ### Pricing methodology 3
 
-|  |  |
-|--|--|
+| Component | Details |
+|---|---|
 | Summary | When multiple segments are used under this pricing methodology, Xandr will charge for all categories. |
 
-|  |  |
-|--|--|
+| Component | Details |
+|---|---|
 | Diagram | :::image type="content" source="media/pricing-methodology-c.png" alt-text="Screenshot of Pricing Methodology 3."::: |
 
-|  |  |
-|--|--|
+| Component | Details |
+|---|---|
 | Example | Final Price: $1.25 CPM <br>:::image type="content" source="media/pricing-methodology-d.png" alt-text="Screenshot of Pricing Methodology when the bundled price is $1.25 CPM."::: <br> - Seven segments were used to win the impression and the buyer will be charged for the usage of all segments <br> - The bundled price will be determined by adding the price of each that category is used <br> - The bundled price is $1.25 CPM = $0.10 + $0.20 + $0.25 + $0.30 + $0.40 |
 
 ### Pricing methodology 4
 
-|  |  |
-|--|--|
+| Component | Details |
+|---|---|
 | Summary | When multiple segments are used under this pricing methodology, Xandr will charge for the highest CPM category. |
 
-|  |  |
-|--|--|
+| Component | Details |
+|---|---|
 | Diagram | :::image type="content" source="media/pricing-methodology-e.png" alt-text="Screenshot of Pricing Methodology 4."::: |
 
-|  |  |
-|--|--|
+| Component | Details |
+|---|---|
 | Example | Final Price: $0.40 CPM <br>:::image type="content" source="media/pricing-methodology-f.png" alt-text="Screenshot of Pricing Methodology when the bundled price is $0.40 CPM."::: <br> - Seven segments were used to win the impression and the buyer will be charged for the usage of all segments <br> - The bundled price will be determined by the highest CPM price of the categories used <br> - The bundled price is $0.40 CPM |
 
 ## Glossary

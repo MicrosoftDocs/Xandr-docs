@@ -1,11 +1,12 @@
 ---
+author: rgaritta
 title: Resize Ads to Fit Screen or Banner Ad View on Android
 description: Learn how to expand ad creative to fit banner ad view, device screen width, and container view with instructions provided in this article.
 ms.custom: android-sdk
 ms.date: 10/22/2025
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Resize ads to fit screen or banner ad view on Android

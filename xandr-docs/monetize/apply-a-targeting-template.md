@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Apply a Targeting Template
 description: In this article, find out what a targeting template is and how to apply it to a campaign.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Apply a targeting template

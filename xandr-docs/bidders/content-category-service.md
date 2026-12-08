@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Bidders - Content Category Service
 description: This page tells us what content categories are registered in the Xandr system. 
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: bidder
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

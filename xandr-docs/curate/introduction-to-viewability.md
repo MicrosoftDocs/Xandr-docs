@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Microsoft Curate - Measure Viewability for Display Ads
 description: Learn about Viewability, its importance for Buy-Side/Sell-Side, measurement, and related technical challenges.
 ms.date: 10/21/2025
 ms.service: publisher-monetization
 ms.subservice: microsoft-curate
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 

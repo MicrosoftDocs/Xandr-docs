@@ -6,7 +6,8 @@ metadata:
   title: Microsoft Invest Product Documentation
   description: Discover various modules of Microsoft Invest
   ms.topic: landing-page
-  ms.author: rupambaruah
+  author: rgaritta
+  ms.author: v-garittar
   ms.service: publisher-monetization
   ms.date: 10/10/2023
   ms.subservice: microsoft-invest

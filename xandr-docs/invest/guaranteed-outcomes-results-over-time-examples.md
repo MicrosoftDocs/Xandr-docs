@@ -1,4 +1,6 @@
 ---
+ms.author: v-garittar
+author: rgaritta
 title: Microsoft Invest - Guaranteed Outcomes Results Over Time
 description: This article provides examples to explain Guaranteed Outcomes. The short-term disconnect created between buyer and seller is averaged out over time. 
 ms.date: 10/28/2023

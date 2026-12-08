@@ -1,10 +1,11 @@
 ---
+author: rgaritta
 title: Create Deals from Native Assembly
 description: You can now create deals directly from Native assembly, streamlining the workflow between native inventory configuration and deal creation.
 ms.date: 01/13/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
-ms.author: shsrinivasan
+ms.author: v-garittar
 ---
 
 # Create deals from Native assembly

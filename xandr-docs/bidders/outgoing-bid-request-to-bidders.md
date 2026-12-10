@@ -2,7 +2,7 @@
 author: rgaritta
 title: Outgoing Bid Request to Bidders
 description: Learn about outgoing bid request to bidders that offers all the necessary information for a bidder to produce a bid price and a creative to serve.
-ms.date: 07/29/2026
+ms.date: 12/10/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
 ms.author: v-garittar
@@ -158,7 +158,10 @@ For video impressions, we support the following fields:
 | `w` | integer | (Recommended) Specifies the width of the video player, in pixels. |
 | `h` | integer | (Recommended) Specifies the height of the video player, in pixels. |
 | `startdelay` | integer | (Recommended) Specifies the start delay of the video ad:<br> - `> 0`: For values greater than zero, the delay before video start, in seconds.<br> - `0`: Pre-roll.<br> - `-1`: Generic mid-roll.<br> - `-2`: Generic post-roll. |
-| `battr` | array of integers | Specifies the video creative attributes to block. Refer to section 5.3 of the IAB specification for a list of attributes. |
+| `skip` | integer | Indicates whether the player allows the video to be skipped: `0` = no; `1` = yes. If a bidder sends markup or a creative that is itself skippable, the Bid object's `attr` array should include `16` to indicate skippable video. For a list of creative attributes, see section 5.3 of the IAB specification. |
+| `skipmin` | integer; default `0` | Videos with a total duration greater than this number of seconds can be skippable. Applies only if the ad is skippable. |
+| `skipafter` | integer; default `0` | Number of seconds a video must play before skipping is enabled. Applies only if the ad is skippable. |
+| `battr` | array of integers | Specifies the video creative attributes to block. Refer to section 5.3 of the IAB specification for a list of attributes. For example, a value of `16` (Ad Provides Skip Button) means creatives that display their own skip button shouldn't be returned, typically because the publisher's player provides the skip control. |
 | `minbitrate` | integer | The minimum bit rate, in kilobytes per second. |
 | `maxbitrate` | integer | The maximum bit rate, in kilobytes per second. |
 | `pos` | integer | Specifies the video ad position on screen. <br> - `0`: Unknown (default).<br> - `1`: Above The Fold.<br> - `2`: Locked (i.e., fixed postion) <br> - `3`: Below The Fold <br> - `4`: Header <br> - `5`: Footer <br> - `6`: Sidebar <br> - `7`: Fullscreen |

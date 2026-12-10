@@ -2,7 +2,7 @@
 author: rgaritta
 title: Incoming Bid Request from SSPs
 description: This article provides information on the incoming bid request from SSPs.
-ms.date: 12/04/2026
+ms.date: 12/10/2026
 ms.service: publisher-monetization
 ms.subservice: supply-partners
 ms.author: v-garittar
@@ -191,7 +191,10 @@ For video impressions, Xandr supports the following fields:
 | `w` | integer | (Recommended) Specifies the width of the video player, in pixels. |
 | `h` | integer | (Recommended) Specifies the height of the video player, in pixels. |
 | `startdelay` | integer | (Recommended) Specifies the start delay of the video:<br>`> 0`: For values greater than zero, the delay before video start, in seconds.<br>`0`: Pre-roll<br>`-1`: Generic mid-roll<br>`-2`: Generic post-roll |
-| `battr` | array of integers | Specifies the video creative attributes to block. Refer to section 5.3 of the IAB specification for a list of attributes. |
+| `skip` | integer | Indicates whether the player allows the video to be skipped: `0` = no; `1` = yes. If a bidder sends markup or a creative that is itself skippable, the Bid object's `attr` array should include `16` to indicate skippable video. For a list of creative attributes, see section 5.3 of the IAB specification. |
+| `skipmin` | integer; default `0` | Videos with a total duration greater than this number of seconds can be skippable. Applies only if the ad is skippable. |
+| `skipafter` | integer; default `0` | Number of seconds a video must play before skipping is enabled. Applies only if the ad is skippable. |
+| `battr` | array of integers | Specifies the video creative attributes to block. Refer to section 5.3 of the IAB specification for a list of attributes. For example, include `16` (Ad Provides Skip Button) to block creatives that display their own skip button when your player already provides the skip control. |
 | `minbitrate` | integer | Specifies the minimum bit rate, in kilobytes per second. If specified, only return creatives having at least one media file within the appropriate bit range. |
 | `maxbitrate` | integer | Specifies the maximum bit rate, in kilobytes per second. If specified, only return creatives having at least one media file within the appropriate bit range. |
 | `playbackmethod` | array of integers | Specifies the allowed playback methods. If not specified, all are assumed to be allowed. Currently supported values are:<br>`1`: Autoplay, sound on<br>`2`: Autoplay, sound off<br>`3`: Click to play<br>`4`: Mouse over to play |

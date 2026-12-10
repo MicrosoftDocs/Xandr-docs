@@ -18,7 +18,7 @@ platform, you receive a monthly statement indicating the amount of revenue you h
 > Your statement is delivered in your default currency. Although all transactions are recorded in US dollars, those dollar amounts are converted to your default currency (at the end of the the activity period reflected in the statement). Microsoft Advertising uses the Reuters conversion rate at the end of the activity period to prepare your statement. We also account for hedging cost as per your contract. The amounts on your statement are converted by multiplying the US dollar amount by the conversion rate less the hedging cost.
 
 > [!NOTE]
-> If you selling activity incurs ad serving charges and/or your contracted terms with Microsoft Advertising has the Seller Auction Service Charge set as a Fee instead of a Deduction, you will also receive an invoice from Microsoft Advertising. For details on seller-specific charges that can appear on an invoice, see [Understanding Your Invoice](understanding-your-invoice.md).
+> If you selling activity incurs ad serving charges and/or your contracted terms with Microsoft Advertising has the Seller Auction Service Charge set as a Fee instead of a Deduction, you will also receive an invoice from Microsoft Advertising. For details on seller-specific charges that can appear on an invoice, see [Understanding Your Invoice](../monetize/understanding-your-invoice.md).
 
 ## Seller activity statement
 This document provides you with seller revenue earned during the prior month. You can view the supporting data by running the Selling Billing Report in the UI. Your Seller Activity Statement will be automatically emailed to the individual within your organization who is responsible for seller activity. If you have any questions, login to the [Microsoft Advertising Customer Support Portal](https://support.ads.microsoft.com) and navigate to the "Client finance" Category and select "Resold revenue or seller payments" as the topic.
@@ -128,7 +128,7 @@ To have newly added seats included in your netting calculation, login to the [Mi
     activity period. In the example below, the statement includes buyer
     activity from February 2017 to April 2017.
 
-1. **Custom Sales Invoice Numbe**r - This section lists the invoices from the statement period. For more information on these charges, see [Understanding Your Invoice](understanding-your-invoice.md).
+1. **Custom Sales Invoice Numbe**r - This section lists the invoices from the statement period. For more information on these charges, see [Understanding Your Invoice](../monetize/understanding-your-invoice.md).
 
 1. **Total Payable / Due** - The amount that you owe
     Microsoft Advertising for your buying activity during a
@@ -150,16 +150,16 @@ To have newly added seats included in your netting calculation, login to the [Mi
 Sellers may receive invoices for any of the following activities:
 
 - **Ad serving fee** - for more information on this charge, see **Ad
-  serving fee** on [Understanding Your Invoice](understanding-your-invoice.md).
+  serving fee** on [Understanding Your Invoice](../monetize/understanding-your-invoice.md).
 - **Seller Auction Service Fee (SASC)** - for more information on this
   charge, see **Seller Auction Service Fee** on
-   [Understanding Your Invoice](understanding-your-invoice.md).
+   [Understanding Your Invoice](../monetize/understanding-your-invoice.md).
 - **Seller rev share min** - for more information, see **Seller Revenue
   Share Minimum Fee** on [Understanding
-  Your Pricing Terms](understanding-your-pricing-terms.md).
+  Your Pricing Terms](../monetize/understanding-your-pricing-terms.md).
 
 ## Related topics
 
-- [Understanding Your Invoice](understanding-your-invoice.md)
+- [Understanding Your Invoice](../monetize/understanding-your-invoice.md)
 - [Reconciling your Seller Statement with Reporting](reconciling-your-seller-statement-with-reporting.md)
 - [Getting Paid by Microsoft Advertising](getting-paid-by-xandr.md)

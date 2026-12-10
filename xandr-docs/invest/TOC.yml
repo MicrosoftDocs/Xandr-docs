@@ -881,11 +881,11 @@
     - name: Overview
       href: digital-buying.md
     - name: Understand Your Invoice
-      href: understanding-your-invoice.md
+      href: ../monetize/understanding-your-invoice.md
     - name: Pricing Terms
       items:
       - name: Understand Your Pricing Terms
-        href: understanding-your-pricing-terms.md
+        href: ../monetize/understanding-your-pricing-terms.md
       - name: Buyer Auction Service Charge Mechanics
         href: buyer-auction-service-charge-mechanics.md
       - name: Charges for Buyers
@@ -915,7 +915,7 @@
   - name: Currency Support
     href: currency-support.md
   - name: Billing and Settlement FAQ
-    href: billing-faq.md
+    href: ../monetize/billing-faq.md
 - name: Reporting Guide
   items:
   - name: General Reporting Concepts

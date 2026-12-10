@@ -3,17 +3,17 @@
 - name: Getting Started
   items:
     - name: Finance
-      href: billing.md
+      href: ../monetize/billing.md
 - name: Digital Buying
   items:
     - name: Overview
       href: digital-buying.md
     - name: Understanding Your Invoice
-      href: understanding-your-invoice.md
+      href: ../monetize/understanding-your-invoice.md
     - name: Pricing Terms
       items:
       - name: Understanding Your Pricing Terms
-        href: understanding-your-pricing-terms.md
+        href: ../monetize/understanding-your-pricing-terms.md
       - name: Buyer Auction Service Charge Mechanics
         href: buyer-auction-service-charge-mechanics.md
       - name: Charges for Buyers
@@ -43,4 +43,4 @@
 - name: Currency Support
   href: currency-support.md
 - name: Billing and Settlement FAQ
-  href: billing-faq.md
+  href: ../monetize/billing-faq.md

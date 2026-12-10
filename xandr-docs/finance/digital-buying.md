@@ -23,7 +23,7 @@ As a Digital Buyer, you will receive the following documents:
 
 ## Related topics
 
-- [Understanding Your Invoice](understanding-your-invoice.md)
-- [Understanding Your Pricing Terms](understanding-your-pricing-terms.md)
+- [Understanding Your Invoice](../monetize/understanding-your-invoice.md)
+- [Understanding Your Pricing Terms](../monetize/understanding-your-pricing-terms.md)
 - [Reconciling Your Invoice with Reporting](reconciling-your-invoice-with-reporting.md)
 - [Payment to Microsoft Advertising](payment-to-xandr.md)

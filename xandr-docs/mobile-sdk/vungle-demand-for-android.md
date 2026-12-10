@@ -3,7 +3,7 @@ author: rgaritta
 title: Vungle Demand for Android
 description: Learn how to integrate and display interstitial video ads using Vungle on Android.
 ms.custom: android-sdk
-ms.date: 10/22/2025
+ms.date: 12/09/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
 ms.author: v-garittar
@@ -19,8 +19,8 @@ To integrate Vungle demand, include the **AppNexus Mobile SDK** and the **ANVung
 
 ```gradle
 dependencies {
-    implementation 'com.appnexus.opensdk:appnexus-sdk:[9,10)'
-    implementation 'com.appnexus.opensdk.csr:appnexus-vungle-csr:[9,10)'
+    implementation 'com.appnexus.opensdk:appnexus-sdk:[10,11)'
+    implementation 'com.appnexus.opensdk.csr:appnexus-vungle-csr:[10,11)'
 }
 ```
 

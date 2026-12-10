@@ -2,7 +2,7 @@
 author: rgaritta
 title: Mediate with iOS
 description: Learn how to add and set up mediation adapters for the iOS SDK.
-ms.date: 11/10/2026
+ms.date: 12/09/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
 ms.author: v-garittar
@@ -11,6 +11,8 @@ ms.author: v-garittar
 # Mediate with iOS
 
 This article describes how to install and configure mediation adapters for the iOS SDK.
+
+For existing integrations, first review the [iOS SDK upgrade guide](ios-sdk-upgrade-guide.md).
 
 ## Overview
 
@@ -24,7 +26,6 @@ The following mediation adapters and media types are supported:
 |:---|:---|:---|:---|:---|:---|
 | Google AdMob | 12.8.0 | Yes | Yes | Yes | [AdMob mediation](https://developers.google.com/admob/ios/mediation) |
 | Google Ad Manager | 12.8.0 | Yes | Yes | No | [Google Ad Manager mediation](https://developers.google.com/ad-manager/mobile-ads-sdk/ios/mediation) |
-| SmartAdServer (deprecated) | 7.24.2 | Yes | Yes | No | [SmartAdServer SDK documentation](https://documentation.smartadserver.com/displaySDK/) |
 
 ## Requirements
 
@@ -36,17 +37,15 @@ The following mediation adapters and media types are supported:
 
 Use Swift Package Manager to add the mediation adapter packages you need. Each package declares compatible iOS SDK and third-party network SDK dependencies, which Swift Package Manager resolves automatically.
 
+Starting with SDK 10.0.0, Google mediation is no longer included in `mobile-sdk-ios-spm`; add the Google adapter package separately. Facebook CSR and Vungle already use separate packages. Use adapter versions compatible with SDK 10.x.
+
 For Google AdMob or Google Ad Manager, add the following package and select the `ANGoogleAdapter` product:
 
 ```text
 https://github.com/appnexus/mobile-sdk-ios-mediation-google
 ```
 
-For existing SmartAdServer integrations only, add the following deprecated package and select the `ANSmartAdapter` product:
-
-```text
-https://github.com/appnexus/mobile-sdk-ios-mediation-smartadserver
-```
+For client-side rendering adapters, see [Get Facebook demand for native on iOS](get-facebook-demand-for-native-on-ios.md) and [Vungle demand for iOS](vungle-demand-for-ios.md).
 
 For each adapter:
 
@@ -180,12 +179,6 @@ func adRequest(_ request: ANNativeAdRequest, didReceive response: ANNativeAdResp
 ```
 
 ---
-
-## SmartAdServer
-
-The Smart Ad Server mediation SDK is deprecated. iOS SDK v9.15.x is the last release series for which it will be published. Starting with iOS SDK v10.0.0, the Smart Ad Server mediation SDK will no longer be published, updated, or supported. The integration instructions are retained for existing integrations only.
-
-For existing integrations, the SmartAdServer adapter doesn't require additional configuration after you add its package dependency.
 
 ## Custom mediation networks
 

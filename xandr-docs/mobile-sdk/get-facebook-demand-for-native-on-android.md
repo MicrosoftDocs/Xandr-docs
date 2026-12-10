@@ -3,7 +3,7 @@ author: rgaritta
 title: Get Facebook demand for native on Android
 description: Learn how to use the Android SDK Facebook adapter to request, render, and track Facebook native ads.
 ms.custom: android-sdk
-ms.date: 09/18/2026
+ms.date: 12/09/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
 ms.author: v-garittar
@@ -19,8 +19,8 @@ Add the Android SDK and Facebook CSR adapter to your app module's `build.gradle`
 
 ```groovy
 dependencies {
-    implementation 'com.appnexus.opensdk:appnexus-sdk:9.12.0'
-    implementation 'com.appnexus.opensdk.csr:appnexus-facebook-csr:9.12.0-6.22.0'
+    implementation 'com.appnexus.opensdk:appnexus-sdk:[10,11)'
+    implementation 'com.appnexus.opensdk.csr:appnexus-facebook-csr:[10,11)'
 }
 ```
 

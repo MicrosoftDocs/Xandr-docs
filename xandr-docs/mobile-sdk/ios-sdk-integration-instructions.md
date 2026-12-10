@@ -3,7 +3,7 @@ author: rgaritta
 title: iOS SDK integration instructions
 description: Learn how to integrate the current iOS SDK into your Xcode project using Swift Package Manager or alternative installation methods.
 ms.custom: ios-sdk
-ms.date: 11/05/2026
+ms.date: 12/09/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
 ms.author: v-garittar
@@ -11,7 +11,9 @@ ms.author: v-garittar
 
 # iOS SDK integration instructions
 
-This article describes how to integrate iOS SDK v9.x into your Xcode project. For instructions on displaying different ad types, see [iOS SDK ad units](ios-sdk-ad-units.md).
+This article describes how to integrate iOS SDK v10.x into your Xcode project. For instructions on displaying different ad types, see [iOS SDK ad units](ios-sdk-ad-units.md).
+
+For an existing integration, first review the [iOS SDK upgrade guide](ios-sdk-upgrade-guide.md).
 
 ## Requirements
 
@@ -21,7 +23,7 @@ This article describes how to integrate iOS SDK v9.x into your Xcode project. Fo
 ## Installation
 
 > [!IMPORTANT]
-> Swift Package Manager (SPM) is the primary and recommended method for integrating the iOS SDK. CocoaPods support will be discontinued in SDK v10.0.0.
+> Swift Package Manager (SPM) is the recommended method for integrating the iOS SDK. CocoaPods isn't supported in SDK v10.x; existing CocoaPods users should follow the [iOS SDK upgrade guide](ios-sdk-upgrade-guide.md#sdk-9-to-10).
 
 Choose an installation method:
 
@@ -30,7 +32,6 @@ Choose an installation method:
 | [Swift Package Manager](#swift-package-manager) | Recommended |
 | [XCFramework](#xcframework) | Manual integration |
 | [Carthage](#carthage) | Alternative integration |
-| [CocoaPods](#cocoapods) | Support ending |
 
 ### Swift Package Manager
 
@@ -55,20 +56,21 @@ Choose an installation method:
 
 1. Verify that **AppNexusSDK** appears under **Package Dependencies**.
 
+The main SPM package contains only the core SDK. For [Google mediation](mediate-with-ios.md), [Facebook CSR](get-facebook-demand-for-native-on-ios.md), or [Vungle](vungle-demand-for-ios.md), add the corresponding adapter package separately. Don't mix SDK 9.x and 10.x packages or add the same SDK binaries through more than one installation method.
+
 ### Alternative installation methods
 
 Use these methods only when Swift Package Manager doesn't meet your project's requirements.
 
 #### XCFramework
 
-Download [iOS SDK v9.15.0](https://adsdk.bing.net/mobile/ios/releases/9.15.0/static/sdks.zip). The ZIP file contains the following frameworks and resource bundle. Use **AppNexusSDK** for a general integration.
+Download [iOS SDK v10.0.0](https://adsdk.bing.net/mobile/ios/releases/10.0.0/static/sdks.zip). The ZIP file contains the following frameworks and resource bundle. Use **AppNexusSDK** for a general integration.
 
 | Framework | Description |
 |---|---|
 | AppNexusSDK | Supports all ad types. |
 | AppNexusNativeSDK | This framework only supports native ads on **iOS**. |
 | AppNexusNativeMacOSSDK | This framework only supports native ads on **macOS**. |
-| ANSmartAdapter | A deprecated mediation adapter for Smart Ad Server. For details, see [SmartAdServer mediation](mediate-with-ios.md#smartadserver). |
 | ANGoogleAdapter | A mediation adapter for Google's AdMob. |
 | ANFacebookCSRAdapter | A client side rendering adapter for Facebook Audience Network. |
 | ANVungleAdapter | A mediation adapter for Vungle. |
@@ -127,37 +129,5 @@ If you are unfamiliar with Carthage, review the [Carthage documentation](https:/
     carthage update --use-xcframeworks
     ```
 
-1. Add `AppNexusSDKDynamic.xcframework` and `OMSDK_AppNexus.xcframework` to **Target** > **General** > **Embedded Binaries**.
+1. Add `AppNexusSDKDynamic.xcframework` and `OMSDK_Microsoft.xcframework` to **Target** > **General** > **Embedded Binaries**.
 1. For an application target, select **Embed & Sign**. For other targets, select **Do Not Embed**.
-
-#### CocoaPods
-
-> [!WARNING]
-> CocoaPods support will be discontinued in SDK v10.0.0. Use Swift Package Manager for new integrations.
-
-If you are unfamiliar with CocoaPods, review the [CocoaPods documentation](https://cocoapods.org/). After installing CocoaPods, follow these steps:
-
-1. In Terminal, navigate to the root directory of your project and create a Podfile:
-
-    ```bash
-    pod init
-    ```
-
-1. Open the Podfile, set the platform version to 15.0, and add `AppNexusSDK` to the target:
-
-    ```ruby
-    platform :ios, '15.0'
-    project 'FunBanner'
-
-    target 'FunBanner' do
-      pod 'AppNexusSDK'
-    end
-    ```
-
-1. Save the Podfile, and then install the dependency:
-
-    ```bash
-    pod install
-    ```
-
-1. Close the open Xcode project, and then open the generated `.xcworkspace` file.

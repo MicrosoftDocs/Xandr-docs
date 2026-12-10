@@ -2,13 +2,26 @@
 author: rgaritta
 title: Android SDK Release Notes
 description: Explore Android SDK releases, discover release versions, announcements, improvements, bug fixes, deprecated APIs, in the latest release notes.
-ms.date: 11/10/2026
+ms.date: 12/09/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
 ms.author: v-garittar
 ---
 
 # Android SDK release notes
+
+## 10.0.0
+*Released: December 9, 2026*
+
+### Announcements
+
++ Starting with SDK v10.0.0, all in-stream video functionality is included in the core `appnexus-sdk` artifact. The standalone `appnexus-instreamvideo` artifact is no longer published.
+
+For migration steps, see the [Android SDK upgrade guide](android-sdk-upgrade-guide.md#sdk-9-to-10).
+
+### Improvement/Bug Fixes
++ 11305896: Include Instream-Video in core SDK and retire the standalone artifact.
++ 11384156: Removed the deprecated SmartAdServer integration from builds and releases.
 
 ## 9.15.0
 *Released: November 4, 2026*
@@ -17,7 +30,7 @@ ms.author: v-garittar
 
 This will be the final major release in the SDK v9.x series. The next major release will be SDK v10.0.0.
 
-The Smart Ad Server mediation SDK is being deprecated and will no longer be supported. For details, see [SmartAdServer mediation](mediate-with-android-sdk-instructions.md#smartadserver).
+The Smart Ad Server mediation SDK is being deprecated and will no longer be supported. For details, see the [Android SDK upgrade guide](android-sdk-upgrade-guide.md#sdk-9-to-10).
 
 > [!IMPORTANT]
 > The standalone Android In-Stream Video SDK artifact is deprecated as of SDK 9.15.0. The `appnexus-instreamvideo` artifact will no longer be published separately after SDK 9.15.x. Beginning with SDK 10.0.0, all in-stream video functionality will be included in the core `appnexus-sdk` artifact. Applications upgrading to 10.0.0 must remove their `appnexus-instreamvideo` dependency. Existing `com.appnexus.opensdk.instreamvideo` APIs and imports will remain unchanged.

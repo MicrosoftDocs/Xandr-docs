@@ -13,7 +13,7 @@ ms.author: v-garittar
 You can log into the UI and use the Buying Billing Report and Selling Billing Report to assess and confirm charges you see on your invoice. This page explains how to run the report and find the desired invoice
 fields.
 
-For a detailed explanation of the fields on your invoice, see [Understanding your Invoice](understanding-your-invoice.md).
+For a detailed explanation of the fields on your invoice, see [Understanding your Invoice](../monetize/understanding-your-invoice.md).
 
 > [!NOTE]
 > For Sellers looking for information on how to reconcile your Seller Statement with reporting, see [Reconciling your Seller Statement with Reporting](reconciling-your-seller-statement-with-reporting.md).
@@ -119,5 +119,5 @@ The table below lists charges that can commonly appear on your invoice and which
 
 ## Related topics
 
-- [Understanding your Invoice](understanding-your-invoice.md)
-- [Billing and Settlement FAQ](billing-faq.md)
+- [Understanding your Invoice](../monetize/understanding-your-invoice.md)
+- [Billing and Settlement FAQ](../monetize/billing-faq.md)

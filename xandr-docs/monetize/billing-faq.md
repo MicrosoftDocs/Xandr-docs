@@ -2,7 +2,7 @@
 author: rgaritta
 title: Microsoft Monetize - Billing and Settlement FAQ
 description: This page deals with FAQs on Billing and Settlement.
-ms.date: 10/21/2025
+ms.date: 12/10/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
 ms.author: v-garittar
@@ -56,7 +56,7 @@ To view the credit status of your member and parent account, click **Billing** u
 You can run the Buying Billing Report in the UI to confirm the amounts on your invoice and provide more granular detail. For step-by-step instructions, see [Reconciling Your Invoice with Reporting](reconciling-your-invoice-with-reporting.md).
 
 > [!NOTE]
-> If you are an external buyer who does not use our UI, you can view data from the past 33 days in our [bidder UI](https://bidder.xandr.com/login). This data will help you analyze and compare the detailed charges you see on your invoice. If you require data older than 33 days, please contact your Microsoft Advertising representative and specify what you need.
+> If you are an external buyer who does not use our UI, you can view data from the past 33 days in our [bidder UI](https://bidder.xandr.com/login). This data will help you analyze and compare the detailed charges you see on your invoice. If you need data older than 33 days, submit a Client Finance case in the [Microsoft Advertising Customer Support Portal](https://support.ads.microsoft.com/) and specify what you need. If you have a dedicated account manager, you can also contact them directly.
 
 ### How is the creative overage fee calculated?
 
@@ -72,13 +72,13 @@ In the Selling Billing Report, the **Resold Revenue** metric indicates how much 
 
 ### I would like my invoice broken out by advertiser and campaign. Is this possible?
 
-You have the option to receive advertiser-specific and/or insertion order-specific invoices (see [Understanding Your Invoice](understanding-your-invoice.md) for more details on the information that appears in these types of invoices). To enable this option, contact your Microsoft Advertising representative. To include your advertiser's address information in the **Bill To** region of your advertiser-specific invoices, provide the information when you create an advertiser in the UI. Invoices are not currently broken out by campaign, but you can configure the Buying Billing Report to obtain this information.
+You have the option to receive advertiser-specific and/or insertion order-specific invoices (see [Understanding Your Invoice](understanding-your-invoice.md) for more details on the information that appears in these types of invoices). To enable this option, submit a Client Finance case in the [Microsoft Advertising Customer Support Portal](https://support.ads.microsoft.com/). If you have a dedicated account manager, you can also contact them directly. To include your advertiser's address information in the **Bill To** region of your advertiser-specific invoices, provide the information when you create an advertiser in the UI. Invoices are not currently broken out by campaign, but you can configure the Buying Billing Report to obtain this information.
 
 If you have signed a new contract with Microsoft Advertising and completed the cutover, you can still choose to have your invoice broken out by member, advertiser, and insertion order. However, the billing period breakout will no longer be available.
 
 ### Why is there a discrepancy between what Google Ad Manager bills me for cost of media and Microsoft Advertising's reporting?
 
-The media cost you are billed for by Google Ad Manager should not be significantly different from the Cost of Media associated with the Google Ad Manager seller in your Buying Billing Report. However, minor discrepancies (up to 10%) are to be expected. If discrepancies are larger than 10%, there may be several causes. For additional information potential causes of discrepancy and solutions, contact your Microsoft Advertising representative.
+The media cost you are billed for by Google Ad Manager should not be significantly different from the Cost of Media associated with the Google Ad Manager seller in your Buying Billing Report. However, minor discrepancies (up to 10%) are to be expected. If discrepancies are larger than 10%, there may be several causes. For more information about potential causes and solutions, submit a Client Finance case in the [Microsoft Advertising Customer Support Portal](https://support.ads.microsoft.com/). If you have a dedicated account manager, you can also contact them directly.
 
 > [!NOTE]
 > Microsoft Advertising does not charge you for your spend on Google Ad Manager inventory, since Google Ad Manager bills you directly for this media cost. Microsoft Advertising does charge you a **Buyer Auction Service Fee** for each impression purchased through the auction service. For more details, see [understanding-your-invoice](understanding-your-invoice.md), which describes what appears on your invoice, defines each of the fees, and addresses several FAQs related to client invoices.
@@ -117,10 +117,7 @@ Cost of media may be rounded off (by a few cents) due to aggregation.
 
 ### Where can I find historical billing documents (e.g., Invoices, Seller Statements)?
 
-Depending on which product you use, you can located historical billing documents as follows:
-
-- **For Invest:** In the upper right, **Services Network** \> **Billing**, then look under the **Invoices/Statements** column.
-- **For Monetize:** In the upper left, **Network** \> **Billing**, then look under the **Invoices/Statements** column.
+In Monetize, in the upper left, select **Network** \> **Billing**, then look under the **Invoices/Statements** column.
 
 ### Why am I getting an invoice for data from both the data provider and Microsoft Advertising?
 
@@ -139,4 +136,4 @@ If you are a customer that has migrated to a new Microsoft Advertising contract,
 
 ### Why was I suspended and when will I get paid?
 
-Reasons for account suspension should be discussed with your Account Manager. Client Finance can help you determine the amount you will be paid. It generally requires one month to analyze the account and net out anything that is still owed to Microsoft Advertising (not including finance fees). Once that occurs, Microsoft Advertising will pay any outstanding liability owed to you. Be sure to create a case in our [Microsoft Advertising Customer Support Portal](https://support.ads.microsoft.com/) with your inquiry.
+To discuss the reasons for account suspension, submit a Client Finance case in the [Microsoft Advertising Customer Support Portal](https://support.ads.microsoft.com/). If you have a dedicated account manager, you can also contact them directly. Client Finance can help you determine the amount you will be paid. It generally requires one month to analyze the account and net out anything that is still owed to Microsoft Advertising (not including finance fees). Once that occurs, Microsoft Advertising will pay any outstanding liability owed to you.

@@ -374,6 +374,26 @@
         "source_path": "xandr-docs/invest/comscore-agent.md",
         "redirect_url": "https://learn.microsoft.com/en-us/xandr/invest/about-invest",
         "redirect_document_id": false
-        }
-      ]
+        },
+    {
+      "source_path": "xandr-docs/finance/understanding-your-invoice.md",
+      "redirect_url": "/xandr/monetize/understanding-your-invoice",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "xandr-docs/finance/understanding-your-pricing-terms.md",
+      "redirect_url": "/xandr/monetize/understanding-your-pricing-terms",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "xandr-docs/finance/billing.md",
+      "redirect_url": "/xandr/monetize/billing",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "xandr-docs/finance/billing-faq.md",
+      "redirect_url": "/xandr/monetize/billing-faq",
+      "redirect_document_id": false
     }
+  ]
+}

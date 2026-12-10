@@ -3,7 +3,7 @@ author: rgaritta
 title: iOS SDK Release Notes
 description: Explore iOS SDK releases, discover release versions, announcements, improvements, bug fixes, deprecated APIs, in the latest release notes.
 ms.custom: ios-sdk
-ms.date: 11/10/2026
+ms.date: 12/09/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
 ms.author: v-garittar
@@ -14,6 +14,25 @@ ms.author: v-garittar
 <!-- [!NOTE]
 > Please visit [https://github.com/appnexus/mobile-sdk-ios/releases](https://github.com/appnexus/mobile-sdk-ios/releases)for our most recent release notes for iOS SDK.-->
 
+## 10.0.0
+*Released: December 9, 2026*
+
+### Announcements
+
++ SDK v10.0.0 and later releases are no longer published to CocoaPods. Use Swift Package Manager (SPM), Carthage, or direct downloads.
++ The [main iOS SDK SPM package](https://github.com/appnexus/mobile-sdk-ios-spm) now includes only the iOS SDK. Google mediation is available through a separate SPM package; Facebook CSR and Vungle continue to use their existing separate packages. See the [iOS Mediation Integration](mediate-with-ios.md) documentation.
+
+For migration steps, see the [iOS SDK upgrade guide](ios-sdk-upgrade-guide.md#sdk-9-to-10).
+
+### Improvement/Bug Fixes
++ 11526801: Reduced banner video playback start delays.
++ 11526801: Prevent banner video from inheriting skip settings.
++ 11609644: Interstitial Video close callbacks and click-through error handling.
++ 11237946: Upgraded OMSDK to v1.6.12.
++ 11555147: Fixed excess decimal digits in SDK location requests.
++ 11384156: Removed the deprecated SmartAdServer integration from builds and releases.
++ 11562367: Discontinued publishing new SDK releases to CocoaPods.
+
 ## 9.15.0
 *Released: November 5, 2026*
 
@@ -21,7 +40,7 @@ ms.author: v-garittar
 
 This will be the final major release in the SDK v9.x.x series. The next major release will be SDK v10.0.0.
 
-The Smart Ad Server mediation SDK is being deprecated and will no longer be supported. For details, see [SmartAdServer mediation](mediate-with-ios.md#smartadserver).
+The Smart Ad Server mediation SDK is being deprecated and will no longer be supported. For details, see the [iOS SDK upgrade guide](ios-sdk-upgrade-guide.md#sdk-9-to-10).
 
 SDK v10.0.0 and later releases will not be available through CocoaPods. SDK v10.0.0 will support Swift Package Manager (SPM), Carthage, and direct downloads. Starting with SDK v10.0.0, the iOS SDK and mediation adapters will be distributed as separate packages for SPM integrations. The [main iOS SDK SPM package](https://github.com/appnexus/mobile-sdk-ios-spm) will include only the iOS SDK, while each mediation adapter will be available through its own SPM package.
 

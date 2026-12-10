@@ -3,7 +3,7 @@ author: rgaritta
 title: Customize Video Player Options on iOS
 description: In this article, find information about the video player controls that you can customize on iOS SDK.
 ms.custom: ios-sdk
-ms.date: 07/17/2026
+ms.date: 12/09/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
 ms.author: v-garittar
@@ -29,9 +29,9 @@ The Monetize placement settings page (UI and API) exposes similar options, but o
 | **BOOL** `showVolumeControl` | true | Controls the visibility of the mute/unmute control. | Instream / Banner Video / Interstitial |
 | **ANInitialAudioSetting** `initialAudio` | Sound On (Interstitial / Instream), Sound Off ( Banner Video) | Sets the initial audio state. | Instream / Banner Video / Interstitial |
 | **BOOL** `showSkip` | true | Controls the visibility of the Skip control. | Instream / Interstitial |
-| **NSString** `*skipDescription` | "Skip ad in %%TIME%%" | Customizes Skip Description. | Instream / Interstitial |
+| **NSString** `*skipDescription` | "Skip ad in %%TIME%%" | Customizes the skip countdown text. Use `%%TIME%%` as the remaining-time placeholder. | Instream / Interstitial |
 | **NSString** `*skipLabelName` | "Skip ad" | Customizes Skip Label. | Instream / Interstitial |
-| **NSInteger** `*skipOffset` | "5 seconds" | Customizes Skip Offset. | Instream / Interstitial |
+| **NSInteger** `skipOffset` | 5 seconds | Sets the skip offset in seconds. Values below 5 are treated as 5 when building the player configuration. | Instream / Interstitial |
 | **BOOL** `forceControlBarVisible` | true | When set to `true`, the video control bar (play/pause, seek, volume, and other controls) remains permanently visible, regardless of user interaction.<br> When set to `false`, the player uses the auto-hide behavior, where the control bar hides after a period of inactivity. | Instream / Banner Video / Interstitial |
 | **BOOL** `clickBehaviorPausePlay` | true | When set to `true` (default), tapping the video toggles play/pause. When set to `false`, taps are passed to other handlers (for example, click-through). | Instream / Banner Video / Interstitial |
 

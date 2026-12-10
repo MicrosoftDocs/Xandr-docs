@@ -3,7 +3,7 @@ author: rgaritta
 title: Android SDK integration instructions
 description: Learn how to integrate the current Android SDK into your app and configure its required dependencies and permissions.
 ms.custom: android-sdk
-ms.date: 09/18/2026
+ms.date: 12/09/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
 ms.author: v-garittar
@@ -13,10 +13,15 @@ ms.author: v-garittar
 
 This page describes how to integrate the Android SDK with your app.
 
+> [!IMPORTANT]
+> Upgrading an existing integration? Follow the [Android SDK upgrade guide](android-sdk-upgrade-guide.md).
+
 For instructions on showing different ad types, see:
 
 - [Show Banners on Android](show-banners-on-android.md)
 - [Show Interstitials on Android](show-interstitials-on-android.md)
+- [Show Native Ads on Android](show-native-ads-on-android.md)
+- [Show Instream Video Ads on Android](show-instream-video-ads-on-android.md)
 
 This section provides instructions to set up the Android SDK to display ads in your app.
 
@@ -40,7 +45,7 @@ Make sure Maven Central is included in your project's repositories. Then add the
 
 ```gradle
 dependencies {
-    implementation 'com.appnexus.opensdk:appnexus-sdk:9.14.0'
+    implementation 'com.appnexus.opensdk:appnexus-sdk:10.0.0'
     implementation 'com.google.android.gms:play-services-ads-identifier:18.2.0'
 }
 ```

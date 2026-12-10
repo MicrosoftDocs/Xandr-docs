@@ -3,7 +3,7 @@ author: rgaritta
 title: Show Instream Video Ads on Android
 description: On this page learn how to use the SDK to fetch and display instream video ads in Android.
 ms.custom: android-sdk
-ms.date: 10/7/2026
+ms.date: 12/09/2026
 ms.service: publisher-monetization
 ms.subservice: mobile-sdk
 ms.author: v-garittar
@@ -13,43 +13,12 @@ ms.author: v-garittar
 
 This page describes how to use the SDK to fetch and display instream video ads.
 
-> [!IMPORTANT]
-> The standalone Android In-Stream Video SDK artifact is deprecated as of SDK 9.15.0. The `appnexus-instreamvideo` artifact will no longer be published separately after SDK 9.15.x. Beginning with SDK 10.0.0, all in-stream video functionality will be included in the core `appnexus-sdk` artifact. Applications upgrading to 10.0.0 must remove their `appnexus-instreamvideo` dependency. Existing `com.appnexus.opensdk.instreamvideo` APIs and imports will remain unchanged.
-
-> [!WARNING]
-> Do not use an SDK 10.x core artifact together with any 9.x `appnexus-instreamvideo` artifact. Doing so will introduce duplicate classes.
+Before requesting ads, follow the [Android SDK integration instructions](android-sdk-integration-instructions.md) and [initialize the SDK](android-sdk-initialization-v8-0.md).
 
 > [!NOTE]
 > **Maintain references to VideoAd objects**: It is your responsibility to keep a reference to the `VideoAd` object. It is not cached by the SDK.
 
-## Step 1. Include the SDK in your project
-
-For SDK 9.x, use the following Gradle configuration to include the In-Stream Video SDK:
-
-```
-// Android: Gradle config to install the SDK and the Video SDK
-repositories {
-     mavenCentral()
-}
-dependencies {
-     implementation 'com.appnexus.opensdk:appnexus-instreamvideo:[9,10)'
-}
-```
-
-Beginning with SDK 10.0.0, depend only on the core SDK:
-
-```
-dependencies {
-     implementation 'com.appnexus.opensdk:appnexus-sdk:[10,11)'
-}
-```
-
-> [!NOTE]
-> For SDK 10.x and later, remove the `appnexus-instreamvideo` dependency and use only the corresponding version of the core `appnexus-sdk` artifact. Do not add a separate In-Stream Video SDK dependency. No source-code migration is required for existing in-stream integrations because the `com.appnexus.opensdk.instreamvideo` APIs and imports remain unchanged.
-
-<!-- If you prefer to download the source code, you [can get the latest release from Github](https://github.com/appnexus/mobile-sdk-android/releases/tag/8.9). -->
-
-## Step 2: Cache the video Ad
+## Step 1: Cache the video Ad
 
 To cache a video ad, set up a request object and supply it with either:
 
@@ -81,7 +50,7 @@ videoAd.setAdLoadListener( new VideoAdLoadListener() {
 videoAd.loadAd();
 ```
 
-## Step 3: Set up the video playback listener
+## Step 2: Set up the video playback listener
 
 Before showing the video ad, you'll need to set up the mandatory `VideoPlaybackListener`. The `onAdCompleted()` notification is required to show your content video after the ad finishes playing.
 
@@ -119,7 +88,7 @@ Log.d(TAG,  "onAdClicked" );
 });
 ```
 
-## Step 4: Pass activity lifecycle events to the Ad
+## Step 3: Pass activity lifecycle events to the Ad
 
 Pass on the Activity Lifecycle callback events to VideoAd as shown below:
 
@@ -143,7 +112,7 @@ public void onDestroy() {
 }
 ```
 
-## Step 5: Show the video Ad
+## Step 4: Show the video Ad
 
 You are now all set to show the Video Ad by calling `playAd()` as shown below. Remember to pause your content video player before calling `VideoAd.playAd()`:
 

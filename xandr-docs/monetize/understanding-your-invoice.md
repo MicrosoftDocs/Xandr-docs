@@ -2,7 +2,7 @@
 author: rgaritta
 title: Microsoft Monetize - Understand Your Invoice
 description: This page describes the types of invoices generated, their appearance, and the fields included in them.
-ms.date: 4/13/2026
+ms.date: 12/10/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
 ms.author: v-garittar
@@ -22,7 +22,7 @@ Here's an example of what a typical invoice will look like (see descriptions of 
 
 Your invoice lists the amount you have spent on Microsoft Advertising's platform; this is the amount you must pay Microsoft Advertising. You can reconcile some of these amounts using reports in the UI. For more information see [Reconciling Your Invoice with Reporting](reconciling-your-invoice-with-reporting.md).
 
-1. **Invoice Number** - The unique invoice number. Please include your invoice number when using the [Microsoft Advertising Customer Support Portal](https://support.ads.microsoft.com) to contact the Client Finance group with questions. If it's your first time using the Customer ServicePortal, select "Proceed as a Guest" to submit your case. Then, while we answer your first case, we'll also send you an email to setup an account.
+1. **Invoice Number** - The unique invoice number. Please include your invoice number when using the [Microsoft Advertising Customer Support Portal](https://support.ads.microsoft.com) to contact the Client Finance group with questions.
 
 1. **Customer** - Your unique customer ID (member/network ID). Refer to your customer number in all correspondence with Microsoft Advertising Client Finance.
 
@@ -54,7 +54,7 @@ Your invoice lists the amount you have spent on Microsoft Advertising's platform
        > [!NOTE]
        > **Buyer Auction Service Deduction (BASC)** - For all other inventory purchases, many clients have the buyer auction service charge for other inventory purchases specified as a bid reduction in their contract. This may not appear as a separate charge on your invoice automatically unless your account is setup for disclosed invoicing. If the line item is not being displayed on your invoice you can view the deduction amount in the UI using the Buying Billing Report. To enable disclosed invoicing, create a Client Finance case in the Customer Support Portal. Your cost of media will appear on your invoice net the fees.
 
-    1. **Seller Auction Service Fee (SASC)** - This fee is only applied to selling activity and only if the seller has the SASC set as a Fee instead of a Deduction in their contract terms with Microsoft Advertising. This fee is charged directly by Microsoft Advertising for impressions sold. If you have questions about this charge on your seller invoice, contact your account representative.
+    1. **Seller Auction Service Fee (SASC)** - This fee is only applied to selling activity and only if the seller has the SASC set as a Fee instead of a Deduction in their contract terms with Microsoft Advertising. This fee is charged directly by Microsoft Advertising for impressions sold. If you have questions about this charge on your seller invoice, submit a Client Finance case in the [Microsoft Advertising Customer Support Portal](https://support.ads.microsoft.com/). If you have a dedicated account manager, you can also contact them directly.
 
     1. **Ad Serving Fee** (only charged to Sellers) - The charge for kept, blank, default, and/or PSA impressions. This will appear as a separate line item on your invoice and can be tied out with the Selling Billing Report in the UI. These charges do not appear by default in that report. To view them in the report, you must select **Filtered Requests** (under **Metrics**).
 
@@ -101,7 +101,7 @@ If you have signed a contract with Microsoft Advertising, your invoice will come
 
 ## Advertiser-specific, Insertion order-specific, and billing period-specific invoices
 
-You have the option to receive advertiser-, insertion order-, or billing period-specific invoices (e.g., to separate specific costs and fees for an advertiser's billing department). To opt into receiving these more specific invoices, contact your Microsoft Advertising representative.
+You have the option to receive advertiser-, insertion order-, or billing period-specific invoices (e.g., to separate specific costs and fees for an advertiser's billing department). To opt into receiving these more specific invoices, submit a Client Finance case in the [Microsoft Advertising Customer Support Portal](https://support.ads.microsoft.com/). If you have a dedicated account manager, you can also contact them directly.
 
 If you opt into receiving **advertiser-specific invoices**, you will receive two levels of invoices:
 
@@ -134,7 +134,7 @@ If you are a customer who has signed a new agreement with Microsoft Advertising,
 
 ## Invoice consolidation ("Rollup")
 
-If you have more than one member account, you can choose to receive a consolidated invoice for the buying activity across of your member accounts. For more details on this feature, contact your Account Manager.
+If you have more than one member account, you can choose to receive a consolidated invoice for the buying activity across of your member accounts. For more details on this feature, submit a Client Finance case in the [Microsoft Advertising Customer Support Portal](https://support.ads.microsoft.com/). If you have a dedicated account manager, you can also contact them directly.
 
 ## Understand the netting statement
 

@@ -2,7 +2,7 @@
 author: rgaritta
 title: Microsoft Monetize - Understanding Your Pricing Terms
 description: In this article, find information about the charges and fees for common activity on the platform.
-ms.date: 10/21/2025
+ms.date: 12/10/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
 ms.author: v-garittar
@@ -10,7 +10,7 @@ ms.author: v-garittar
 
 # Microsoft Monetize - Understanding your pricing terms
 
-Charges and fees for common activity on Microsoft Advertising's platform can be found in the **Billing** section of the UI. This page provides an overview of these common charges. For a complete list of charges and fees you may incur, see your contract or contact your Microsoft Advertising representative.
+Charges and fees for common activity on Microsoft Advertising's platform can be found in the **Billing** section of the UI. This page provides an overview of these common charges. For a complete list of charges and fees you may incur, see your contract or submit a Client Finance case in the [Microsoft Advertising Customer Support Portal](https://support.ads.microsoft.com/). If you have a dedicated account manager, you can also contact them directly.
 
 ## Charges for buyers
 
@@ -34,7 +34,7 @@ For clients who have opted into Near-Real Time Tiered Pricing, the discounted pr
 > [!NOTE]
 > If there is any discrepancy between when you actually reached the contracted threshold and when our system applied the discounted rate, you may see a credit for a pricing adjustment on your Invoice.
 
-Contact your Microsoft Advertising representative if you want to opt-in for Near-Real Time Tiered Pricing. 
+To opt in to Near-Real Time Tiered Pricing, submit a Client Finance case in the [Microsoft Advertising Customer Support Portal](https://support.ads.microsoft.com/). If you have a dedicated account manager, you can also contact them directly.
 
 ## Related topics
 

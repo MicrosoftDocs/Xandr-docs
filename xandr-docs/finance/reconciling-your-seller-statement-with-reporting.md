@@ -25,5 +25,5 @@ The (Managed) Ad Serving Fee is the amount to be paid to Microsoft Advertising f
 
 ## Related topics
 
-- [Understanding your Invoice](understanding-your-invoice.md)
-- [Billing and Settlement FAQ](billing-faq.md)
+- [Understanding your Invoice](../monetize/understanding-your-invoice.md)
+- [Billing and Settlement FAQ](../monetize/billing-faq.md)

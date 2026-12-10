@@ -18,7 +18,7 @@ landingContent:
       - linkListType: overview
         links:
           - text: Overview
-            url: billing.md
+            url: ../monetize/billing.md
       - linkListType: how-to-guide
         links:
           - text: Digital Buying

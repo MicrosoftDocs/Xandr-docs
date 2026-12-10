@@ -2,7 +2,7 @@
 author: rgaritta
 title: Microsoft Monetize - Billing
 description: This page gives you information on understanding and accessing your Billing information. You can view or download your invoices, view your pricing terms, view which users have access to billing information and check your credit status.
-ms.date: 10/21/2025
+ms.date: 12/10/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
 ms.author: v-garittar
@@ -14,7 +14,7 @@ ms.author: v-garittar
 For real-time inventory, Microsoft Advertising serves as the clearinghouse by paying inventory sellers and then billing buyers. Networks and direct marketers pay their managed publishers directly. This section provides resources for accessing and understanding your billing information.
 
 > [!IMPORTANT]
-> To view the Billing dashboard, your account must be assigned to the **Financial Observer** role. Contact your Microsoft Advertising representative if you do not have the correct access.
+> To view the Billing dashboard, your account must be assigned to the **Financial Observer** role. If you don't have the correct access, submit a Client Finance case in the [Microsoft Advertising Customer Support Portal](https://support.ads.microsoft.com/). If you have a dedicated account manager, you can also contact them directly.
 
 Network users with Financial Observer or Financial Admin roles can access past invoices, seller statements, and credit status, as well as pricing terms (used when calculating fees and charges on invoices) directly in Monetize.
 
@@ -43,7 +43,7 @@ To view the list of users who have access to billing information in Monetize, sw
 Only Network-level users can be given access to billing information. Currently, there are two ways to do so:
 
 1. Make the Network user an Admin. Note that this grants the user the ability to install apps as well as view billing information. For more details, see [Create a User](create-a-user.md).
-1. If you don't want to make the user a general Admin, reach out to your Microsoft Advertising representative for assistance.
+1. If you don't want to make the user a general Admin, submit a Client Finance case in the [Microsoft Advertising Customer Support Portal](https://support.ads.microsoft.com/). If you have a dedicated account manager, you can also contact them directly.
 
 ## Checking your credit status
 

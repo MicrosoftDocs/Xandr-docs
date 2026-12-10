@@ -22,7 +22,7 @@ Payment terms are typically net 30 from the date of invoice. Refer to
 your contract for further information on your payment terms.
 
 For general information on your invoice, see [Understanding
-your Invoice](understanding-your-invoice.md).
+your Invoice](../monetize/understanding-your-invoice.md).
 
 ## Payment instructions
 

@@ -2,7 +2,7 @@
 author: rgaritta
 title: Integration with OpenRTB 2.6 Protocol for Bidders
 description: Explore this article to learn how Xandr's demand partners integrate using the OpenRTB protocol. Xandr supports the OpenRTB 2.6 protocol for receiving impressions across all media types.
-ms.date: 09/22/2026
+ms.date: 12/15/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
 ms.author: v-garittar
@@ -194,6 +194,17 @@ The **name** is a human-readable field, while **domain** and **id** can be used 
 | `id` | string   | A unique identifier assigned by the publisher. This may not be a unique identifier across all supply sources. |
 | `name` | string   | Channel the content is on (e.g., a local channel like "WABC-TV"). |
 | `domain`| string   | The primary domain of the channel (e.g., "abc7ny.com" in the case of the local channel WABC-TV). It is recommended to include the top private domain (PSL+1) for DSP targeting normalization purposes. |
+
+## Object: Content
+
+Microsoft Monetize adds the following field to the `content` object in OpenRTB 2.6. Fields not listed here remain supported in their original locations as documented in the [OpenRTB 2.4 Content object](outgoing-bid-request-to-bidders.md#content-object).
+
+| Field | Type | Description |
+|:---|:---|:---|
+| `kwarray` | string array | Array of keywords that describe the content. Microsoft Monetize passes this field through when the seller provides it. |
+
+> [!NOTE]
+> Microsoft Monetize sends `content.kwarray` to bidders on OpenRTB 2.6 and later. In line with OpenRTB guidance, Microsoft Monetize sends either `content.kwarray` or `content.keywords`, never both. Bidders on earlier versions of OpenRTB can receive `content.keywords` instead. To enable `content.keywords`, contact your Microsoft account representative or submit a support ticket.
 
 ## Object: User
 

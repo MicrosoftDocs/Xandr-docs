@@ -2,7 +2,7 @@
 author: rgaritta
 title: Incoming Bid Request from SSPs
 description: This article provides information on the incoming bid request from SSPs.
-ms.date: 12/10/2026
+ms.date: 12/15/2026
 ms.service: publisher-monetization
 ms.subservice: supply-partners
 ms.author: v-garittar
@@ -101,6 +101,7 @@ Xandr supports the following fields in the `imp` object, which describe the impr
 | `video` | object | Required if this impression is offered as a video ad. See [Video Object](#video-object) below. |
 | `audio` | object | Required if this impression is offered as an audio ad. See [Audio Object](#audio-object) below. |
 | `native` | object | Required if this impression is offered as a native ad. See [Native Object](#native-object) below. |
+| `displaymanager` | string | Name of the ad mediation partner, SDK technology, or player that renders the ad, typically for video or mobile. Microsoft Monetize passes this value and `displaymanagerver` to bidders. |
 | `displaymanagerver` | string | Specifies the version of ad mediation partner, SDK technology, or player responsible for rendering the ad (typically video or mobile). |
 | `instl` | integer | Indicates whether the impression is interstitial or full screen.<br>`0`: the impression is not interstitial or full screen (default)<br>`1`: the impression is interstitial or full screen |
 | `tagid` | string | Specifies an identifier for the specific ad placement or ad tag that was used to initiate the auction. If set, this is the Xandr placement code. Omitted when sending to buyers if seller visibility settings prohibit sharing. |

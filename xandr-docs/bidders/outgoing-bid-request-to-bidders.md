@@ -2,7 +2,7 @@
 author: rgaritta
 title: Outgoing Bid Request to Bidders
 description: Learn about outgoing bid request to bidders that offers all the necessary information for a bidder to produce a bid price and a creative to serve.
-ms.date: 12/10/2026
+ms.date: 12/15/2026
 ms.service: publisher-monetization
 ms.subservice: bidder
 ms.author: v-garittar
@@ -106,6 +106,9 @@ We support the following fields in the `imp` object, which describe the impres
 > [!NOTE]
 > Receiving SKADNETWORK in bid requests requires enablement. Please contact Product Support or your client representative. This field will be in `imp.ext.skadn`. 
 
+> [!NOTE]
+> Since September 1, 2026, Microsoft Monetize sends `imp.displaymanager` and `imp.displaymanagerver` to bidders on OpenRTB 2.4 and later when the values are available. Microsoft Monetize omits each unavailable field rather than sending an empty string. To opt out of receiving these fields, contact your Microsoft account representative or submit a support ticket.
+
 | Field | Type | Description |
 |:---|:---|:---|
 | `id` | string | (Required) Specifies a unique identifier for this impression within the context of the bid request. Set to the value of `auction_id_64`.  |
@@ -113,11 +116,14 @@ We support the following fields in the `imp` object, which describe the impres
 | `video` | object | Required if this impression is offered as a video ad. See [Video Object](#video-object) below. |
 | `audio` | object | Required if this impression is offered as an audio ad. See [Audio Object](#audio-object) below. |
 | `native` | object | Required if this impression is offered as a native ad. See [Native Object](#native-object) below |
+| `displaymanager` | string | Name of the ad mediation partner, SDK technology, or player that renders the ad, typically for video or mobile. Some ad servers use this value to customize ad code by partner. Microsoft Monetize omits the field when the value is unavailable. |
+| `displaymanagerver` | string | Version of the ad mediation partner, SDK technology, or player that renders the ad, typically for video or mobile. Some ad servers use this value to customize ad code by partner. Microsoft Monetize omits the field when the value is unavailable. |
 | `instl` | integer | Indicates whether the impression is interstitial or full screen. <br> - `0`: The impression is not interstitial or full screen (default).<br> - `1`: The impression is interstitial or full screen. |
 | `tagid` | string | Specifies an identifier for the specific ad placement or ad tag that was used to initiate the auction. This is our platform's placement ID. Omitted if seller visibility settings prohibit sharing. |
 | `bidfloor` | float | Minimum bid for this impression expressed in CPM.<br>Xandr sends the publisher's gross open market floor price in the `bidfloor` field in outgoing bid requests to DSPs downstream. (This includes relevant Xandr seller and buyer fees). This is applicable when the `bidfloor` is set on the publisher's incoming ad request and/or when a publisher's placement reserve price is set. |
 | `bidfloorcur` | string | Currency specified using ISO-4217 alpha codes. This may be different from bid currency returned by bidder if this is allowed by the exchange. |
 | `secure` | integer | Indicates whether the impression requires secure HTTPS URL creative assets and markup. If omitted, the secure state is unknown but non-secure HTTP support can be assumed.<br> - `0`: The impression is not secure.<br> - `1`: The impression is secure. |
+| `exp` | integer | Advisory time, in seconds, that can elapse between the auction and the impression. Microsoft Monetize doesn't calculate this value for each impression. The fixed value for each media type matches its impression-counting look-back window (time to live). For the look-back windows, see [Bidder impression counting](./impression-counting.md). To receive this field, contact your Microsoft account representative or submit a support ticket to request enablement. |
 | `pmp` | object | Specifies information about a private marketplace deal that is in effect for this impression. See [Private Marketplace Object](#private-marketplace-object) below. |
 | `ext` | object | Used for identifying platform-specific extensions to OpenRTB for the impression object. See [Impression Extension Object](#impression-extension-object) below. |
 
@@ -447,6 +453,7 @@ We support the following fields in the `app` object:
 | `name` | string | The full name of the app (i.e. Angry Birds). (This value may be aliased at the publisher's request.) |
 | `content` | object | Details about the Content within the site. See [Content Object](#content-object) below. |
 | `storeurl` | string | App store URL for an installed app. |
+| `domain` | string | Domain of the app (for example, `mygame.foo.com`). Microsoft Monetize passes this value through when the seller provides it and omits it if seller visibility settings prohibit sharing. |
 | `ext` | object | Used for holding app extension fields. See [App extension object](#app-extension-object) below.  |
 
 ### Publisher object
@@ -483,7 +490,7 @@ Xandr supports the following fields in the Content object:
 | `contentrating` | string | Content rating (e.g., MPAA). <br> **NOTE:** Beginning on or after June 30th, 2025, Monetize sends both the standardized mapped values as well as the unstandardized raw values that we receive from partners in a unified comma-delimited list for this field. This will be formatted as [mapped value], [raw value]. |
 | `userrating`  | string  | User rating of the content (e.g., number of stars, likes, etc.). |
 | `qagmediarating`  | integer | Media rating per IQG guidelines. Refer to List 5.17 in the IAB specification. |
-| `keywords`  | string  | Comma separated list of keywords describing the content. |
+| `keywords`  | string  | Comma-separated list of keywords that describe the content.<br><br>**Note:** Microsoft Monetize doesn't send this field by default. Bidders on OpenRTB 2.6 and later receive keywords in `content.kwarray` instead. For more information, see [Object: Content in the OpenRTB 2.6 integration guide](./integration-with-openrtb-2-6.md#object-content). To enable `content.keywords`, contact your Microsoft account representative or submit a support ticket. |
 | `livestream`  | integer | `0` = not live, `1` = content is live (e.g., stream, live blog). |
 | `sourcerelationship`  | integer | `0` = indirect, `1` = direct. |
 | `len` | integer | Length of content in seconds; appropriate for video or audio. |

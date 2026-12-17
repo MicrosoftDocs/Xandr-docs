@@ -2,7 +2,7 @@
 author: rgaritta
 title: Create a Guaranteed Delivery Line Item (GDALI)
 description: Find information on how to create and set up a guaranteed delivery line item to meet delivery goals and serve budgets evenly and in full.
-ms.date: 10/21/2025
+ms.date: 12/17/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
 ms.author: v-garittar
@@ -86,14 +86,14 @@ You can set the name, state, and ad type of the GDALI from the **Basic Setting
     To enable **Roadblocking** for line item with video ad type:
 
     1. Click **Enable Roadblocking** to the on position.
-    1. Select a **Master Creative Slot Position** from the dropdown. You can select one of these options: **Intro Bumper**, **Outro Bumper**, **First Slot**, or **Last Slot**. This is a mandatory field for line item with video ad type. Video roadblock line items are identified by the slot position and not the ad size of the master creative. This is because the ad size is automatically set to 1x1 for all videos.
+    1. Select a **Master Creative Slot Position** from the dropdown. You can select one of these options: **Intro Bumper**, **Outro Bumper**, **First Slot**, or **Last Slot**. This is a mandatory field for line item with video ad type. Video roadblock line items are identified by the slot position and not the ad size of the master creative.
 
 1. **Ad Size**: When you first create a GDALI, it's possible that you won't have creatives available for it yet. To enable you to forecast on your line item before you have available creatives, you can use the **Ad Size** field to identify the size (or sizes) of the impression you intend to deliver on. Forecasts (displayed in the forecasting footer at the bottom of the **Create New Guaranteed Delivery Line Item** screen) will take into account the **Ad Size** specified here, as well as the sizes of any actual creatives associated with the line item. By default, this field displays "Any Size", indicating that the line item may forecast and reserve inventory based on all ad sizes.
 
-    The **Ad Size** values you choose are added to your targeting profile.
+    The **Ad Size** values you choose are added to your targeting profile but do not affect delivery.
 
     > [!WARNING]
-    > The values you enter here could have an impact on delivery if they do not match the creatives associated to the line item. When you select ad sizes under **Ad Size**, you're targeting impressions of those sizes. If you then add creatives that don't match the **Ad Size** values you entered, you may be preventing your line item from serving. For example, if you select **300 x 250** as the line item’s ad size and then add a "300 x 600" creative to the line item, the ad call must contain both **300 x 250** and **300 x 600** as available **Ad Size** values on the ad call for your line item to be eligible to serve. To be eligible, the ad call must satisfy the targeting of the line item which includes both the ad size(s) and the creative size(s).
+    > Ad sizes are used to forecast available impressions. The forecast accounts for the combination of ad sizes defined on the line item and the sizes of creatives associated with the line item. If you don't set an ad size, or you set an ad size that doesn't match the creatives that will serve on the line item, the forecast might be inaccurate and delivery outcomes might be unexpected.
 
     If you enable **Roadblocking**, the **Ad Size** field will no longer be displayed and **Master Creative** and **Companion Creative** sizes selected under **Roadblocking** will be used instead of **Ad Size** values. Forecasting on roadblocks will check availability for each of the **Master Creative** and **Companion Creative** sizes and return the value of the impression availability for the creative size with the lowest availability.
 

@@ -14,9 +14,6 @@ ms.author: v-garittar
 
 This article is for owners of server-side applications that use a Xandr username and password to sign in to the API for Microsoft Monetize or Microsoft Curate. Set up a Microsoft Entra application identity, connect it to a Xandr service account, and update your client. This procedure doesn't change interactive user sign-in.
 
-> [!IMPORTANT]
-> This proposed customer guide requires review before external sharing. Confirm availability and production readiness for your integration with your existing Xandr onboarding contact before you begin. Agree on test and production cutover dates with that contact.
-
 Complete Microsoft Entra setup, create a separate test service account using [option B](#option-b-create-a-new-service-account), and then implement and test [steps 4](#4-update-your-applications-authentication-code) and [5](#5-test-cut-over-and-confirm-completion). Only after that rehearsal should you perform the agreed live-account option, A or B. Don't bind a live account while working through this article for the first time.
 
 The two tokens serve different purposes:

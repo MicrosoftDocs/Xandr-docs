@@ -2,7 +2,7 @@
 author: rgaritta
 title: Create a PG Deal with Third-Party Ad Server Pacing and Tag Integration
 description: In this article, find information on how to create and set up a PG deal that uses pacing in your ad server of record.
-ms.date: 10/21/2025
+ms.date: 12/17/2026
 ms.service: publisher-monetization
 ms.subservice: microsoft-monetize
 ms.author: v-garittar
@@ -61,9 +61,9 @@ To set up the PG deal:
     | Selection | Step |
     |---|---|
     | **Banner** | Select one or more banner sizes for your PG deal to accept. <br><br> **Note**: Click **Add Custom Size** to create and select custom banner sizes. |
-    | **Video** | Continue to **Step 6**. <br><br> **Note**: The default size selected for video creatives is **1x1**. |
-    | **Native** | Select one or more native sizes for your PG deal to accept. The default size selected for native creatives is **1x1**, but you change this through the UI. <br><br> **Note**: Click **Add Custom Size** to create and select custom native sizes. |
-    | **Audio** | Continue to **Step 6**. <br><br> **Note**: The default size selected for audio creatives is **1x1**. |
+    | **Video** | Continue to **Step 6**. |
+    | **Native** | Select one or more native sizes for your PG deal to accept. <br><br> **Note**: Click **Add Custom Size** to create and select custom native sizes. |
+    | **Audio** | Continue to **Step 6**. |
 
 1. Enter a fixed CPM price to be used for your deal.
 
